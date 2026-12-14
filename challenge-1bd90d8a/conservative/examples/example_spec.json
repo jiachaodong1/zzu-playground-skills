@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "figure_id": "example-dose-response",
+  "kind": "chart",
+  "title": "Example: dose response (synthetic)",
+  "mode": "generate",
+  "canvas": {
+    "width": 1100,
+    "height": 700,
+    "background": "#FFFFFF",
+    "units_per_inch": 100
+  },
+  "style": {
+    "font_family": "DejaVu Sans",
+    "base_font_size": 17,
+    "title_font_size": 26,
+    "legend_font_size": 15,
+    "palette": {}
+  },
+  "layers": [
+    {
+      "id": "layer-main",
+      "z": 1
+    },
+    {
+      "id": "layer-legend",
+      "z": 9
+    }
+  ],
+  "nodes": [],
+  "edges": [],
+  "legend": [
+    {
+      "key": "WT",
+      "label": "WT",
+      "color": "#1f77b4",
+      "shape": "box"
+    },
+    {
+      "key": "KO",
+      "label": "KO",
+      "color": "#d62728",
+      "shape": "box"
+    }
+  ],
+  "data": {
+    "x": "dose",
+    "x_unit": "uM",
+    "y_unit": "response (a.u.)",
+    "categories": [
+      "0.1",
+      "1",
+      "10",
+      "100"
+    ],
+    "series": [
+      {
+        "name": "WT",
+        "values": [
+          1.2,
+          3.4,
+          7.8,
+          9.1
+        ],
+        "color": "#1f77b4",
+        "source": {
+          "doc": "example_sources.md",
+          "page": 1,
+          "quote": "WT response values: 1.2, 3.4, 7.8, 9.1 arbitrary units."
+        }
+      },
+      {
+        "name": "KO",
+        "values": [
+          0.8,
+          1.1,
+          2.2,
+          3.0
+        ],
+        "color": "#d62728",
+        "source": {
+          "doc": "example_sources.md",
+          "page": 1,
+          "quote": "KO response values: 0.8, 1.1, 2.2, 3.0 arbitrary units."
+        }
+      }
+    ]
+  },
+  "chart": {
+    "type": "line",
+    "x_label": "dose (uM)",
+    "y_label": "response (a.u.)",
+    "show_legend": true,
+    "error_bars": false
+  },
+  "exports": {
+    "formats": [
+      "svg",
+      "png",
+      "pdf"
+    ],
+    "png_dpi": 300
+  },
+  "provenance": {
+    "created_by": "example",
+    "sources": [
+      "example_sources.md"
+    ]
+  }
+}

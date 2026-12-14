@@ -1,0 +1,29 @@
+{
+ "ir_version": "1.0",
+ "case_id": "demo-example",
+ "figure": {
+  "kind": "chart",
+  "title": "催化性能随反应时间的变化（示例）",
+  "subtitle": "Example only - synthetic data",
+  "canvas": {
+   "width_mm": 120,
+   "height_mm": 80,
+   "dpi": 300
+  },
+  "source_note": "示例数据 / Example data: demo_activity.csv"
+ },
+ "chart": {
+  "type": "line",
+  "data_file": "materials/demo_activity.csv",
+  "x_title": "反应时间 Time (min)",
+  "y_title": "CO 产率 CO yield (µmol g⁻¹ h⁻¹)",
+  "y_ticks": 5,
+  "show_values": false,
+  "source": {
+   "file": "materials/demo_activity.csv",
+   "locator": "all rows",
+   "quote": "synthetic demo data",
+   "confidence": "high"
+  }
+ }
+}

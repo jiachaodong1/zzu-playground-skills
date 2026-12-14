@@ -1,0 +1,203 @@
+{
+ "case_id": "selftest-synthetic",
+ "generated_utc": "2026-12-11T19:30:51+00:00",
+ "sources": [
+  {
+   "path": "$EXAMPLE_ROOT/in/paper.pdf",
+   "type": "pdf",
+   "sha256": "8599ff1a119d177985df2bb8d2650af6c50ff6bc7f7dd4194c5cd81f0d66d31e",
+   "page_count": 3,
+   "metadata": {
+    "format": "PDF 1.7",
+    "title": "",
+    "author": "",
+    "subject": "",
+    "keywords": "",
+    "creator": "",
+    "producer": "",
+    "creationDate": "",
+    "modDate": "",
+    "trapped": "",
+    "encryption": null
+   },
+   "pages": [
+    {
+     "page": 1,
+     "width_pt": 612.0,
+     "height_pt": 792.0,
+     "text": "Adaptive Sampling for Low-Cost Water Quality Monitoring\nA. Rivera, B. Chen, C. Okafor\nAbstract\nFixed monitoring schedules visit each site twice per season, so short contamination peaks are missed. We evaluate\na two-stage adaptive sampler on 240 sites over 12 weeks. Adaptive sampling improved AUROC from 0.71 to 0.82\n(p = 0.003) and detected 14 of 18 contamination events, versus 9 under a fixed schedule.\n1 Introduction\nSurface-water monitoring budgets cap the number of site visits. Operators need a sampling policy that reallocates a\nfixed assay budget toward the sites most likely to be contaminated now.\n2 Methods\nWe monitored 240 river sites for 12 weeks. Each week a turbidity proxy is measured at every site. Stage 2 sends\nfull laboratory assays to the 25% highest-risk sites; the total assay budget is 60 samples per week.\n",
+     "blocks": [
+      {
+       "bbox": [
+        50.0,
+        50.0,
+        305.6,
+        78.5
+       ],
+       "type": "text",
+       "text": "Adaptive Sampling for Low-Cost Water Quality Monitoring\nA. Rivera, B. Chen, C. Okafor\n"
+      },
+      {
+       "bbox": [
+        50.0,
+        94.3,
+        560.8,
+        152.4
+       ],
+       "type": "text",
+       "text": "Abstract\nFixed monitoring schedules visit each site twice per season, so short contamination peaks are missed. We evaluate\na two-stage adaptive sampler on 240 sites over 12 weeks. Adaptive sampling improved AUROC from 0.71 to 0.82\n(p = 0.003) and detected 14 of 18 contamination events, versus 9 under a fixed schedule.\n"
+      },
+      {
+       "bbox": [
+        50.0,
+        168.2,
+        560.2,
+        211.4
+       ],
+       "type": "text",
+       "text": "1 Introduction\nSurface-water monitoring budgets cap the number of site visits. Operators need a sampling policy that reallocates a\nfixed assay budget toward the sites most likely to be contaminated now.\n"
+      },
+      {
+       "bbox": [
+        50.0,
+        227.2,
+        548.0,
+        270.5
+       ],
+       "type": "text",
+       "text": "2 Methods\nWe monitored 240 river sites for 12 weeks. Each week a turbidity proxy is measured at every site. Stage 2 sends\nfull laboratory assays to the 25% highest-risk sites; the total assay budget is 60 samples per week.\n"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "width_pt": 612.0,
+     "height_pt": 792.0,
+     "text": "3 Results\nAcross 12 weeks the adaptive policy raised AUROC from 0.71 (95% CI 0.66-0.76) to 0.82 (0.78-0.86); p = 0.003.\nDetected contamination events rose from 9 to 14 of 18.\nFigure 1. AUROC by sampling strategy across 12 weeks. The adaptive policy stays above the fixed schedule in 10\nof 12 weeks.\nTable 1. Detection events by policy.\nPolicy | Events detected | Samples/week\nFixed | 9 of 18 | 60\nAdaptive | 14 of 18 | 60\n",
+     "blocks": [
+      {
+       "bbox": [
+        50.0,
+        40.0,
+        547.7,
+        83.3
+       ],
+       "type": "text",
+       "text": "3 Results\nAcross 12 weeks the adaptive policy raised AUROC from 0.71 (95% CI 0.66-0.76) to 0.82 (0.78-0.86); p = 0.003.\nDetected contamination events rose from 9 to 14 of 18.\n"
+      },
+      {
+       "bbox": [
+        80.0,
+        400.0,
+        535.2,
+        425.7
+       ],
+       "type": "text",
+       "text": "Figure 1. AUROC by sampling strategy across 12 weeks. The adaptive policy stays above the fixed schedule in 10\nof 12 weeks.\n"
+      },
+      {
+       "bbox": [
+        80.0,
+        500.0,
+        241.7,
+        552.2
+       ],
+       "type": "text",
+       "text": "Table 1. Detection events by policy.\nPolicy | Events detected | Samples/week\nFixed | 9 of 18 | 60\nAdaptive | 14 of 18 | 60\n"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "width_pt": 612.0,
+     "height_pt": 792.0,
+     "text": "4 Discussion\nGains are concentrated in wet weeks (+0.14 AUROC); dry-week gains are negligible (+0.01, 95% CI crosses zero).\nThe benefit depends on forecast quality.\n5 Conclusion\nA cheap weekly risk score can reallocate a fixed assay budget and detect more contamination events without new\nlaboratory capacity.\n",
+     "blocks": [
+      {
+       "bbox": [
+        50.0,
+        50.0,
+        558.0,
+        93.3
+       ],
+       "type": "text",
+       "text": "4 Discussion\nGains are concentrated in wet weeks (+0.14 AUROC); dry-week gains are negligible (+0.01, 95% CI crosses zero).\nThe benefit depends on forecast quality.\n"
+      },
+      {
+       "bbox": [
+        50.0,
+        109.1,
+        553.0,
+        152.4
+       ],
+       "type": "text",
+       "text": "5 Conclusion\nA cheap weekly risk score can reallocate a fixed assay budget and detect more contamination events without new\nlaboratory capacity.\n"
+      }
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "page": 2,
+     "kind": "figure",
+     "number": "Figure 1",
+     "bbox": [
+      80.0,
+      400.0,
+      535.2,
+      425.7
+     ],
+     "text": "Figure 1. AUROC by sampling strategy across 12 weeks. The adaptive policy stays above the fixed schedule in 10 of 12 weeks.",
+     "raw": "Figure 1. AUROC by sampling strategy across 12 weeks. The adaptive policy stays above the fixed schedule in 10\nof 12 weeks.",
+     "method": "text_block",
+     "confidence": "high"
+    },
+    {
+     "page": 2,
+     "kind": "table",
+     "number": "Table 1",
+     "bbox": [
+      80.0,
+      500.0,
+      241.7,
+      552.2
+     ],
+     "text": "Table 1. Detection events by policy. Policy | Events detected | Samples/week Fixed | 9 of 18 | 60 Adaptive | 14 of 18 | 60",
+     "raw": "Table 1. Detection events by policy.\nPolicy | Events detected | Samples/week\nFixed | 9 of 18 | 60\nAdaptive | 14 of 18 | 60",
+     "method": "text_block",
+     "confidence": "high"
+    }
+   ],
+   "figures": [
+    {
+     "path": "$EXAMPLE_ROOT/work/figures/p2_Figure1.png",
+     "bbox": [
+      92.7,
+      146.0,
+      527.3,
+      394.0
+     ],
+     "px": [
+      1812,
+      1034
+     ],
+     "method": "image_bbox",
+     "confidence": "high",
+     "column": "full",
+     "page": 2,
+     "number": "Figure 1",
+     "caption": "Figure 1. AUROC by sampling strategy across 12 weeks. The adaptive policy stays above the fixed schedule in 10 of 12 weeks.",
+     "caption_bbox": [
+      80.0,
+      400.0,
+      535.2,
+      425.7
+     ]
+    }
+   ],
+   "full_text": "\n\n<!-- page 1 -->\n\nAdaptive Sampling for Low-Cost Water Quality Monitoring\nA. Rivera, B. Chen, C. Okafor\nAbstract\nFixed monitoring schedules visit each site twice per season, so short contamination peaks are missed. We evaluate\na two-stage adaptive sampler on 240 sites over 12 weeks. Adaptive sampling improved AUROC from 0.71 to 0.82\n(p = 0.003) and detected 14 of 18 contamination events, versus 9 under a fixed schedule.\n1 Introduction\nSurface-water monitoring budgets cap the number of site visits. Operators need a sampling policy that reallocates a\nfixed assay budget toward the sites most likely to be contaminated now.\n2 Methods\nWe monitored 240 river sites for 12 weeks. Each week a turbidity proxy is measured at every site. Stage 2 sends\nfull laboratory assays to the 25% highest-risk sites; the total assay budget is 60 samples per week.\n\n\n\n<!-- page 2 -->\n\n3 Results\nAcross 12 weeks the adaptive policy raised AUROC from 0.71 (95% CI 0.66-0.76) to 0.82 (0.78-0.86); p = 0.003.\nDetected contamination events rose from 9 to 14 of 18.\nFigure 1. AUROC by sampling strategy across 12 weeks. The adaptive policy stays above the fixed schedule in 10\nof 12 weeks.\nTable 1. Detection events by policy.\nPolicy | Events detected | Samples/week\nFixed | 9 of 18 | 60\nAdaptive | 14 of 18 | 60\n\n\n\n<!-- page 3 -->\n\n4 Discussion\nGains are concentrated in wet weeks (+0.14 AUROC); dry-week gains are negligible (+0.01, 95% CI crosses zero).\nThe benefit depends on forecast quality.\n5 Conclusion\nA cheap weekly risk score can reallocate a fixed assay budget and detect more contamination events without new\nlaboratory capacity.\n"
+  }
+ ],
+ "caption_count": 2,
+ "figure_count": 1
+}

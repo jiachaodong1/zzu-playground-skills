@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "deck_id": "example-deck",
+  "title": "Example: RTK signalling in 8 minutes",
+  "audience": "thesis defense",
+  "duration_min": 8,
+  "target_slides": 6,
+  "style": {
+    "font_family": "DejaVu Sans",
+    "title_size": 28,
+    "body_size": 18,
+    "small_size": 12,
+    "primary": "#1F3864",
+    "accent": "#2E75B6",
+    "text": "#222222",
+    "background": "#FFFFFF"
+  },
+  "slides": [
+    {
+      "id": "s1",
+      "layout": "title",
+      "title": "RTK signalling: what drives proliferation?",
+      "subtitle": "A synthetic example deck",
+      "notes": "Open with the question.",
+      "timing_s": 30
+    },
+    {
+      "id": "s2",
+      "layout": "bullets",
+      "title": "Question",
+      "claim": "RTK is the upstream node",
+      "bullets": [
+        "RTK signalling drives proliferation in the model system.",
+        "The upstream node is not established."
+      ],
+      "notes": "State the gap, then the question.",
+      "timing_s": 70,
+      "source": {
+        "doc": "example_sources.md",
+        "page": 1,
+        "quote": "RTK signalling drives proliferation in the model system."
+      }
+    },
+    {
+      "id": "s3",
+      "layout": "bullets",
+      "title": "Approach",
+      "bullets": [
+        "Four doses, triplicate measurements.",
+        "Wild type versus knockout."
+      ],
+      "notes": "Explain design choices only.",
+      "timing_s": 100,
+      "source": {
+        "doc": "example_sources.md",
+        "page": 1,
+        "quote": "We measured the response across four doses."
+      }
+    },
+    {
+      "id": "s4",
+      "layout": "bullets",
+      "title": "Result: 80% reduction with inhibitor",
+      "claim": "Inhibition of RTK reduced the signal by 80 percent.",
+      "bullets": [
+        "Inhibition of RTK reduced the signal by 80 percent.",
+        "The knockout response stayed low across doses."
+      ],
+      "notes": "Point to the number and its uncertainty.",
+      "timing_s": 150,
+      "source": {
+        "doc": "example_sources.md",
+        "page": 1,
+        "quote": "Inhibition of RTK reduced the signal by 80 percent."
+      }
+    },
+    {
+      "id": "s5",
+      "layout": "bullets",
+      "title": "Conclusion",
+      "claim": "Linear cascade model",
+      "bullets": [
+        "Our data support a linear cascade model.",
+        "Limitation: one cell line only."
+      ],
+      "notes": "Separate claim from caveat.",
+      "timing_s": 100,
+      "source": {
+        "doc": "example_sources.md",
+        "page": 1,
+        "quote": "Our data support a linear cascade model."
+      }
+    },
+    {
+      "id": "s6",
+      "layout": "closing",
+      "title": "Questions",
+      "subtitle": "Evidence map and speaker notes are in the deck.",
+      "notes": "Keep the evidence map open.",
+      "timing_s": 30
+    }
+  ],
+  "evidence_map": []
+}

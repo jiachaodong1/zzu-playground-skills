@@ -1,0 +1,19 @@
+{
+ "case_id": "SYN-EDIT-01",
+ "title": "EXAMPLE (synthetic, not an official case): Source-preserving edit (synthetic test)",
+ "mode": "edit",
+ "task": "Edit the supplied SVG: change the label SMAD3 to SMAD2 and replace COL1A1 with COL3A1. Keep all other elements and ids intact.",
+ "materials": [
+  "original.svg"
+ ],
+ "output_contract": [
+  "case_id",
+  "status",
+  "editable_source",
+  "export_artifact",
+  "content_map",
+  "compliance_checks",
+  "exceptions"
+ ],
+ "example_only": true
+}

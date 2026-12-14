@@ -1,0 +1,1115 @@
+{
+ "case_id": "selftest-synthetic",
+ "status": "partial",
+ "summary": "8 slides built from 8 plan slides; audit partial; export ok.",
+ "inputs": {
+  "input_dir": "$EXAMPLE_ROOT/in",
+  "template": "$EXAMPLE_ROOT/in/template.pptx",
+  "template_synthesized": false,
+  "starting_deck": null,
+  "sources": [
+   "$EXAMPLE_ROOT/in/paper.pdf"
+  ],
+  "constraints": {
+   "audience": "interdisciplinary seminar",
+   "duration_min": 8,
+   "slide_count": 8,
+   "language": null,
+   "output_contract": null,
+   "sources": [
+    "case.json:audience",
+    "case.json:duration_min",
+    "case.json:slide_count"
+   ],
+   "notes": []
+  },
+  "case_json": {
+   "case_id": "selftest-synthetic",
+   "title": "Adaptive Sampling for Low-Cost Water Quality Monitoring",
+   "audience": "interdisciplinary seminar",
+   "duration_min": 8,
+   "slide_count": 8
+  }
+ },
+ "outputs": {
+  "pptx": "$EXAMPLE_ROOT/out/deck.pptx",
+  "pdf": "$EXAMPLE_ROOT/out/deck.pdf",
+  "previews_dir": "$EXAMPLE_ROOT/out/previews",
+  "notes_md": "$EXAMPLE_ROOT/out/notes.md",
+  "evidence_map_json": "$EXAMPLE_ROOT/out/evidence_map.json",
+  "evidence_map_md": "$EXAMPLE_ROOT/out/evidence_map.md",
+  "audit_json": "$EXAMPLE_ROOT/out/audit.json",
+  "build_log": "$EXAMPLE_ROOT/out/build_log.json",
+  "render_report": "$EXAMPLE_ROOT/out/render_report.json",
+  "source_index": "$EXAMPLE_ROOT/out/source_index.json",
+  "template_profile": "$EXAMPLE_ROOT/out/template_profile.json",
+  "result_json": "$EXAMPLE_ROOT/out/result.json"
+ },
+ "deck": {
+  "slide_count": 8,
+  "slides": [
+   {
+    "index": 1,
+    "title": "Adaptive Sampling for Low-Cost Water Quality Monitoring",
+    "role": "title",
+    "layout": "Title Slide"
+   },
+   {
+    "index": 2,
+    "title": "We evaluate a two-stage adaptive sampler on 240 sites over 12 weeks.",
+    "role": "bullets",
+    "layout": "Title and Content"
+   },
+   {
+    "index": 3,
+    "title": "a two-stage adaptive sampler on 240 sites over 12 weeks.",
+    "role": "figure",
+    "layout": "Title and Content"
+   },
+   {
+    "index": 4,
+    "title": "Operators need a sampling policy that reallocates a fixed assay budget toward the sites most likely to be contaminated now.",
+    "role": "bullets",
+    "layout": "Title and Content"
+   },
+   {
+    "index": 5,
+    "title": "We monitored 240 river sites for 12 weeks.",
+    "role": "bullets",
+    "layout": "Title and Content"
+   },
+   {
+    "index": 6,
+    "title": "Across 12 weeks the adaptive policy raised AUROC from 0.71 (95% CI 0.66-0.76) to 0.82 (0.78-0.86); p = 0.003.",
+    "role": "bullets",
+    "layout": "Title and Content"
+   },
+   {
+    "index": 7,
+    "title": "Adaptive vs Fixed: Events detected 14 of 18 vs 9 of 18",
+    "role": "table",
+    "layout": "Title and Content"
+   },
+   {
+    "index": 8,
+    "title": "A cheap weekly risk score can reallocate a fixed assay budget and detect more contamination events without new laboratory capacity.",
+    "role": "conclusion",
+    "layout": "Title and Content"
+   }
+  ],
+  "layouts_used": [
+   "Title Slide",
+   "Title and Content"
+  ],
+  "continuation_slides": 0
+ },
+ "checks": {
+  "gates": {
+   "package": {
+    "status": "pass",
+    "detail": {
+     "slides": 8,
+     "slide_size_in": [
+      10.0,
+      7.5
+     ],
+     "template_slide_size_in": [
+      10.0,
+      7.5
+     ]
+    }
+   },
+   "theme_preserved": {
+    "status": "pass",
+    "detail": {
+     "theme_hashes_equal": true,
+     "contrast": {
+      "body_on_bg": 21.0,
+      "accent1_on_bg": 4.03
+     },
+     "fonts": {
+      "major": {
+       "requested": "Calibri",
+       "matched": "DejaVu Sans",
+       "exact": false,
+       "path": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+      },
+      "minor": {
+       "requested": "Calibri",
+       "matched": "DejaVu Sans",
+       "exact": false,
+       "path": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+      }
+     }
+    }
+   },
+   "layout_inheritance": {
+    "status": "pass",
+    "detail": {
+     "template_layout_parts": 11,
+     "slides_checked": 8
+    }
+   },
+   "text_fit": {
+    "status": "pass",
+    "detail": {
+     "overflow_count": 0,
+     "overflows": [],
+     "outside_slide": []
+    }
+   },
+   "no_overlap": {
+    "status": "pass",
+    "detail": {
+     "overlap_count": 0,
+     "overlaps": []
+    }
+   },
+   "content_coverage": {
+    "status": "pass",
+    "detail": {
+     "plan_slides": 8,
+     "with_evidence": 8,
+     "coverage": 1.0,
+     "problems": []
+    }
+   },
+   "figure_integrity": {
+    "status": "pass",
+    "detail": {
+     "pictures": [
+      {
+       "slide": 3,
+       "name": "Picture 6",
+       "px": [
+        1812,
+        1034
+       ],
+       "display_in": [
+        6.08,
+        3.47
+       ],
+       "aspect_native": 1.7524,
+       "aspect_display": 1.7524,
+       "aspect_delta": 0.0,
+       "crop": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "effective_dpi": 298.0
+      }
+     ],
+     "issues": 0,
+     "numbers_seen": [
+      {
+       "slide": 3,
+       "kind": "Figure",
+       "number": "1"
+      },
+      {
+       "slide": 3,
+       "kind": "Figure",
+       "number": "1"
+      },
+      {
+       "slide": 7,
+       "kind": "Table",
+       "number": "1"
+      }
+     ]
+    }
+   },
+   "readability": {
+    "status": "pass",
+    "detail": {
+     "body_floor_pt": 14.0,
+     "title_floor_pt": 22.0,
+     "aux_floor_pt": 9.0,
+     "violations": [],
+     "per_slide_min_pt": [
+      {
+       "slide": 1,
+       "body": null,
+       "title": 22.0,
+       "aux": null
+      },
+      {
+       "slide": 2,
+       "body": 14.0,
+       "title": 22.0,
+       "aux": 9.0
+      },
+      {
+       "slide": 3,
+       "body": null,
+       "title": 22.0,
+       "aux": 9.0
+      },
+      {
+       "slide": 4,
+       "body": 14.0,
+       "title": 22.0,
+       "aux": 9.0
+      },
+      {
+       "slide": 5,
+       "body": 14.0,
+       "title": 22.0,
+       "aux": 9.0
+      },
+      {
+       "slide": 6,
+       "body": 14.0,
+       "title": 22.0,
+       "aux": 9.0
+      },
+      {
+       "slide": 7,
+       "body": null,
+       "title": 22.0,
+       "aux": 9.0
+      },
+      {
+       "slide": 8,
+       "body": 14.0,
+       "title": 22.0,
+       "aux": 9.0
+      }
+     ]
+    }
+   },
+   "batch_consistency": {
+    "status": "pass",
+    "detail": {
+     "issues": [],
+     "footer": "Adaptive Sampling for Low-Cost Water Quality Monitoring",
+     "page_numbers": true
+    }
+   },
+   "grounding": {
+    "status": "warn",
+    "detail": {
+     "available": true,
+     "ungrounded_numbers": [],
+     "quote_issues": 2
+    }
+   },
+   "export_render": {
+    "status": "pass",
+    "detail": {
+     "status": "ok",
+     "pdf": "$EXAMPLE_ROOT/out/deck.pdf",
+     "renderer": null,
+     "pages": 8,
+     "expected_pages": 8,
+     "fonts": [
+      "DejaVuSans",
+      "DejaVuSans-Bold",
+      "LiberationSans"
+     ],
+     "substitutions": [
+      {
+       "family": "Calibri",
+       "role": "major_latin",
+       "pdf_fonts_present": [
+        "DejaVuSans",
+        "DejaVuSans-Bold",
+        "LiberationSans"
+       ]
+      },
+      {
+       "family": "Calibri",
+       "role": "minor_latin",
+       "pdf_fonts_present": [
+        "DejaVuSans",
+        "DejaVuSans-Bold",
+        "LiberationSans"
+       ]
+      }
+     ],
+     "per_slide_issues": 0
+    }
+   },
+   "slide_budget": {
+    "status": "pass",
+    "detail": {
+     "slides": 8,
+     "planned_limit": 8
+    }
+   },
+   "claim_per_slide": {
+    "status": "pass",
+    "detail": {
+     "content_slides": 7,
+     "fail": 0,
+     "warn": 0,
+     "slides": {}
+    }
+   },
+   "notes_distinct": {
+    "status": "pass",
+    "detail": {
+     "fail": 0,
+     "warn": 0,
+     "slides": {}
+    }
+   },
+   "figure_conclusion": {
+    "status": "pass",
+    "detail": {
+     "figure_and_table_slides": 2,
+     "fail": 0,
+     "warn": 0,
+     "slides": {}
+    }
+   }
+  },
+  "audit_status": "partial",
+  "errors": 0,
+  "warnings": 6,
+  "render_status": "ok",
+  "renderer": null,
+  "render_pages": 8,
+  "font_substitutions": [
+   {
+    "family": "Calibri",
+    "role": "major_latin",
+    "pdf_fonts_present": [
+     "DejaVuSans",
+     "DejaVuSans-Bold",
+     "LiberationSans"
+    ]
+   },
+   {
+    "family": "Calibri",
+    "role": "minor_latin",
+    "pdf_fonts_present": [
+     "DejaVuSans",
+     "DejaVuSans-Bold",
+     "LiberationSans"
+    ]
+   }
+  ],
+  "per_slide": [
+   {
+    "slide": 1,
+    "title": "Adaptive Sampling for Low-Cost Water Quality Monitoring",
+    "role": "title",
+    "layout": "Title Slide",
+    "claim": {
+     "status": "pass",
+     "reasons": []
+    },
+    "notes": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "body_tokens": 6,
+      "notes_tokens": 8,
+      "containment": 0.0,
+      "jaccard": 0.0,
+      "new_tokens": 8
+     }
+    },
+    "figure_link": null,
+    "text_fit": {
+     "status": "pass",
+     "overflows": []
+    },
+    "readability": {
+     "status": "pass",
+     "min_pt": {
+      "slide": 1,
+      "body": null,
+      "title": 22.0,
+      "aux": null
+     },
+     "violations": []
+    },
+    "render": {
+     "status": "pass",
+     "missing_text": 0,
+     "pictures": 0,
+     "preview": "$EXAMPLE_ROOT/out/previews/slide-01.png"
+    },
+    "overall": "pass"
+   },
+   {
+    "slide": 2,
+    "title": "We evaluate a two-stage adaptive sampler on 240 sites over 12 weeks.",
+    "role": "bullets",
+    "layout": "Title and Content",
+    "claim": {
+     "status": "pass",
+     "reasons": []
+    },
+    "notes": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "body_tokens": 34,
+      "notes_tokens": 17,
+      "containment": 0.0,
+      "jaccard": 0.0,
+      "new_tokens": 17
+     }
+    },
+    "figure_link": null,
+    "text_fit": {
+     "status": "pass",
+     "overflows": []
+    },
+    "readability": {
+     "status": "pass",
+     "min_pt": {
+      "slide": 2,
+      "body": 14.0,
+      "title": 22.0,
+      "aux": 9.0
+     },
+     "violations": []
+    },
+    "render": {
+     "status": "pass",
+     "missing_text": 0,
+     "pictures": 0,
+     "preview": "$EXAMPLE_ROOT/out/previews/slide-02.png"
+    },
+    "overall": "pass"
+   },
+   {
+    "slide": 3,
+    "title": "a two-stage adaptive sampler on 240 sites over 12 weeks.",
+    "role": "figure",
+    "layout": "Title and Content",
+    "claim": {
+     "status": "pass",
+     "reasons": []
+    },
+    "notes": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "body_tokens": 18,
+      "notes_tokens": 29,
+      "containment": 0.389,
+      "jaccard": 0.175,
+      "new_tokens": 22
+     }
+    },
+    "figure_link": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "takeaway_chars": 56,
+      "caption_chars": 123,
+      "shared_tokens": 7,
+      "takeaway": "a two-stage adaptive sampler on 240 sites over 12 weeks.",
+      "caption": "Figure 1. AUROC by sampling strategy across 12 weeks. The adaptive policy stays above the fixed schedule in 10 of 12 weeks."
+     },
+     "kind": "figure",
+     "number": "Figure 1",
+     "caption": "Figure 1. AUROC by sampling strategy across 12 weeks. The adaptive policy stays above the fixed schedule in 10 of 12 weeks.",
+     "rendered": true
+    },
+    "text_fit": {
+     "status": "pass",
+     "overflows": []
+    },
+    "readability": {
+     "status": "pass",
+     "min_pt": {
+      "slide": 3,
+      "body": null,
+      "title": 22.0,
+      "aux": 9.0
+     },
+     "violations": []
+    },
+    "render": {
+     "status": "pass",
+     "missing_text": 0,
+     "pictures": 1,
+     "preview": "$EXAMPLE_ROOT/out/previews/slide-03.png"
+    },
+    "overall": "pass"
+   },
+   {
+    "slide": 4,
+    "title": "Operators need a sampling policy that reallocates a fixed assay budget toward the sites most likely to be contaminated now.",
+    "role": "bullets",
+    "layout": "Title and Content",
+    "claim": {
+     "status": "pass",
+     "reasons": []
+    },
+    "notes": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "body_tokens": 20,
+      "notes_tokens": 17,
+      "containment": 0.0,
+      "jaccard": 0.0,
+      "new_tokens": 17
+     }
+    },
+    "figure_link": null,
+    "text_fit": {
+     "status": "pass",
+     "overflows": []
+    },
+    "readability": {
+     "status": "pass",
+     "min_pt": {
+      "slide": 4,
+      "body": 14.0,
+      "title": 22.0,
+      "aux": 9.0
+     },
+     "violations": []
+    },
+    "render": {
+     "status": "pass",
+     "missing_text": 0,
+     "pictures": 0,
+     "preview": "$EXAMPLE_ROOT/out/previews/slide-04.png"
+    },
+    "overall": "pass"
+   },
+   {
+    "slide": 5,
+    "title": "We monitored 240 river sites for 12 weeks.",
+    "role": "bullets",
+    "layout": "Title and Content",
+    "claim": {
+     "status": "pass",
+     "reasons": []
+    },
+    "notes": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "body_tokens": 24,
+      "notes_tokens": 17,
+      "containment": 0.0,
+      "jaccard": 0.0,
+      "new_tokens": 17
+     }
+    },
+    "figure_link": null,
+    "text_fit": {
+     "status": "pass",
+     "overflows": []
+    },
+    "readability": {
+     "status": "pass",
+     "min_pt": {
+      "slide": 5,
+      "body": 14.0,
+      "title": 22.0,
+      "aux": 9.0
+     },
+     "violations": []
+    },
+    "render": {
+     "status": "pass",
+     "missing_text": 0,
+     "pictures": 0,
+     "preview": "$EXAMPLE_ROOT/out/previews/slide-05.png"
+    },
+    "overall": "pass"
+   },
+   {
+    "slide": 6,
+    "title": "Across 12 weeks the adaptive policy raised AUROC from 0.71 (95% CI 0.66-0.76) to 0.82 (0.78-0.86); p = 0.003.",
+    "role": "bullets",
+    "layout": "Title and Content",
+    "claim": {
+     "status": "pass",
+     "reasons": []
+    },
+    "notes": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "body_tokens": 29,
+      "notes_tokens": 16,
+      "containment": 0.0,
+      "jaccard": 0.0,
+      "new_tokens": 16
+     }
+    },
+    "figure_link": null,
+    "text_fit": {
+     "status": "pass",
+     "overflows": []
+    },
+    "readability": {
+     "status": "pass",
+     "min_pt": {
+      "slide": 6,
+      "body": 14.0,
+      "title": 22.0,
+      "aux": 9.0
+     },
+     "violations": []
+    },
+    "render": {
+     "status": "pass",
+     "missing_text": 0,
+     "pictures": 0,
+     "preview": "$EXAMPLE_ROOT/out/previews/slide-06.png"
+    },
+    "overall": "pass"
+   },
+   {
+    "slide": 7,
+    "title": "Adaptive vs Fixed: Events detected 14 of 18 vs 9 of 18",
+    "role": "table",
+    "layout": "Title and Content",
+    "claim": {
+     "status": "pass",
+     "reasons": []
+    },
+    "notes": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "body_tokens": 13,
+      "notes_tokens": 26,
+      "containment": 0.154,
+      "jaccard": 0.054,
+      "new_tokens": 24
+     }
+    },
+    "figure_link": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "takeaway_chars": 54,
+      "caption_chars": 36,
+      "shared_tokens": 6,
+      "takeaway": "Adaptive vs Fixed: Events detected 14 of 18 vs 9 of 18",
+      "caption": "Table 1. Detection events by policy."
+     },
+     "kind": "table",
+     "number": "1",
+     "caption": "Table 1. Detection events by policy.",
+     "rendered": true
+    },
+    "text_fit": {
+     "status": "pass",
+     "overflows": []
+    },
+    "readability": {
+     "status": "pass",
+     "min_pt": {
+      "slide": 7,
+      "body": null,
+      "title": 22.0,
+      "aux": 9.0
+     },
+     "violations": []
+    },
+    "render": {
+     "status": "pass",
+     "missing_text": 0,
+     "pictures": 0,
+     "preview": "$EXAMPLE_ROOT/out/previews/slide-07.png"
+    },
+    "overall": "pass"
+   },
+   {
+    "slide": 8,
+    "title": "A cheap weekly risk score can reallocate a fixed assay budget and detect more contamination events without new laboratory capacity.",
+    "role": "conclusion",
+    "layout": "Title and Content",
+    "claim": {
+     "status": "pass",
+     "reasons": []
+    },
+    "notes": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "body_tokens": 15,
+      "notes_tokens": 13,
+      "containment": 0.0,
+      "jaccard": 0.0,
+      "new_tokens": 13
+     }
+    },
+    "figure_link": null,
+    "text_fit": {
+     "status": "pass",
+     "overflows": []
+    },
+    "readability": {
+     "status": "pass",
+     "min_pt": {
+      "slide": 8,
+      "body": 14.0,
+      "title": 22.0,
+      "aux": 9.0
+     },
+     "violations": []
+    },
+    "render": {
+     "status": "pass",
+     "missing_text": 0,
+     "pictures": 0,
+     "preview": "$EXAMPLE_ROOT/out/previews/slide-08.png"
+    },
+    "overall": "pass"
+   }
+  ],
+  "slide_quality_summary": {
+   "slides_with_failure": [],
+   "slides_with_warning": [],
+   "overflow_slides": [],
+   "claim_fail_slides": [],
+   "notes_fail_slides": [],
+   "figure_link_fail_slides": []
+  }
+ },
+ "evidence": {
+  "slide_count": 8,
+  "unresolved_locators": 2,
+  "status": "partial"
+ },
+ "sources": [
+  {
+   "path": "$EXAMPLE_ROOT/in/paper.pdf",
+   "sha256": "8599ff1a119d177985df2bb8d2650af6c50ff6bc7f7dd4194c5cd81f0d66d31e"
+  }
+ ],
+ "uncertainties": [
+  "no authored plan: built from auto_plan.py extractive draft; review claims and figures against the source",
+  "theme: contrast accent1_on_bg=4.03 below 4.5 (body text)",
+  "theme: theme major font 'Calibri' is not installed; renderer will substitute 'DejaVu Sans'",
+  "theme: theme minor font 'Calibri' is not installed; renderer will substitute 'DejaVu Sans'",
+  "grounding: plan slide 1: evidence quote is not verbatim in the source; verify before presenting",
+  "grounding: plan slide 2: evidence quote is not verbatim in the source; verify before presenting",
+  "grounding: plan slide 3: quote found in source but not on cited page 2"
+ ],
+ "changes": {
+  "plan_path_resolutions": [],
+  "build_decisions": [
+   {
+    "slide": 1,
+    "decision": "title_fit",
+    "base_pt": 44.0,
+    "chosen_scale": 0.5,
+    "overflow": false,
+    "estimated_height_in": 0.84,
+    "box_h_in": 1.6076,
+    "explicit_font_size": true
+   },
+   {
+    "slide": 2,
+    "decision": "title_fit",
+    "base_pt": 44.0,
+    "chosen_scale": 0.5,
+    "overflow": false,
+    "estimated_height_in": 0.84,
+    "box_h_in": 1.25,
+    "explicit_font_size": true
+   },
+   {
+    "slide": 2,
+    "decision": "body_fit",
+    "placeholder_idx": 1,
+    "base_pt_l1": 32.0,
+    "chosen_scale": 0.438,
+    "overflow": false,
+    "estimated_height_in": 1.37,
+    "box_h_in": 4.9497,
+    "paragraphs": 3,
+    "explicit_font_size": true
+   },
+   {
+    "slide": 3,
+    "decision": "title_fit",
+    "base_pt": 44.0,
+    "chosen_scale": 0.5,
+    "overflow": false,
+    "estimated_height_in": 0.84,
+    "box_h_in": 1.25,
+    "explicit_font_size": true
+   },
+   {
+    "slide": 4,
+    "decision": "title_fit",
+    "base_pt": 44.0,
+    "chosen_scale": 0.5,
+    "overflow": false,
+    "estimated_height_in": 1.21,
+    "box_h_in": 1.25,
+    "explicit_font_size": true
+   },
+   {
+    "slide": 4,
+    "decision": "body_fit",
+    "placeholder_idx": 1,
+    "base_pt_l1": 32.0,
+    "chosen_scale": 0.438,
+    "overflow": false,
+    "estimated_height_in": 0.84,
+    "box_h_in": 4.9497,
+    "paragraphs": 2,
+    "explicit_font_size": true
+   },
+   {
+    "slide": 5,
+    "decision": "title_fit",
+    "base_pt": 44.0,
+    "chosen_scale": 0.5,
+    "overflow": false,
+    "estimated_height_in": 0.47,
+    "box_h_in": 1.25,
+    "explicit_font_size": true
+   },
+   {
+    "slide": 5,
+    "decision": "body_fit",
+    "placeholder_idx": 1,
+    "base_pt_l1": 32.0,
+    "chosen_scale": 0.438,
+    "overflow": false,
+    "estimated_height_in": 0.84,
+    "box_h_in": 4.9497,
+    "paragraphs": 2,
+    "explicit_font_size": true
+   },
+   {
+    "slide": 6,
+    "decision": "title_fit",
+    "base_pt": 44.0,
+    "chosen_scale": 0.5,
+    "overflow": false,
+    "estimated_height_in": 0.84,
+    "box_h_in": 1.25,
+    "explicit_font_size": true
+   },
+   {
+    "slide": 6,
+    "decision": "body_fit",
+    "placeholder_idx": 1,
+    "base_pt_l1": 32.0,
+    "chosen_scale": 0.438,
+    "overflow": false,
+    "estimated_height_in": 0.91,
+    "box_h_in": 4.9497,
+    "paragraphs": 3,
+    "explicit_font_size": true
+   },
+   {
+    "slide": 7,
+    "decision": "title_fit",
+    "base_pt": 44.0,
+    "chosen_scale": 0.5,
+    "overflow": false,
+    "estimated_height_in": 0.47,
+    "box_h_in": 1.25,
+    "explicit_font_size": true
+   },
+   {
+    "slide": 8,
+    "decision": "title_fit",
+    "base_pt": 44.0,
+    "chosen_scale": 0.5,
+    "overflow": false,
+    "estimated_height_in": 1.21,
+    "box_h_in": 1.25,
+    "explicit_font_size": true
+   },
+   {
+    "slide": 8,
+    "decision": "body_fit",
+    "placeholder_idx": 1,
+    "base_pt_l1": 32.0,
+    "chosen_scale": 0.438,
+    "overflow": false,
+    "estimated_height_in": 0.54,
+    "box_h_in": 4.9497,
+    "paragraphs": 1,
+    "explicit_font_size": true
+   }
+  ],
+  "removed_template_slides": null,
+  "theme_unchanged": true
+ },
+ "artifacts": [
+  {
+   "path": "audit.json",
+   "bytes": 18051,
+   "sha256": "fdd4c06e1947cfe9584e210b95ca6c0497dd756c51d6397bfb745018e71d6936"
+  },
+  {
+   "path": "audit.md",
+   "bytes": 1081,
+   "sha256": "28f51f5d2a210816762500e9cdb87302b984a856813e0439e0fdefe908ff644f"
+  },
+  {
+   "path": "build_log.json",
+   "bytes": 10370,
+   "sha256": "9497736791a85438906f2e8890b4b38aa9eb9eb4461e988623beb0b3343cc81d"
+  },
+  {
+   "path": "deck.pdf",
+   "bytes": 79113,
+   "sha256": "493ea75b69ae4c590ec89407523e5b76b73aae30426dca30133eadff7ae4cd04"
+  },
+  {
+   "path": "deck.pptx",
+   "bytes": 60149,
+   "sha256": "3186955862c5e320334ae7fad7a4e2463a1e04609c898dcc85aaa43d71e088cf"
+  },
+  {
+   "path": "evidence_map.json",
+   "bytes": 23532,
+   "sha256": "b552084aa268de7e7ed9b953e326c7250795cc9355181dde02daee34b29ebcb4"
+  },
+  {
+   "path": "evidence_map.md",
+   "bytes": 2670,
+   "sha256": "9074d243e9fb9ffbc6f8686592ca2c0079ab2ca19085fa198b4467153fd90d69"
+  },
+  {
+   "path": "figures/p2_Figure1.png",
+   "bytes": 15846,
+   "sha256": "a482c3389054c8fb2cc9d0141e8ab66592063c39f547b804d758b364df7e452a"
+  },
+  {
+   "path": "inputs.json",
+   "bytes": 3541,
+   "sha256": "cad70502e3aa5f4e37bdbec0600277f78106e8780e94308d46812ac53349d535"
+  },
+  {
+   "path": "notes.md",
+   "bytes": 5763,
+   "sha256": "bb306452d33e2d1d8cea58e7f614aaf143160ba2a855dc65412d8a7ec8189448"
+  },
+  {
+   "path": "plan.json",
+   "bytes": 9810,
+   "sha256": "f4c88e1fff4d21d0d048732e7460fc269debcd35a5aac8dedf2d1ed07f6a5008"
+  },
+  {
+   "path": "previews/slide-01.png",
+   "bytes": 18326,
+   "sha256": "c048d6990f27ca541298dc1f47318b14f0c5cc4bc0f0a17aba252d5c7dc88c23"
+  },
+  {
+   "path": "previews/slide-02.png",
+   "bytes": 57760,
+   "sha256": "fda267909d10516322f4ae1ddfab231e95af0b346e2d706ddb12e54a4c7d3d77"
+  },
+  {
+   "path": "previews/slide-03.png",
+   "bytes": 56537,
+   "sha256": "497c98aa73d4d94b5543d6b2153ea1af317d9fed28c9ca85e02c1ec149375840"
+  },
+  {
+   "path": "previews/slide-04.png",
+   "bytes": 52903,
+   "sha256": "b9d8e2ee2b41e840339e183dd3c169a7c80abe2661eacaef6c78ba9bd5950013"
+  },
+  {
+   "path": "previews/slide-05.png",
+   "bytes": 37405,
+   "sha256": "8f38e31f027a0d5623334c730c1a13b3b4db680487f8ff67c2a8e27d5e4e5c13"
+  },
+  {
+   "path": "previews/slide-06.png",
+   "bytes": 54649,
+   "sha256": "ec478cfc5488b050688d3c2e29b6bec27c34be373e32b812ef1af009b135caa3"
+  },
+  {
+   "path": "previews/slide-07.png",
+   "bytes": 44303,
+   "sha256": "47fd2e2254fcbceeb314974d0ffb72a3b1086566d6643dec81db5de2c8109322"
+  },
+  {
+   "path": "previews/slide-08.png",
+   "bytes": 47380,
+   "sha256": "27835ad1cd25ce4c9249056a0ea82ddadb6312c14321e5b9327108d501cb24d7"
+  },
+  {
+   "path": "render_report.json",
+   "bytes": 5342,
+   "sha256": "a3afb24046dcc29fa1491b3fffdda6b11a429bfd9911970601c1e2d3cd49575e"
+  },
+  {
+   "path": "slide_manifest.json",
+   "bytes": 29961,
+   "sha256": "481fcaf533be6d0a72de3dccdc41620e178d0dcd39eb9471ef7c0417196b0d34"
+  },
+  {
+   "path": "source_index.json",
+   "bytes": 9811,
+   "sha256": "b7e7e7649f3ae4a17e9b9a7006bb3ae5d24d4719d57448c39a4e443c3f31a600"
+  },
+  {
+   "path": "source_text.md",
+   "bytes": 1666,
+   "sha256": "fd6988efcec5a629c13b18e394c99069c31eeb3eb7c340c479ff8a463de8ddb4"
+  },
+  {
+   "path": "template_profile.json",
+   "bytes": 37969,
+   "sha256": "19000bff55e566719d94201540a19ec58154b266571f9f730612f6f3919777e7"
+  },
+  {
+   "path": "template_profile.md",
+   "bytes": 1383,
+   "sha256": "babdba0e6a2e8f778d5cc6c8d1b79a83fab64be6ba89a2a9017df965df860915"
+  }
+ ],
+ "steps": [
+  {
+   "script": "discover_inputs.py",
+   "returncode": 0,
+   "stderr_tail": ""
+  },
+  {
+   "script": "template_introspect.py",
+   "returncode": 0,
+   "stderr_tail": ""
+  },
+  {
+   "script": "source_index.py",
+   "returncode": 0,
+   "stderr_tail": ""
+  },
+  {
+   "script": "auto_plan.py",
+   "returncode": 0,
+   "stderr_tail": ""
+  },
+  {
+   "script": "build_deck.py",
+   "returncode": 0,
+   "stderr_tail": ""
+  },
+  {
+   "script": "render_export.py",
+   "returncode": 0,
+   "stderr_tail": ""
+  },
+  {
+   "script": "audit_deck.py",
+   "returncode": 0,
+   "stderr_tail": ""
+  },
+  {
+   "script": "make_evidence.py",
+   "returncode": 0,
+   "stderr_tail": ""
+  }
+ ],
+ "limitations": []
+}

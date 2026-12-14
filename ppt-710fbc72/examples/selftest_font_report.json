@@ -1,0 +1,185 @@
+{
+  "case_id": "selftest-synthetic",
+  "gates": {
+    "theme_preserved": {
+      "status": "pass",
+      "detail": {
+        "theme_hashes_equal": true,
+        "contrast": {
+          "body_on_bg": 21.0,
+          "accent1_on_bg": 4.03
+        },
+        "fonts": {
+          "major": {
+            "requested": "Calibri",
+            "matched": "DejaVu Sans",
+            "exact": false,
+            "path": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+          },
+          "minor": {
+            "requested": "Calibri",
+            "matched": "DejaVu Sans",
+            "exact": false,
+            "path": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+          }
+        }
+      }
+    },
+    "font_substitution": {
+      "status": "pass",
+      "detail": {
+        "fonts": [
+          {
+            "family": "Calibri",
+            "roles": [
+              "theme_major_latin",
+              "theme_minor_latin"
+            ],
+            "present_in_pdf": false,
+            "pdf_family": null,
+            "requested": "Calibri",
+            "matched": "DejaVu Sans",
+            "path": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+            "exact": false,
+            "fc_match": true,
+            "matched_family": "DejaVu Sans",
+            "font_file": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+            "installed": false
+          }
+        ],
+        "not_installed": [
+          "Calibri"
+        ],
+        "export_substitutions": [
+          {
+            "family": "Calibri",
+            "roles": [
+              "theme_major_latin",
+              "theme_minor_latin"
+            ],
+            "matched": "DejaVu Sans",
+            "present_in_pdf": false
+          }
+        ],
+        "replacement_chars": 0,
+        "note": "Theme/declared fonts stay in the PPTX; the PDF font list is compared against them and every substitution is recorded. A missing font is a warning on the theme gate, not a silent swap.",
+        "broken_text_fonts": [
+          "Calibri"
+        ]
+      }
+    }
+  },
+  "pptx_font_inventory": [
+    {
+      "family": "Calibri",
+      "roles": [
+        "theme_major_latin",
+        "theme_minor_latin"
+      ],
+      "present_in_pdf": false,
+      "pdf_family": null,
+      "requested": "Calibri",
+      "matched": "DejaVu Sans",
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+      "exact": false,
+      "fc_match": true
+    }
+  ],
+  "pdf_fonts": [
+    "DejaVuSans",
+    "DejaVuSans-Bold",
+    "LiberationSans"
+  ],
+  "substitutions": [
+    {
+      "family": "Calibri",
+      "roles": [
+        "theme_major_latin",
+        "theme_minor_latin"
+      ],
+      "installed": false,
+      "matched_for_export": "DejaVu Sans",
+      "pdf_fonts_present": [
+        "DejaVuSans",
+        "DejaVuSans-Bold",
+        "LiberationSans"
+      ],
+      "reason": "font not installed; the renderer substituted"
+    }
+  ],
+  "per_slide": [
+    {
+      "slide": 1,
+      "fonts": [
+        "DejaVuSans",
+        "DejaVuSans-Bold",
+        "LiberationSans"
+      ],
+      "replacement_chars": 0
+    },
+    {
+      "slide": 2,
+      "fonts": [
+        "DejaVuSans",
+        "DejaVuSans-Bold",
+        "LiberationSans"
+      ],
+      "replacement_chars": 0
+    },
+    {
+      "slide": 3,
+      "fonts": [
+        "DejaVuSans",
+        "DejaVuSans-Bold",
+        "LiberationSans"
+      ],
+      "replacement_chars": 0
+    },
+    {
+      "slide": 4,
+      "fonts": [
+        "DejaVuSans",
+        "DejaVuSans-Bold",
+        "LiberationSans"
+      ],
+      "replacement_chars": 0
+    },
+    {
+      "slide": 5,
+      "fonts": [
+        "DejaVuSans",
+        "DejaVuSans-Bold",
+        "LiberationSans"
+      ],
+      "replacement_chars": 0
+    },
+    {
+      "slide": 6,
+      "fonts": [
+        "DejaVuSans",
+        "DejaVuSans-Bold",
+        "LiberationSans"
+      ],
+      "replacement_chars": 0
+    },
+    {
+      "slide": 7,
+      "fonts": [
+        "DejaVuSans",
+        "DejaVuSans-Bold",
+        "LiberationSans"
+      ],
+      "replacement_chars": 0
+    },
+    {
+      "slide": 8,
+      "fonts": [
+        "DejaVuSans",
+        "DejaVuSans-Bold",
+        "LiberationSans"
+      ],
+      "replacement_chars": 0
+    }
+  ],
+  "note": "The PPTX keeps the template/theme fonts. The PDF font list is read back and every substitution is listed here; text loss / replacement glyphs fail the font_substitution gate."
+}

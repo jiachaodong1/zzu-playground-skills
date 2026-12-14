@@ -1,0 +1,27 @@
+{
+  "id": "challenge-1bd90d8a",
+  "slug": "source-value-data-charts",
+  "family": "chart",
+  "title_zh": "科研数据图表生成与编辑 Skill",
+  "title_en": "Source-Value Data Charts",
+  "desc": "Turn source tables/data into publication charts whose values, units, error bars, legend and colors are traceable to the source, and keep an editable chart source.",
+  "workorder": "source_value_chart",
+  "roles": [
+    "dataset",
+    "note",
+    "annotation"
+  ],
+  "relations": [
+    "association"
+  ],
+  "figure_types": "bar, grouped/stacked bar, line, scatter, box/violin, heatmap, dose-response",
+  "pitfalls": "values not matching the source table; missing or wrong units; legend categories different from data series; undefined error bars; misleading truncated axes; colorblind-unsafe palettes",
+  "validation": "series values vs source rows (1e-6 tolerance); axis units; legend/series one-to-one; error-bar meaning; axis ranges; colorblind palette; row/column provenance",
+  "key_rules": [
+    "Every series must declare `name`, `values`, `color`, and a `source` pointing to the table/file and row range it came from.",
+    "Axis labels must include units; if the source uses a log scale or normalized units, state it in `chart` and `notes`.",
+    "Use a colorblind-safe palette and one color per series; never reuse a color for two categories.",
+    "If the case asks to edit an existing chart, preserve the original chart's category order, axis scale and series ids; patch the spec instead of re-deriving it."
+  ],
+  "max_text_chars": 4000
+}

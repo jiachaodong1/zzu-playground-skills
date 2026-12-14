@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "figure_id": "example-signaling",
+  "kind": "schematic",
+  "mode": "generate",
+  "title": "Example: RTK to MAPK signalling",
+  "subtitle": "Synthetic demo spec — not a formal case",
+  "canvas": {"width": 1200, "height": 640, "background": "#FFFFFF", "units_per_inch": 100},
+  "style": {
+    "font_family": "DejaVu Sans",
+    "base_font_size": 20,
+    "title_font_size": 28,
+    "legend_font_size": 16,
+    "line_width": 2.2,
+    "palette": {"activation": "#2E7D32"}
+  },
+  "layout": {"direction": "LR", "rank_gap": 110, "node_gap": 40, "margin": 60, "auto": true},
+  "layers": [
+    {"id": "layer-main", "label": "main", "z": 1},
+    {"id": "layer-legend", "label": "legend", "z": 9}
+  ],
+  "nodes": [
+    {
+      "id": "n-rtk",
+      "label": "RTK (receptor)",
+      "layer": "layer-main",
+      "role": "entity",
+      "shape": "rounded",
+      "x": 120, "y": 250, "w": 260, "h": 84,
+      "style": {"fill": "#E3F2FD", "stroke": "#1565C0", "text_color": "#0D47A1"},
+      "source": {"doc": "example_sources.md", "page": 1, "block": "d1-p1-b4",
+                 "quote": "Receptor tyrosine kinase (RTK) activates RAS at the plasma membrane."},
+      "status": "reported",
+      "confidence": 0.95
+    },
+    {
+      "id": "n-ras",
+      "label": "RAS",
+      "layer": "layer-main",
+      "role": "entity",
+      "shape": "rounded",
+      "x": 500, "y": 250, "w": 180, "h": 84,
+      "style": {"fill": "#FFF3E0", "stroke": "#EF6C00", "text_color": "#E65100"},
+      "source": {"doc": "example_sources.md", "page": 1, "block": "d1-p1-b6",
+                 "quote": "RAS activates MAPK through a kinase cascade."},
+      "status": "reported",
+      "confidence": 0.95
+    },
+    {
+      "id": "n-mapk",
+      "label": "MAPK",
+      "layer": "layer-main",
+      "role": "entity",
+      "shape": "rounded",
+      "x": 800, "y": 250, "w": 180, "h": 84,
+      "style": {"fill": "#E8F5E9", "stroke": "#2E7D32", "text_color": "#1B5E20"},
+      "source": {"doc": "example_sources.md", "page": 1, "block": "d1-p1-b6",
+                 "quote": "RAS activates MAPK through a kinase cascade."},
+      "status": "reported",
+      "confidence": 0.95
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-rtk-ras",
+      "from": "n-rtk", "to": "n-ras", "kind": "activation",
+      "label": "activates",
+      "layer": "layer-main",
+      "route": "orthogonal",
+      "source": {"doc": "example_sources.md", "page": 1, "block": "d1-p1-b4",
+                 "quote": "Receptor tyrosine kinase (RTK) activates RAS at the plasma membrane."},
+      "status": "reported",
+      "confidence": 0.95
+    },
+    {
+      "id": "e-ras-mapk",
+      "from": "n-ras", "to": "n-mapk", "kind": "activation",
+      "label": "kinase cascade",
+      "layer": "layer-main",
+      "route": "orthogonal",
+      "source": {"doc": "example_sources.md", "page": 1, "block": "d1-p1-b6",
+                 "quote": "RAS activates MAPK through a kinase cascade."},
+      "status": "reported",
+      "confidence": 0.95
+    }
+  ],
+  "groups": [
+    {
+      "id": "g-plasma-membrane",
+      "label": "plasma membrane",
+      "members": ["n-rtk", "n-ras"],
+      "layer": "layer-main"
+    }
+  ],
+  "legend": [
+    {"key": "entity", "label": "Entity", "color": "#90CAF9", "shape": "box"},
+    {"key": "activation", "label": "Activates", "color": "#2E7D32", "shape": "arrow"}
+  ],
+  "exports": {"formats": ["svg", "png", "pdf"], "png_dpi": 300,
+              "pdf_font_embed": true, "color_space": "sRGB", "svg_text_as_text": true},
+  "provenance": {
+    "created_by": "editable-research-schematics example",
+    "sources": ["example_sources.md"],
+    "notes": ["Synthetic demo; quotes come from examples/example_sources.md."]
+  }
+}

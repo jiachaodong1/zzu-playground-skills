@@ -1,0 +1,779 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://play.bohrium.com/schemas/editable-research-schematics/figure_spec/v1",
+  "title": "Editable Research Schematic Spec",
+  "version": "1.0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "figure_id",
+    "kind",
+    "canvas",
+    "layers",
+    "legend"
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "figure_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "enum": [
+        "schematic",
+        "chart",
+        "composite"
+      ]
+    },
+    "mode": {
+      "enum": [
+        "generate",
+        "edit"
+      ],
+      "default": "generate"
+    },
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "canvas": {
+      "type": "object",
+      "required": [
+        "width",
+        "height"
+      ],
+      "properties": {
+        "width": {
+          "type": "number",
+          "minimum": 200
+        },
+        "height": {
+          "type": "number",
+          "minimum": 150
+        },
+        "background": {
+          "type": "string",
+          "default": "#FFFFFF"
+        },
+        "units_per_inch": {
+          "type": "number",
+          "default": 100
+        }
+      }
+    },
+    "style": {
+      "type": "object",
+      "properties": {
+        "font_family": {
+          "type": "string",
+          "default": "DejaVu Sans"
+        },
+        "cjk_font_family": {
+          "type": "string",
+          "default": "Noto Sans CJK SC"
+        },
+        "base_font_size": {
+          "type": "number",
+          "default": 20
+        },
+        "title_font_size": {
+          "type": "number",
+          "default": 30
+        },
+        "legend_font_size": {
+          "type": "number",
+          "default": 16
+        },
+        "line_width": {
+          "type": "number",
+          "default": 2.2
+        },
+        "palette": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "layout": {
+      "type": "object",
+      "properties": {
+        "direction": {
+          "enum": [
+            "LR",
+            "TB"
+          ],
+          "default": "LR"
+        },
+        "rank_gap": {
+          "type": "number",
+          "default": 120
+        },
+        "node_gap": {
+          "type": "number",
+          "default": 40
+        },
+        "margin": {
+          "type": "number",
+          "default": 60
+        },
+        "auto": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    },
+    "layers": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^layer-[A-Za-z0-9_\\-]+$"
+          },
+          "label": {
+            "type": "string"
+          },
+          "z": {
+            "type": "number",
+            "default": 0
+          },
+          "locked": {
+            "type": "boolean",
+            "default": false
+          }
+        }
+      }
+    },
+    "source": {
+      "$ref": "#/definitions/source"
+    },
+    "groups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "members"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "members": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "layer": {
+            "type": "string"
+          },
+          "style": {
+            "type": "object"
+          },
+          "source": {
+            "$ref": "#/definitions/source"
+          }
+        }
+      }
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/node"
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/edge"
+      }
+    },
+    "legend": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "key",
+          "label"
+        ],
+        "properties": {
+          "key": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "color": {
+            "type": "string"
+          },
+          "shape": {
+            "enum": [
+              "box",
+              "ellipse",
+              "diamond",
+              "arrow",
+              "tbar",
+              "line",
+              "dot",
+              "none"
+            ]
+          },
+          "kind": {
+            "type": "string"
+          },
+          "source": {
+            "$ref": "#/definitions/source"
+          }
+        }
+      }
+    },
+    "data": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "source": {
+          "type": "string"
+        },
+        "x": {
+          "type": "string"
+        },
+        "x_unit": {
+          "type": "string"
+        },
+        "y_unit": {
+          "type": "string"
+        },
+        "categories": {
+          "type": "array"
+        },
+        "series": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "values"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "values": {
+                "type": "array"
+              },
+              "errors": {
+                "type": "array"
+              },
+              "color": {
+                "type": "string"
+              },
+              "marker": {
+                "type": "string"
+              },
+              "source": {
+                "$ref": "#/definitions/source"
+              },
+              "error_kind": {
+                "type": "string"
+              },
+              "sample_sizes": {
+                "type": "array",
+                "items": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                }
+              },
+              "cell_sources": {
+                "type": "array",
+                "items": {
+                  "type": "object"
+                }
+              },
+              "replicates": {
+                "type": "array",
+                "items": {
+                  "type": "array"
+                }
+              },
+              "unit": {
+                "type": "string"
+              },
+              "header": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "row_map": {
+          "type": "object"
+        },
+        "significance": {
+          "type": "array"
+        }
+      }
+    },
+    "chart": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "enum": [
+            "bar",
+            "line",
+            "scatter",
+            "bar_grouped",
+            "bar_stacked",
+            "box",
+            "heatmap"
+          ],
+          "default": "bar"
+        },
+        "x_label": {
+          "type": "string"
+        },
+        "y_label": {
+          "type": "string"
+        },
+        "log_x": {
+          "type": "boolean",
+          "default": false
+        },
+        "log_y": {
+          "type": "boolean",
+          "default": false
+        },
+        "show_legend": {
+          "type": "boolean",
+          "default": true
+        },
+        "x_tick_rotation": {
+          "type": "number",
+          "default": 0
+        },
+        "error_bars": {
+          "type": "boolean",
+          "default": false
+        },
+        "reference_lines": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "value": {
+                "type": "number"
+              },
+              "axis": {
+                "enum": [
+                  "x",
+                  "y"
+                ]
+              },
+              "label": {
+                "type": "string"
+              },
+              "style": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "error_bar_kind": {
+          "type": "string",
+          "description": "SD, SEM, 95% CI, range or unknown"
+        },
+        "sample_sizes": {
+          "type": "array",
+          "items": {
+            "type": [
+              "number",
+              "null"
+            ]
+          }
+        },
+        "show_n": {
+          "type": "boolean",
+          "default": false
+        },
+        "significance": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "group1": {
+                "type": [
+                  "string",
+                  "integer"
+                ]
+              },
+              "group2": {
+                "type": [
+                  "string",
+                  "integer"
+                ]
+              },
+              "label": {
+                "type": "string"
+              },
+              "stars": {
+                "type": "string"
+              },
+              "p": {
+                "type": "number"
+              },
+              "y": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        "significance_note": {
+          "type": "string"
+        },
+        "value_labels": {
+          "type": "boolean"
+        },
+        "y_min": {
+          "type": "number"
+        },
+        "y_max": {
+          "type": "number"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "exports": {
+      "type": "object",
+      "properties": {
+        "formats": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "svg",
+              "png",
+              "pdf"
+            ]
+          },
+          "default": [
+            "svg",
+            "png",
+            "pdf"
+          ]
+        },
+        "png_dpi": {
+          "type": "number",
+          "default": 300
+        },
+        "pdf_font_embed": {
+          "type": "boolean",
+          "default": true
+        },
+        "color_space": {
+          "type": "string",
+          "default": "sRGB"
+        },
+        "svg_text_as_text": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "created_by": {
+          "type": "string"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "version": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "edit": {
+      "type": "object",
+      "properties": {
+        "base_svg": {
+          "type": "string"
+        },
+        "preserve_ids": {
+          "type": "boolean",
+          "default": true
+        },
+        "patch": {
+          "type": "object"
+        }
+      }
+    }
+  },
+  "definitions": {
+    "source": {
+      "type": "object",
+      "properties": {
+        "doc": {
+          "type": "string"
+        },
+        "page": {
+          "type": [
+            "integer",
+            "number",
+            "string"
+          ]
+        },
+        "block": {
+          "type": "string"
+        },
+        "bbox": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "quote": {
+          "type": "string"
+        },
+        "section": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "reported",
+            "derived",
+            "inferred",
+            "unknown",
+            "external"
+          ]
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "reason": {
+          "type": "string"
+        }
+      }
+    },
+    "node": {
+      "type": "object",
+      "required": [
+        "id",
+        "label"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_\\-]+$"
+        },
+        "label": {
+          "type": "string"
+        },
+        "layer": {
+          "type": "string"
+        },
+        "role": {
+          "enum": [
+            "entity",
+            "process",
+            "compartment",
+            "dataset",
+            "note",
+            "annotation",
+            "custom"
+          ],
+          "default": "entity"
+        },
+        "shape": {
+          "enum": [
+            "box",
+            "rounded",
+            "ellipse",
+            "diamond",
+            "cylinder",
+            "note",
+            "none"
+          ],
+          "default": "rounded"
+        },
+        "x": {
+          "type": "number"
+        },
+        "y": {
+          "type": "number"
+        },
+        "w": {
+          "type": "number"
+        },
+        "h": {
+          "type": "number"
+        },
+        "style": {
+          "type": "object",
+          "properties": {
+            "fill": {
+              "type": "string"
+            },
+            "stroke": {
+              "type": "string"
+            },
+            "stroke_width": {
+              "type": "number"
+            },
+            "text_color": {
+              "type": "string"
+            },
+            "font_size": {
+              "type": "number"
+            },
+            "dash": {
+              "type": "string"
+            }
+          }
+        },
+        "source": {
+          "$ref": "#/definitions/source"
+        },
+        "status": {
+          "enum": [
+            "reported",
+            "inferred",
+            "unknown"
+          ],
+          "default": "reported"
+        },
+        "confidence": {
+          "type": "number"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "edge": {
+      "type": "object",
+      "required": [
+        "id",
+        "from",
+        "to",
+        "kind"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_\\-]+$"
+        },
+        "from": {
+          "type": "string"
+        },
+        "to": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "activation",
+            "inhibition",
+            "flow",
+            "containment",
+            "association",
+            "phosphorylation",
+            "transcription",
+            "translation",
+            "transport",
+            "binding",
+            "expression",
+            "catalysis",
+            "custom"
+          ],
+          "default": "activation"
+        },
+        "label": {
+          "type": "string"
+        },
+        "layer": {
+          "type": "string"
+        },
+        "route": {
+          "enum": [
+            "straight",
+            "orthogonal",
+            "curve"
+          ],
+          "default": "orthogonal"
+        },
+        "style": {
+          "type": "object",
+          "properties": {
+            "color": {
+              "type": "string"
+            },
+            "line_width": {
+              "type": "number"
+            },
+            "dashed": {
+              "type": "boolean"
+            },
+            "arrow_size": {
+              "type": "number"
+            }
+          }
+        },
+        "source": {
+          "$ref": "#/definitions/source"
+        },
+        "status": {
+          "enum": [
+            "reported",
+            "inferred",
+            "unknown"
+          ],
+          "default": "reported"
+        },
+        "confidence": {
+          "type": "number"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

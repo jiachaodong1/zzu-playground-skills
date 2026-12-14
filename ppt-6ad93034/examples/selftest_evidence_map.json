@@ -1,0 +1,622 @@
+{
+ "case_id": "selftest-synthetic",
+ "generated_utc": "2026-12-11T19:30:50+00:00",
+ "slide_count": 8,
+ "unresolved_locators": 2,
+ "source_index_used": true,
+ "evidence_status": "partial",
+ "slides": [
+  {
+   "slide": 1,
+   "plan_index": 1,
+   "role": "title",
+   "claim": "Adaptive Sampling for Low-Cost Water Quality Monitoring A. Rivera, B. Chen, C. Okafor Fixed monitoring schedules visit each site twice per season",
+   "title": "Adaptive Sampling for Low-Cost Water Quality Monitoring",
+   "takeaway": "Adaptive Sampling for Low-Cost Water Quality Monitoring A. Rivera, B. Chen, C. Okafor Fixed monitoring schedules visit each site twice per season",
+   "layout": "Title Slide",
+   "layout_method": "signature",
+   "continued": false,
+   "evidence": [
+    {
+     "ref": "p.1 Abstract",
+     "quote": "Adaptive Sampling for Low-Cost Water Quality Monitoring A. Rivera, B. Chen, C. Okafor Fixed monitoring schedules visit each site twice per season",
+     "page": 1,
+     "status": "quote_not_verbatim"
+    }
+   ],
+   "figure": null,
+   "notes": "[Takeaway] Adaptive Sampling for Low-Cost Water Quality Monitoring A. Rivera, B. Chen, C. Okafor Fixed monitoring schedules visit each site twice per season\n[Speaker notes] Open with the paper's own framing on p.1. State the question, why it matters and what the audience will see.\n[Evidence] p.1 Abstract | \"Adaptive Sampling for Low-Cost Water Quality Monitoring A. Rivera, B. Chen, C. Okafor Fixed monitoring schedules visit each site twice per season\"\n[Slide] plan index 1",
+   "quality": {
+    "slide": 1,
+    "title": "Adaptive Sampling for Low-Cost Water Quality Monitoring",
+    "role": "title",
+    "layout": "Title Slide",
+    "claim": {
+     "status": "pass",
+     "reasons": []
+    },
+    "notes": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "body_tokens": 6,
+      "notes_tokens": 8,
+      "containment": 0.0,
+      "jaccard": 0.0,
+      "new_tokens": 8
+     }
+    },
+    "figure_link": null,
+    "text_fit": {
+     "status": "pass",
+     "overflows": []
+    },
+    "readability": {
+     "status": "pass",
+     "min_pt": {
+      "slide": 1,
+      "body": null,
+      "title": 22.0,
+      "aux": null
+     },
+     "violations": []
+    },
+    "render": {
+     "status": "pass",
+     "missing_text": 0,
+     "pictures": 0,
+     "preview": "$EXAMPLE_ROOT/out/previews/slide-01.png"
+    },
+    "overall": "pass"
+   },
+   "status": "warn",
+   "findings": []
+  },
+  {
+   "slide": 2,
+   "plan_index": 2,
+   "role": "bullets",
+   "claim": "We evaluate a two-stage adaptive sampler on 240 sites over 12 weeks.",
+   "title": "We evaluate a two-stage adaptive sampler on 240 sites over 12 weeks.",
+   "takeaway": "We evaluate a two-stage adaptive sampler on 240 sites over 12 weeks.",
+   "layout": "Title and Content",
+   "layout_method": "signature",
+   "continued": false,
+   "evidence": [
+    {
+     "ref": "p.1 Abstract",
+     "quote": "Adaptive Sampling for Low-Cost Water Quality Monitoring A.",
+     "page": 1,
+     "status": "located"
+    },
+    {
+     "ref": "p.1 Abstract",
+     "quote": "Okafor Fixed monitoring schedules visit each site twice per season, so short contamination peaks are missed.",
+     "page": 1,
+     "status": "quote_not_verbatim"
+    },
+    {
+     "ref": "p.1 Abstract",
+     "quote": "Adaptive sampling improved AUROC from 0.71 to 0.82 (p = 0.003) and detected 14 of 18 contamination events, versus 9 under a fixed schedule.",
+     "page": 1,
+     "status": "located"
+    }
+   ],
+   "figure": null,
+   "notes": "[Takeaway] We evaluate a two-stage adaptive sampler on 240 sites over 12 weeks.\n[Speaker notes] Open by naming the question this slide answers (p.1 Abstract), then keep the audience on the comparison instead of reading the bullets. Add one caveat from the paper's limitations before moving on.\n[Evidence] p.1 Abstract | \"Adaptive Sampling for Low-Cost Water Quality Monitoring A.\" ; p.1 Abstract | \"Okafor Fixed monitoring schedules visit each site twice per season, so short contamination peaks are missed.\" ; p.1 Abstract | \"Adaptive sampling improved AUROC from 0.71 to 0.82 (p = 0.003) and detected 14 of 18 contamination events, versus 9 under a fixed schedule.\"\n[Slide] plan index 2",
+   "quality": {
+    "slide": 2,
+    "title": "We evaluate a two-stage adaptive sampler on 240 sites over 12 weeks.",
+    "role": "bullets",
+    "layout": "Title and Content",
+    "claim": {
+     "status": "pass",
+     "reasons": []
+    },
+    "notes": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "body_tokens": 34,
+      "notes_tokens": 17,
+      "containment": 0.0,
+      "jaccard": 0.0,
+      "new_tokens": 17
+     }
+    },
+    "figure_link": null,
+    "text_fit": {
+     "status": "pass",
+     "overflows": []
+    },
+    "readability": {
+     "status": "pass",
+     "min_pt": {
+      "slide": 2,
+      "body": 14.0,
+      "title": 22.0,
+      "aux": 9.0
+     },
+     "violations": []
+    },
+    "render": {
+     "status": "pass",
+     "missing_text": 0,
+     "pictures": 0,
+     "preview": "$EXAMPLE_ROOT/out/previews/slide-02.png"
+    },
+    "overall": "pass"
+   },
+   "status": "warn",
+   "findings": []
+  },
+  {
+   "slide": 3,
+   "plan_index": 3,
+   "role": "figure",
+   "claim": "a two-stage adaptive sampler on 240 sites over 12 weeks.",
+   "title": "a two-stage adaptive sampler on 240 sites over 12 weeks.",
+   "takeaway": "a two-stage adaptive sampler on 240 sites over 12 weeks.",
+   "layout": "Title and Content",
+   "layout_method": "signature",
+   "continued": false,
+   "evidence": [
+    {
+     "ref": "p.2 Figure 1",
+     "quote": "a two-stage adaptive sampler on 240 sites over 12 weeks.",
+     "page": 2,
+     "status": "quote_on_other_page"
+    }
+   ],
+   "figure": {
+    "number": "Figure 1",
+    "caption": "Figure 1. AUROC by sampling strategy across 12 weeks. The adaptive policy stays above the fixed schedule in 10 of 12 weeks.",
+    "ref": "p.2 Figure 1",
+    "rendered": [
+     {
+      "path": "$EXAMPLE_ROOT/work/figures/p2_Figure1.png",
+      "original": "$EXAMPLE_ROOT/work/figures/p2_Figure1.png",
+      "display_in": [
+       1.96,
+       1.75,
+       6.08,
+       3.47
+      ],
+      "effective_dpi": 298.0,
+      "aspect_native": null,
+      "aspect_display": null,
+      "method": "added_picture"
+     }
+    ]
+   },
+   "notes": "[Takeaway] a two-stage adaptive sampler on 240 sites over 12 weeks.\n[Speaker notes] Walk from the axes and legend to the comparison the panel makes; then say the bottom line aloud. Locator: p.2 Figure 1. Source context not shown on the slide: Across 12 weeks the adaptive policy raised AUROC from 0.71 (95% CI 0.66-0.76) to 0.82 (0.78-0.86); p = 0.003.\n[Evidence] p.2 Figure 1 | \"a two-stage adaptive sampler on 240 sites over 12 weeks.\" ; Figure 1 | p.2 Figure 1\n[Slide] plan index 3",
+   "quality": {
+    "slide": 3,
+    "title": "a two-stage adaptive sampler on 240 sites over 12 weeks.",
+    "role": "figure",
+    "layout": "Title and Content",
+    "claim": {
+     "status": "pass",
+     "reasons": []
+    },
+    "notes": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "body_tokens": 18,
+      "notes_tokens": 29,
+      "containment": 0.389,
+      "jaccard": 0.175,
+      "new_tokens": 22
+     }
+    },
+    "figure_link": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "takeaway_chars": 56,
+      "caption_chars": 123,
+      "shared_tokens": 7,
+      "takeaway": "a two-stage adaptive sampler on 240 sites over 12 weeks.",
+      "caption": "Figure 1. AUROC by sampling strategy across 12 weeks. The adaptive policy stays above the fixed schedule in 10 of 12 weeks."
+     },
+     "kind": "figure",
+     "number": "Figure 1",
+     "caption": "Figure 1. AUROC by sampling strategy across 12 weeks. The adaptive policy stays above the fixed schedule in 10 of 12 weeks.",
+     "rendered": true
+    },
+    "text_fit": {
+     "status": "pass",
+     "overflows": []
+    },
+    "readability": {
+     "status": "pass",
+     "min_pt": {
+      "slide": 3,
+      "body": null,
+      "title": 22.0,
+      "aux": 9.0
+     },
+     "violations": []
+    },
+    "render": {
+     "status": "pass",
+     "missing_text": 0,
+     "pictures": 1,
+     "preview": "$EXAMPLE_ROOT/out/previews/slide-03.png"
+    },
+    "overall": "pass"
+   },
+   "status": "verified",
+   "findings": []
+  },
+  {
+   "slide": 4,
+   "plan_index": 4,
+   "role": "bullets",
+   "claim": "Operators need a sampling policy that reallocates a fixed assay budget toward the sites most likely to be contaminated now.",
+   "title": "Operators need a sampling policy that reallocates a fixed assay budget toward the sites most likely to be contaminated now.",
+   "takeaway": "Operators need a sampling policy that reallocates a fixed assay budget toward the sites most likely to be contaminated now.",
+   "layout": "Title and Content",
+   "layout_method": "signature",
+   "continued": false,
+   "evidence": [
+    {
+     "ref": "p.1 1 Introduction",
+     "quote": "Surface-water monitoring budgets cap the number of site visits.",
+     "page": 1,
+     "status": "located"
+    },
+    {
+     "ref": "p.1 1 Introduction",
+     "quote": "Operators need a sampling policy that reallocates a fixed assay budget toward the sites most likely to be contaminated now.",
+     "page": 1,
+     "status": "located"
+    }
+   ],
+   "figure": null,
+   "notes": "[Takeaway] Operators need a sampling policy that reallocates a fixed assay budget toward the sites most likely to be contaminated now.\n[Speaker notes] Open by naming the question this slide answers (p.1 1 Introduction), then keep the audience on the comparison instead of reading the bullets. Add one caveat from the paper's limitations before moving on.\n[Evidence] p.1 1 Introduction | \"Surface-water monitoring budgets cap the number of site visits.\" ; p.1 1 Introduction | \"Operators need a sampling policy that reallocates a fixed assay budget toward the sites most likely to be contaminated now.\"\n[Slide] plan index 4",
+   "quality": {
+    "slide": 4,
+    "title": "Operators need a sampling policy that reallocates a fixed assay budget toward the sites most likely to be contaminated now.",
+    "role": "bullets",
+    "layout": "Title and Content",
+    "claim": {
+     "status": "pass",
+     "reasons": []
+    },
+    "notes": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "body_tokens": 20,
+      "notes_tokens": 17,
+      "containment": 0.0,
+      "jaccard": 0.0,
+      "new_tokens": 17
+     }
+    },
+    "figure_link": null,
+    "text_fit": {
+     "status": "pass",
+     "overflows": []
+    },
+    "readability": {
+     "status": "pass",
+     "min_pt": {
+      "slide": 4,
+      "body": 14.0,
+      "title": 22.0,
+      "aux": 9.0
+     },
+     "violations": []
+    },
+    "render": {
+     "status": "pass",
+     "missing_text": 0,
+     "pictures": 0,
+     "preview": "$EXAMPLE_ROOT/out/previews/slide-04.png"
+    },
+    "overall": "pass"
+   },
+   "status": "verified",
+   "findings": []
+  },
+  {
+   "slide": 5,
+   "plan_index": 5,
+   "role": "bullets",
+   "claim": "We monitored 240 river sites for 12 weeks.",
+   "title": "We monitored 240 river sites for 12 weeks.",
+   "takeaway": "We monitored 240 river sites for 12 weeks.",
+   "layout": "Title and Content",
+   "layout_method": "signature",
+   "continued": false,
+   "evidence": [
+    {
+     "ref": "p.1 2 Methods",
+     "quote": "Each week a turbidity proxy is measured at every site.",
+     "page": 1,
+     "status": "located"
+    },
+    {
+     "ref": "p.1 2 Methods",
+     "quote": "Stage 2 sends full laboratory assays to the 25% highest-risk sites; the total assay budget is 60 samples per week.",
+     "page": 1,
+     "status": "located"
+    }
+   ],
+   "figure": null,
+   "notes": "[Takeaway] We monitored 240 river sites for 12 weeks.\n[Speaker notes] Open by naming the question this slide answers (p.1 2 Methods), then keep the audience on the comparison instead of reading the bullets. Add one caveat from the paper's limitations before moving on.\n[Evidence] p.1 2 Methods | \"Each week a turbidity proxy is measured at every site.\" ; p.1 2 Methods | \"Stage 2 sends full laboratory assays to the 25% highest-risk sites; the total assay budget is 60 samples per week.\"\n[Slide] plan index 5",
+   "quality": {
+    "slide": 5,
+    "title": "We monitored 240 river sites for 12 weeks.",
+    "role": "bullets",
+    "layout": "Title and Content",
+    "claim": {
+     "status": "pass",
+     "reasons": []
+    },
+    "notes": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "body_tokens": 24,
+      "notes_tokens": 17,
+      "containment": 0.0,
+      "jaccard": 0.0,
+      "new_tokens": 17
+     }
+    },
+    "figure_link": null,
+    "text_fit": {
+     "status": "pass",
+     "overflows": []
+    },
+    "readability": {
+     "status": "pass",
+     "min_pt": {
+      "slide": 5,
+      "body": 14.0,
+      "title": 22.0,
+      "aux": 9.0
+     },
+     "violations": []
+    },
+    "render": {
+     "status": "pass",
+     "missing_text": 0,
+     "pictures": 0,
+     "preview": "$EXAMPLE_ROOT/out/previews/slide-05.png"
+    },
+    "overall": "pass"
+   },
+   "status": "verified",
+   "findings": []
+  },
+  {
+   "slide": 6,
+   "plan_index": 6,
+   "role": "bullets",
+   "claim": "Across 12 weeks the adaptive policy raised AUROC from 0.71 (95% CI 0.66-0.76) to 0.82 (0.78-0.86); p = 0.003.",
+   "title": "Across 12 weeks the adaptive policy raised AUROC from 0.71 (95% CI 0.66-0.76) to 0.82 (0.78-0.86); p = 0.003.",
+   "takeaway": "Across 12 weeks the adaptive policy raised AUROC from 0.71 (95% CI 0.66-0.76) to 0.82 (0.78-0.86); p = 0.003.",
+   "layout": "Title and Content",
+   "layout_method": "signature",
+   "continued": false,
+   "evidence": [
+    {
+     "ref": "p.2 3 Results",
+     "quote": "AUROC by sampling strategy across 12 weeks.",
+     "page": 2,
+     "status": "located"
+    },
+    {
+     "ref": "p.2 3 Results",
+     "quote": "The adaptive policy stays above the fixed schedule in 10 of 12 weeks.",
+     "page": 2,
+     "status": "located"
+    },
+    {
+     "ref": "p.2 3 Results",
+     "quote": "Policy | Events detected | Samples/week Fixed | 9 of 18 | 60 Adaptive | 14 of 18 | 60",
+     "page": 2,
+     "status": "located"
+    }
+   ],
+   "figure": null,
+   "notes": "[Takeaway] Across 12 weeks the adaptive policy raised AUROC from 0.71 (95% CI 0.66-0.76) to 0.82 (0.78-0.86); p = 0.003.\n[Speaker notes] Open by naming the question this slide answers (p.2 3 Results), then keep the audience on the comparison instead of reading the bullets. Add one caveat from the paper's limitations before moving on.\n[Evidence] p.2 3 Results | \"AUROC by sampling strategy across 12 weeks.\" ; p.2 3 Results | \"The adaptive policy stays above the fixed schedule in 10 of 12 weeks.\" ; p.2 3 Results | \"Policy | Events detected | Samples/week Fixed | 9 of 18 | 60 Adaptive | 14 of 18 | 60\"\n[Slide] plan index 6",
+   "quality": {
+    "slide": 6,
+    "title": "Across 12 weeks the adaptive policy raised AUROC from 0.71 (95% CI 0.66-0.76) to 0.82 (0.78-0.86); p = 0.003.",
+    "role": "bullets",
+    "layout": "Title and Content",
+    "claim": {
+     "status": "pass",
+     "reasons": []
+    },
+    "notes": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "body_tokens": 29,
+      "notes_tokens": 16,
+      "containment": 0.0,
+      "jaccard": 0.0,
+      "new_tokens": 16
+     }
+    },
+    "figure_link": null,
+    "text_fit": {
+     "status": "pass",
+     "overflows": []
+    },
+    "readability": {
+     "status": "pass",
+     "min_pt": {
+      "slide": 6,
+      "body": 14.0,
+      "title": 22.0,
+      "aux": 9.0
+     },
+     "violations": []
+    },
+    "render": {
+     "status": "pass",
+     "missing_text": 0,
+     "pictures": 0,
+     "preview": "$EXAMPLE_ROOT/out/previews/slide-06.png"
+    },
+    "overall": "pass"
+   },
+   "status": "verified",
+   "findings": []
+  },
+  {
+   "slide": 7,
+   "plan_index": 7,
+   "role": "table",
+   "claim": "Adaptive vs Fixed: Events detected 14 of 18 vs 9 of 18",
+   "title": "Adaptive vs Fixed: Events detected 14 of 18 vs 9 of 18",
+   "takeaway": "Adaptive vs Fixed: Events detected 14 of 18 vs 9 of 18",
+   "layout": "Title and Content",
+   "layout_method": "signature",
+   "continued": false,
+   "evidence": [
+    {
+     "ref": "p.2 Table 1",
+     "quote": "Table 1. Detection events by policy.",
+     "page": 2,
+     "status": "located"
+    }
+   ],
+   "figure": null,
+   "notes": "[Takeaway] Adaptive vs Fixed: Events detected 14 of 18 vs 9 of 18\n[Speaker notes] Read the header, then the one row that carries the argument; do not read every cell. Locator: p.2 Table 1. Source context not shown on the slide: Across 12 weeks the adaptive policy raised AUROC from 0.71 (95% CI 0.66-0.76) to 0.82 (0.78-0.86); p = 0.003.\n[Evidence] p.2 Table 1 | \"Table 1. Detection events by policy.\"\n[Slide] plan index 7",
+   "quality": {
+    "slide": 7,
+    "title": "Adaptive vs Fixed: Events detected 14 of 18 vs 9 of 18",
+    "role": "table",
+    "layout": "Title and Content",
+    "claim": {
+     "status": "pass",
+     "reasons": []
+    },
+    "notes": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "body_tokens": 13,
+      "notes_tokens": 26,
+      "containment": 0.154,
+      "jaccard": 0.054,
+      "new_tokens": 24
+     }
+    },
+    "figure_link": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "takeaway_chars": 54,
+      "caption_chars": 36,
+      "shared_tokens": 6,
+      "takeaway": "Adaptive vs Fixed: Events detected 14 of 18 vs 9 of 18",
+      "caption": "Table 1. Detection events by policy."
+     },
+     "kind": "table",
+     "number": "1",
+     "caption": "Table 1. Detection events by policy.",
+     "rendered": true
+    },
+    "text_fit": {
+     "status": "pass",
+     "overflows": []
+    },
+    "readability": {
+     "status": "pass",
+     "min_pt": {
+      "slide": 7,
+      "body": null,
+      "title": 22.0,
+      "aux": 9.0
+     },
+     "violations": []
+    },
+    "render": {
+     "status": "pass",
+     "missing_text": 0,
+     "pictures": 0,
+     "preview": "$EXAMPLE_ROOT/out/previews/slide-07.png"
+    },
+    "overall": "pass"
+   },
+   "status": "verified",
+   "findings": []
+  },
+  {
+   "slide": 8,
+   "plan_index": 8,
+   "role": "conclusion",
+   "claim": "A cheap weekly risk score can reallocate a fixed assay budget and detect more contamination events without new laboratory capacity.",
+   "title": "A cheap weekly risk score can reallocate a fixed assay budget and detect more contamination events without new laboratory capacity.",
+   "takeaway": "A cheap weekly risk score can reallocate a fixed assay budget and detect more contamination events without new laboratory capacity.",
+   "layout": "Title and Content",
+   "layout_method": "signature",
+   "continued": false,
+   "evidence": [
+    {
+     "ref": "p.3 5 Conclusion",
+     "quote": "A cheap weekly risk score can reallocate a fixed assay budget and detect more contamination events without new laboratory capacity.",
+     "page": 3,
+     "status": "located"
+    }
+   ],
+   "figure": null,
+   "notes": "[Takeaway] A cheap weekly risk score can reallocate a fixed assay budget and detect more contamination events without new laboratory capacity.\n[Speaker notes] Close on the paper's own conclusion and name one limitation; do not add a stronger claim than the source supports. Add one caveat from the paper's limitations before moving on.\n[Evidence] p.3 5 Conclusion | \"A cheap weekly risk score can reallocate a fixed assay budget and detect more contamination events without new laboratory capacity.\"\n[Slide] plan index 8",
+   "quality": {
+    "slide": 8,
+    "title": "A cheap weekly risk score can reallocate a fixed assay budget and detect more contamination events without new laboratory capacity.",
+    "role": "conclusion",
+    "layout": "Title and Content",
+    "claim": {
+     "status": "pass",
+     "reasons": []
+    },
+    "notes": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "body_tokens": 15,
+      "notes_tokens": 13,
+      "containment": 0.0,
+      "jaccard": 0.0,
+      "new_tokens": 13
+     }
+    },
+    "figure_link": null,
+    "text_fit": {
+     "status": "pass",
+     "overflows": []
+    },
+    "readability": {
+     "status": "pass",
+     "min_pt": {
+      "slide": 8,
+      "body": 14.0,
+      "title": 22.0,
+      "aux": 9.0
+     },
+     "violations": []
+    },
+    "render": {
+     "status": "pass",
+     "missing_text": 0,
+     "pictures": 0,
+     "preview": "$EXAMPLE_ROOT/out/previews/slide-08.png"
+    },
+    "overall": "pass"
+   },
+   "status": "verified",
+   "findings": []
+  }
+ ]
+}

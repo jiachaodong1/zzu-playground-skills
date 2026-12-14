@@ -1,0 +1,10 @@
+{
+  "name": "nature-like",
+  "note": "Generic single-column journal style inspired by Nature figure guidance (not an official template). Width 89 mm, sans-serif 7-8 pt, 0.5-1 pt rules.",
+  "canvas": {"width": 1050, "height": 700, "background": "#FFFFFF", "units_per_inch": 300},
+  "style": {"font_family": "DejaVu Sans, Arial, Helvetica, Noto Sans CJK SC, sans-serif",
+            "base_font_size": 22, "title_font_size": 26, "legend_font_size": 18,
+            "line_width": 1.6, "axis_line_width": 1.6, "tick_length": 5,
+            "palette": "okabe-ito"},
+  "exports": {"formats": ["svg", "png", "pdf"], "png_dpi": 600}
+}

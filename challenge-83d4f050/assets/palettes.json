@@ -1,0 +1,32 @@
+{
+  "schema": "biopath.palettes/1.0",
+  "note": "Colour-blind-safe (Okabe-Ito derived) encoding. Node fill uses a light tint and a saturated stroke of the same hue, so the legend swatch matches both.",
+  "role_palette": {
+    "gene":       {"fill": "#E3F2FD", "stroke": "#1565C0", "shape": "round"},
+    "protein":    {"fill": "#FFF3E0", "stroke": "#EF6C00", "shape": "round"},
+    "receptor":   {"fill": "#E8F5E9", "stroke": "#2E7D32", "shape": "membrane"},
+    "complex":    {"fill": "#EDE7F6", "stroke": "#5E35B1", "shape": "hex"},
+    "metabolite": {"fill": "#FFFDE7", "stroke": "#F9A825", "shape": "ellipse"},
+    "cell_type":  {"fill": "#FCE4EC", "stroke": "#AD1457", "shape": "double"},
+    "drug":       {"fill": "#F3E5F5", "stroke": "#8E24AA", "shape": "diamond"},
+    "process":    {"fill": "#ECEFF1", "stroke": "#546E7A", "shape": "dashed"},
+    "note":       {"fill": "#FAFAFA", "stroke": "#9E9E9E", "shape": "note"}
+  },
+  "relation_palette": {
+    "activation": "#2E7D32", "inhibition": "#C62828", "regulation": "#37474F",
+    "binding": "#455A64", "association": "#455A64",
+    "phosphorylation": "#6A1B9A", "ubiquitination": "#8E24AA",
+    "acetylation": "#00838F", "methylation": "#00695C", "cleavage": "#EF6C00",
+    "transport": "#0277BD", "secretion": "#00838F",
+    "transcription": "#00695C", "translation": "#00695C",
+    "conversion": "#5D4037", "catalysis": "#EF6C00", "flow": "#1565C0"
+  },
+  "chart_colors": ["#1B5E20", "#B71C1C", "#0D47A1", "#E65100", "#4A148C",
+                   "#006064", "#33691E", "#880E4F", "#3E2723", "#01579B"],
+  "compartment_fills": {
+    "extracellular": "#FFFDE7", "plasma membrane": "#FFF8E1",
+    "cytoplasm": "#F3F8FF", "nucleus": "#F7F0FA", "mitochondrion": "#F1F8E9",
+    "endoplasmic reticulum": "#FFF3E0", "golgi": "#FCE4EC",
+    "endosome": "#E0F7FA", "lysosome": "#F3E5F5", "other": "#FAFAFA"
+  }
+}

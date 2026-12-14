@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "target_slides": 7,
+  "stage_slides": 7,
+  "candidates_total": 14,
+  "stage_claims": 7,
+  "cut_claims": 8,
+  "candidates_by_kind": {
+    "background": 1,
+    "result": 6,
+    "method": 3,
+    "conclusion": 1,
+    "limitation": 1,
+    "figure": 2
+  },
+  "stage_claims_by_kind": {
+    "background": 1,
+    "method": 2,
+    "result": 2,
+    "conclusion": 2
+  },
+  "cut": [
+    {
+      "claim_id": "c002",
+      "text": "Calibration improved the score from 61.5% to 68.2% (gain 6.7 points).",
+      "kind": "result",
+      "score": 6.5,
+      "reason": "strong candidate held back by the slide/time budget"
+    },
+    {
+      "claim_id": "c005",
+      "text": "We ran 24 synthetic runs with a 10-day window and a rate of",
+      "kind": "method",
+      "score": 4.0,
+      "reason": "method detail moved off stage; keep it for Q&A"
+    },
+    {
+      "claim_id": "c008",
+      "text": "Table 1 lists the per-group values.",
+      "kind": "result",
+      "score": 5.2,
+      "reason": "strong candidate held back by the slide/time budget"
+    },
+    {
+      "claim_id": "c009",
+      "text": "support the 10-day window in this synthetic setting.",
+      "kind": "result",
+      "score": 5.2,
+      "reason": "strong candidate held back by the slide/time budget"
+    },
+    {
+      "claim_id": "c010",
+      "text": "The study is limited to 24 runs and one synthetic group; we did not test windows longer than 20 days.",
+      "kind": "result",
+      "score": 5.2,
+      "reason": "strong candidate held back by the slide/time budget"
+    },
+    {
+      "claim_id": "c012",
+      "text": "Future work should test longer windows.",
+      "kind": "limitation",
+      "score": 2.2,
+      "reason": "lower relevance to the stated goal or weaker evidence"
+    },
+    {
+      "claim_id": "c013",
+      "text": "Figure 1. Synthetic score over the calibration window (n = 24 runs).",
+      "kind": "figure",
+      "score": 3.0,
+      "reason": "lower relevance to the stated goal or weaker evidence"
+    },
+    {
+      "claim_id": "c014",
+      "text": "Table 1. Synthetic score by group. Group A 61.5 68.2 Group B 62.0 69.0",
+      "kind": "figure",
+      "score": 3.0,
+      "reason": "lower relevance to the stated goal or weaker evidence"
+    }
+  ],
+  "rule": "Results are limited to one claim per slide; method detail moves to notes or backup; context is kept only when the audience model requires it."
+}

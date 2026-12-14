@@ -1,0 +1,5 @@
+treatment,day,tumor_volume_mm3,sem,n
+vehicle,14,512,41,8
+drugX,14,194,28,8
+vehicle,21,780,55,8
+drugX,21,236,33,8

@@ -1,0 +1,663 @@
+#!/usr/bin/env python3
+"""Extract source text, layout, tables, captions, formulas and references.
+
+Primary backend: PyMuPDF (fitz/pymupdf). Fallbacks: pdftotext CLI, plain text,
+JSON and CSV. OCR is attempted for image-only PDF pages when available.
+
+Usage:
+  extract_sources.py --case /input/case.json --out work/sources.json
+  extract_sources.py --input paper.pdf data.csv --out work/sources.json
+                     [--ocr auto|never|force] [--max-pages N]
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from common import (ensure_dir, guess_material_paths, norm_text, read_json,
+                    write_json, now_utc_iso)
+
+GREEK = set("αβγδεζηθικλμνξοπρστυφχψωΓΔΘΛΞΠΣΦΨΩ")
+MATH_FONT_HINTS = ("cm", "math", "symbol", "stix", "mtmi", "mtsy", "msbm", "rsfs", "euler")
+HEADING_NAMES = (
+    "abstract", "introduction", "background", "related work", "methods",
+    "method", "materials and methods", "results", "results and discussion",
+    "discussion", "conclusion", "conclusions", "acknowledgements",
+    "acknowledgments", "references", "bibliography", "supplementary",
+    "附录", "摘要", "引言", "前言", "背景", "方法", "材料与方法", "结果",
+    "结果与讨论", "讨论", "结论", "致谢", "参考文献",
+)
+
+
+def open_pdf(path):
+    try:
+        import pymupdf as fitz  # type: ignore
+        return fitz, fitz.open(path)
+    except Exception:
+        try:
+            import fitz  # type: ignore
+            return fitz, fitz.open(path)
+        except Exception:
+            return None, None
+
+
+def span_is_bold(span):
+    try:
+        return bool(int(span.get("flags", 0)) & 16)
+    except Exception:
+        return False
+
+
+def block_from_dict(b, page_no, doc_name, page_w, page_h):
+    lines = b.get("lines") or []
+    parts = []
+    sizes = []
+    fonts = []
+    bold_chars = 0
+    total_chars = 0
+    for ln in lines:
+        for sp in ln.get("spans") or []:
+            t = sp.get("text", "")
+            if t:
+                parts.append(t)
+                total_chars += len(t)
+                if span_is_bold(sp):
+                    bold_chars += len(t)
+            try:
+                sizes.append(float(sp.get("size", 0)))
+            except Exception:
+                pass
+            fonts.append(str(sp.get("font", "")))
+    text = "".join(parts).strip()
+    if not text:
+        return None
+    x0, y0, x1, y1 = [float(v) for v in b.get("bbox", [0, 0, 0, 0])]
+    med = sorted(sizes)[len(sizes) // 2] if sizes else 0.0
+    return {
+        "id": None,
+        "page": page_no,
+        "doc": doc_name,
+        "bbox": [round(x0, 2), round(y0, 2), round(x1 - x0, 2), round(y1 - y0, 2)],
+        "text": text,
+        "font_size": round(med, 2),
+        "fonts": sorted(set(f for f in fonts if f))[:8],
+        "bold": total_chars > 0 and bold_chars / total_chars > 0.6,
+        "char_count": len(text),
+        "page_width": page_w,
+        "page_height": page_h,
+    }
+
+
+def order_blocks(blocks, page_w, page_h):
+    """Column-aware reading order.
+
+    Blocks above the repeated column anchors (title, authors, abstract) are read
+    first in y order. The body is read band by band: full-width blocks in y
+    order, and between them each column left-to-right, top-to-bottom.
+    """
+    if len(blocks) <= 1:
+        return list(blocks)
+
+    def cx(b):
+        return b["bbox"][0] + b["bbox"][2] / 2.0
+
+    def bkey(b):
+        return (b["bbox"][1], b["bbox"][0])
+
+    from collections import Counter
+    narrow_all = [b for b in blocks
+                  if b["bbox"][2] < 0.6 * page_w
+                  and 0.06 * page_h < b["bbox"][1] < 0.94 * page_h]
+    anchor_counts = Counter(round(b["bbox"][0]) for b in narrow_all)
+    anchors = {x for x, c in anchor_counts.items() if c >= 3}
+    body_top = None
+    anchor_blocks = [b for b in narrow_all if round(b["bbox"][0]) in anchors]
+    if len(anchors) >= 2 and anchor_blocks:
+        body_top = min(b["bbox"][1] for b in anchor_blocks)
+    top = []
+    if body_top is not None:
+        top = [b for b in blocks if b["bbox"][1] < body_top - 1]
+    top_ids = {id(b) for b in top}
+    rest = [b for b in blocks if id(b) not in top_ids]
+    ordered = sorted(top, key=bkey)
+
+    narrow = [b for b in rest if b["bbox"][2] < 0.72 * page_w]
+    full = [b for b in rest if b["bbox"][2] >= 0.72 * page_w]
+
+    xs = sorted(cx(b) for b in narrow)
+    best = None
+    for k in ((2, 3) if page_w > 800 else (2,)):
+        if len(xs) < k * 3:
+            continue
+        gaps = sorted(((xs[i + 1] - xs[i], i) for i in range(len(xs) - 1)), reverse=True)
+        for gap, idx in gaps[:k - 1]:
+            if gap < 0.06 * page_w:
+                continue
+            splits = [(xs[i] + xs[i + 1]) / 2.0 for _, i in gaps[:k - 1]]
+            counts = [sum(1 for x in xs if x < sp) for sp in splits]
+            balance = min(counts) if counts else 0
+            score = gap * balance
+            if best is None or score > best[0]:
+                best = (score, sorted(splits))
+
+    def col_index(b):
+        if best is None:
+            return 0
+        c = cx(b)
+        for i, sp in enumerate(best[1]):
+            if c < sp:
+                return i
+        return len(best[1])
+
+    placed = set()
+
+    def emit_narrow(items):
+        by_col = {}
+        for b in items:
+            if id(b) in placed:
+                continue
+            by_col.setdefault(col_index(b), []).append(b)
+        for c in sorted(by_col):
+            for b in sorted(by_col[c], key=bkey):
+                if id(b) not in placed:
+                    placed.add(id(b))
+                    ordered.append(b)
+
+    for fb in sorted(full, key=bkey):
+        above = [b for b in narrow if id(b) not in placed
+                 and b["bbox"][1] < fb["bbox"][1]]
+        emit_narrow(above)
+        placed.add(id(fb))
+        ordered.append(fb)
+    emit_narrow([b for b in narrow if id(b) not in placed])
+    seen = {id(b) for b in ordered}
+    for b in blocks:
+        if id(b) not in seen:
+            ordered.append(b)
+    return ordered
+
+
+def detect_furniture(pages_blocks, page_heights):
+    """Headers/footers/page numbers repeated across pages."""
+    pagenum_re = re.compile(r"^(page\s*)?[0-9ivxlc]+(\s*/\s*[0-9]+)?$")
+
+    def zone(b):
+        H = b.get("page_height") or 0
+        if not H:
+            return None
+        if b["bbox"][1] < 0.055 * H:
+            return "top"
+        if (b["bbox"][1] + b["bbox"][3]) > 0.945 * H:
+            return "bottom"
+        return None
+
+    counts = {}
+    for b in pages_blocks:
+        if b["page"] is None:
+            continue
+        if not zone(b):
+            continue
+        t = norm_text(b["text"])
+        if not t or len(t) > 160:
+            continue
+        if pagenum_re.match(t):
+            counts.setdefault(("pagenum", "#"), set()).add(b["page"])
+        else:
+            counts.setdefault(("text", t), set()).add(b["page"])
+    n_pages = max(1, len(page_heights))
+    repeated = {k for k, pages in counts.items() if len(pages) >= max(2, int(0.3 * n_pages))}
+    furniture_ids = set()
+    for b in pages_blocks:
+        if not zone(b):
+            continue
+        t = norm_text(b["text"])
+        if not t or len(t) > 160:
+            continue
+        key = ("pagenum", "#") if pagenum_re.match(t) else ("text", t)
+        if key in repeated:
+            furniture_ids.add(b["id"])
+    return furniture_ids
+
+
+def ocr_page(page, fitz, lang="eng+chi_sim"):
+    out = {"ok": False, "text": "", "engine": None, "error": None}
+    try:
+        pix = page.get_pixmap(dpi=200, colorspace=fitz.csRGB)
+        with tempfile.NamedTemporaryFile(suffix=".png", delete=False) as tf:
+            img_path = tf.name
+        pix.save(img_path)
+        try:
+            import pytesseract  # type: ignore
+            from PIL import Image  # type: ignore
+            out["text"] = pytesseract.image_to_string(Image.open(img_path), lang=lang).strip()
+            out["engine"] = "pytesseract"
+            out["ok"] = bool(out["text"])
+        except Exception:
+            exe = shutil.which("tesseract")
+            if exe:
+                r = subprocess.run([exe, img_path, "stdout", "-l", lang],
+                                   capture_output=True, text=True, timeout=120)
+                out["text"] = (r.stdout or "").strip()
+                out["engine"] = "tesseract-cli"
+                out["ok"] = bool(out["text"])
+                if r.returncode != 0 and not out["text"]:
+                    out["error"] = (r.stderr or "").strip()[:300]
+            else:
+                out["error"] = "pytesseract and tesseract CLI unavailable"
+        try:
+            os.unlink(img_path)
+        except OSError:
+            pass
+    except Exception as e:  # pragma: no cover - renderer dependent
+        out["error"] = f"{type(e).__name__}: {e}"
+    return out
+
+
+def pdf_document(path, doc_idx, ocr_mode="auto", max_pages=None):
+    fitz, doc = open_pdf(path)
+    if doc is None:
+        return text_fallback_document(path, doc_idx,
+                                      warning="PyMuPDF unavailable; used pdftotext/plain fallback")
+    name = os.path.basename(path)
+    pages = []
+    warnings = []
+    blocks = []
+    tables = []
+    formulas = []
+    captions = []
+    try:
+        meta = doc.metadata or {}
+    except Exception:
+        meta = {}
+    n = doc.page_count if max_pages is None else min(doc.page_count, max_pages)
+    for pno in range(n):
+        page = doc.load_page(pno)
+        rect = page.rect
+        W, H = float(rect.width), float(rect.height)
+        raw = page.get_text("dict")
+        page_blocks = []
+        for b in raw.get("blocks", []):
+            if b.get("type", 0) != 0:
+                continue
+            blk = block_from_dict(b, pno + 1, name, W, H)
+            if blk:
+                page_blocks.append(blk)
+        ordered = order_blocks(page_blocks, W, H)
+        for i, b in enumerate(ordered, start=1):
+            b["id"] = f"p{pno + 1}-b{i}"
+        # table detection (PyMuPDF >= 1.23)
+        page_tables = []
+        try:
+            tabs = page.find_tables()
+            for t in getattr(tabs, "tables", []):
+                rows = t.extract()
+                if not rows:
+                    continue
+                bbox = list(getattr(t, "bbox", (0, 0, 0, 0)))
+                page_tables.append({
+                    "id": f"p{pno + 1}-t{len(page_tables) + 1}",
+                    "page": pno + 1,
+                    "doc": name,
+                    "bbox": [round(float(v), 2) for v in bbox],
+                    "rows": [[("" if c is None else str(c)) for c in row] for row in rows],
+                    "n_rows": len(rows),
+                    "n_cols": max((len(r) for r in rows), default=0),
+                })
+        except Exception as e:
+            if "find_tables" not in str(e):
+                warnings.append(f"table detection page {pno + 1}: {type(e).__name__}")
+        # formulas and captions from page blocks (before furniture removal)
+        for b in ordered:
+            cap = caption_match(b["text"])
+            if cap:
+                b["type"] = "caption"
+                b["caption"] = cap
+                captions.append({"id": b["id"], "page": pno + 1, "doc": name,
+                                 "bbox": b["bbox"], "text": b["text"], "kind": cap["kind"],
+                                 "number": cap["number"]})
+            if looks_like_formula(b):
+                b["type"] = "formula"
+                m = re.search(r"\((\d+[a-zA-Z]?)\)\s*$", b["text"])
+                formulas.append({"id": b["id"], "page": pno + 1, "doc": name,
+                                 "bbox": b["bbox"], "text": b["text"],
+                                 "number": m.group(1) if m else None})
+        # OCR if the page has too little text
+        text_len = sum(len(b["text"]) for b in ordered)
+        ocr_info = None
+        if ocr_mode != "never" and text_len < 25 and (ocr_mode == "force" or len(page.get_images()) > 0):
+            ocr_info = ocr_page(page, fitz)
+            if ocr_info.get("ok"):
+                ocr_block = {
+                    "id": f"p{pno + 1}-ocr1", "page": pno + 1, "doc": name,
+                    "bbox": [0.0, 0.0, round(W, 2), round(H, 2)],
+                    "text": ocr_info["text"], "font_size": 0.0, "fonts": [],
+                    "bold": False, "char_count": len(ocr_info["text"]),
+                    "page_width": W, "page_height": H, "type": "ocr",
+                    "ocr_engine": ocr_info.get("engine"),
+                }
+                ordered.append(ocr_block)
+            else:
+                warnings.append(f"page {pno + 1}: OCR failed ({ocr_info.get('error')})")
+        pages.append({
+            "page": pno + 1, "doc": name, "width": round(W, 2), "height": round(H, 2),
+            "n_blocks": len(ordered), "n_images": len(page.get_images()),
+            "text_chars": text_len, "ocr": ocr_info,
+        })
+        blocks.extend(ordered)
+        tables.extend(page_tables)
+    doc.close()
+    doc_obj = build_doc(name, path, "pdf", meta, pages, blocks, tables,
+                        formulas, captions, warnings)
+    return doc_obj
+
+
+def caption_match(text):
+    t = norm_text(text)
+    m = re.match(r"^(fig(?:ure)?\.?|table|图|表)\s*([0-9]+[a-z]?)\b", t)
+    if not m:
+        return None
+    kind = "figure" if m.group(1).startswith("fig") or m.group(1) == "图" else "table"
+    return {"kind": kind, "number": m.group(2)}
+
+
+def looks_like_formula(b):
+    text = b["text"]
+    if not text or len(text) > 300:
+        return False
+    fonts = " ".join(b.get("fonts") or []).lower()
+    if any(h in fonts for h in MATH_FONT_HINTS):
+        return True
+    math_chars = sum(1 for c in text if c in GREEK or c in "∑∫√±×÷≈≠≤≥∂∇∞→←↔")
+    if math_chars >= 3 and math_chars / max(1, len(text)) > 0.05:
+        return True
+    if re.search(r"[=≈<>≤≥]", text) and re.search(r"[A-Za-z]\s*[=≈]", text) and len(text) < 160:
+        return True
+    return False
+
+
+def build_doc(name, path, kind, meta, pages, blocks, tables, formulas, captions, warnings):
+    # ids are unique inside one document; prefix with doc index later
+    furniture = detect_furniture(blocks, [p["height"] for p in pages]) if kind == "pdf" else set()
+    body = [b for b in blocks if b["id"] not in furniture]
+    furn = [b for b in blocks if b["id"] in furniture]
+    sections = detect_sections(body)
+    refs = extract_references(body, sections)
+    for b in body:
+        if "type" not in b:
+            b["type"] = "body"
+    return {
+        "name": name, "path": os.path.abspath(path), "kind": kind,
+        "metadata": meta if isinstance(meta, dict) else {},
+        "pages": pages, "blocks": body, "furniture": furn,
+        "tables": tables, "formulas": formulas, "captions": captions,
+        "sections": sections, "references": refs, "warnings": warnings,
+        "char_count": sum(len(b["text"]) for b in body),
+    }
+
+
+def detect_sections(blocks):
+    if not blocks:
+        return []
+    sizes = []
+    for b in blocks:
+        sizes.extend([b.get("font_size", 0)] * max(1, min(b.get("char_count", 1), 40)))
+    sizes = [s for s in sizes if s > 0]
+    median = sorted(sizes)[len(sizes) // 2] if sizes else 0
+    headings = []
+    for idx, b in enumerate(blocks):
+        t = b["text"].strip()
+        low = norm_text(t)
+        if not t or len(t) > 140:
+            continue
+        num = re.match(r"^(\d+(?:\.\d+)*)\.?\s+\S", t)
+        known = any(low == h or low.startswith(h + ":") or low.startswith(h + " ") for h in HEADING_NAMES)
+        if idx == 0 and not known and not num and len(t) < 250:
+            continue  # the paper title is not a section
+        big = b.get("font_size", 0) >= max(1.0, median * 1.12)
+        bold = b.get("bold") and len(t) < 90 and not t.endswith(".")
+        if num or known or (big and not t.endswith(".")) or bold:
+            level = len(num.group(1).split(".")) if num else (1 if known else 2)
+            headings.append({"title": t, "level": level, "block": b["id"],
+                             "page": b["page"], "index": idx})
+    sections = []
+    for i, h in enumerate(headings):
+        end_idx = headings[i + 1]["index"] if i + 1 < len(headings) else len(blocks)
+        sections.append({
+            "title": h["title"], "level": h["level"], "page": h["page"],
+            "start_block": h["block"],
+            "end_block": blocks[end_idx - 1]["id"] if end_idx - 1 >= h["index"] else h["block"],
+            "block_ids": [b["id"] for b in blocks[h["index"]:end_idx]],
+        })
+    return sections
+
+
+def extract_references(blocks, sections):
+    ref_sec = None
+    for s in sections:
+        if norm_text(s["title"]).rstrip(":") in ("references", "bibliography", "参考文献"):
+            ref_sec = s
+            break
+    if not ref_sec:
+        return []
+    ids = set(ref_sec["block_ids"])
+    ref_blocks = [b for b in blocks if b["id"] in ids][1:]
+    entries = []
+    cur = ""
+    for b in ref_blocks:
+        t = b["text"].strip()
+        if re.match(r"^(\[\d+\]|\d+\.)\s+", t) and cur:
+            entries.append(cur.strip())
+            cur = t
+        else:
+            cur = (cur + " " + t).strip()
+    if cur:
+        entries.append(cur.strip())
+    return [{"text": e, "page": ref_sec["page"]} for e in entries if e]
+
+
+def text_fallback_document(path, doc_idx, warning=None):
+    name = os.path.basename(path)
+    text = ""
+    try:
+        r = subprocess.run(["pdftotext", "-layout", path, "-"], capture_output=True,
+                           text=True, timeout=120)
+        text = r.stdout or ""
+    except Exception:
+        pass
+    if not text:
+        try:
+            text = Path(path).read_text(encoding="utf-8", errors="replace")
+        except Exception:
+            text = ""
+    pages = []
+    blocks = []
+    for i, chunk in enumerate(re.split(r"\f", text)):
+        paras = [p.strip() for p in re.split(r"\n\s*\n", chunk) if p.strip()]
+        for j, p in enumerate(paras, start=1):
+            blocks.append({
+                "id": f"p{i + 1}-b{j}", "page": i + 1, "doc": name,
+                "bbox": [0, 0, 0, 0], "text": p, "font_size": 0, "fonts": [],
+                "bold": False, "char_count": len(p), "page_width": 612,
+                "page_height": 792, "type": "body",
+            })
+        pages.append({"page": i + 1, "doc": name, "width": 612, "height": 792,
+                      "n_blocks": len(paras), "n_images": 0,
+                      "text_chars": len(chunk), "ocr": None})
+    doc = build_doc(name, path, "pdf", {}, pages, blocks, [], [], [],
+                    [warning] if warning else [])
+    return doc
+
+
+def json_document(path, doc_idx):
+    obj = read_json(path)
+    pretty = json.dumps(obj, ensure_ascii=False, indent=2)
+    name = os.path.basename(path)
+    n = 0
+    blocks = []
+    for i, line in enumerate(pretty.splitlines(), start=1):
+        if not line.strip():
+            continue
+        n += 1
+        blocks.append({"id": f"p1-b{n}", "page": 1, "doc": name, "bbox": [0, 0, 0, 0],
+                       "text": line, "font_size": 0, "fonts": [], "bold": False,
+                       "char_count": len(line), "page_width": 612, "page_height": 792,
+                       "type": "body"})
+    pages = [{"page": 1, "doc": name, "width": 612, "height": 792,
+              "n_blocks": n, "n_images": 0, "text_chars": len(pretty), "ocr": None}]
+    doc = build_doc(name, path, "json", {}, pages, blocks, [], [], [], [])
+    doc["json"] = obj
+    return doc
+
+
+def csv_document(path, doc_idx):
+    name = os.path.basename(path)
+    rows = []
+    with open(path, "r", encoding="utf-8-sig", newline="") as f:
+        rows = list(csv.reader(f))
+    blocks = []
+    for i, row in enumerate(rows, start=1):
+        t = "\t".join(row)
+        blocks.append({"id": f"p1-b{i}", "page": 1, "doc": name, "bbox": [0, 0, 0, 0],
+                       "text": t, "font_size": 0, "fonts": [], "bold": False,
+                       "char_count": len(t), "page_width": 612, "page_height": 792,
+                       "type": "body"})
+    table = {"id": "p1-t1", "page": 1, "doc": name, "bbox": [0, 0, 0, 0],
+             "rows": rows, "n_rows": len(rows), "n_cols": max((len(r) for r in rows), default=0)}
+    pages = [{"page": 1, "doc": name, "width": 612, "height": 792,
+              "n_blocks": len(blocks), "n_images": 0,
+              "text_chars": sum(len(b["text"]) for b in blocks), "ocr": None}]
+    doc = build_doc(name, path, "csv", {}, pages, blocks, [table], [], [], [])
+    doc["csv_rows"] = rows
+    return doc
+
+
+def text_document(path, doc_idx):
+    name = os.path.basename(path)
+    text = Path(path).read_text(encoding="utf-8", errors="replace")
+    paras = [p.strip() for p in re.split(r"\n\s*\n", text) if p.strip()]
+    blocks = []
+    for i, p in enumerate(paras, start=1):
+        blocks.append({"id": f"p1-b{i}", "page": 1, "doc": name, "bbox": [0, 0, 0, 0],
+                       "text": p, "font_size": 0, "fonts": [], "bold": False,
+                       "char_count": len(p), "page_width": 612, "page_height": 792,
+                       "type": "body"})
+    pages = [{"page": 1, "doc": name, "width": 612, "height": 792,
+              "n_blocks": len(blocks), "n_images": 0, "text_chars": len(text), "ocr": None}]
+    return build_doc(name, path, "text", {}, pages, blocks, [], [], [], [])
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--case")
+    ap.add_argument("--input", nargs="*", default=[])
+    ap.add_argument("--out", required=True)
+    ap.add_argument("--ocr", choices=["auto", "never", "force"], default="auto")
+    ap.add_argument("--max-pages", type=int, default=None)
+    args = ap.parse_args()
+
+    materials = []
+    case = None
+    if args.case:
+        case = read_json(args.case)
+        materials.extend(guess_material_paths(case, Path(args.case).parent))
+    for p in args.input:
+        rp = str(Path(p).resolve())
+        if os.path.isfile(rp) and rp not in materials:
+            materials.append(rp)
+    if not materials:
+        print("ERROR: no input materials resolved", file=sys.stderr)
+        sys.exit(2)
+
+    documents = []
+    warnings = []
+    for idx, path in enumerate(materials):
+        ext = Path(path).suffix.lower()
+        if ext in (".pptx", ".ppt", ".docx", ".xlsx", ".png", ".jpg", ".jpeg",
+                   ".tif", ".tiff", ".bmp", ".gif", ".mp4", ".zip"):
+            warnings.append(f"{os.path.basename(path)}: binary asset/skipped for text extraction "
+                            f"(use it as a template or figure, not as text)")
+            documents.append({"name": os.path.basename(path), "path": os.path.abspath(path),
+                              "kind": "binary_asset", "blocks": [], "pages": [],
+                              "tables": [], "formulas": [], "captions": [],
+                              "sections": [], "references": [], "furniture": [],
+                              "warnings": [], "doc_index": idx + 1})
+            continue
+        try:
+            if ext == ".pdf":
+                doc = pdf_document(path, idx, args.ocr, args.max_pages)
+            elif ext == ".json":
+                doc = json_document(path, idx)
+            elif ext in (".csv", ".tsv"):
+                doc = csv_document(path, idx)
+            elif ext in (".txt", ".md", ".tex", ".xml", ".svg"):
+                doc = text_document(path, idx)
+            else:
+                doc = text_document(path, idx)
+                doc["warnings"].append(f"unsupported extension {ext}; read as text")
+            # namespace ids per document
+            prefix = f"d{idx + 1}-"
+            for coll in ("blocks", "furniture", "tables", "formulas", "captions"):
+                for item in doc.get(coll, []):
+                    item["id"] = prefix + item["id"]
+            for s in doc.get("sections", []):
+                s["start_block"] = prefix + s["start_block"]
+                s["end_block"] = prefix + s["end_block"]
+                s["block_ids"] = [prefix + x for x in s["block_ids"]]
+            doc["doc_index"] = idx + 1
+            documents.append(doc)
+            warnings.extend(doc.get("warnings", []))
+        except Exception as e:
+            warnings.append(f"{path}: {type(e).__name__}: {e}")
+            documents.append({"name": os.path.basename(path), "path": os.path.abspath(path),
+                              "kind": "error", "error": f"{type(e).__name__}: {e}",
+                              "blocks": [], "pages": [], "tables": [], "formulas": [],
+                              "captions": [], "sections": [], "references": [],
+                              "furniture": [], "warnings": []})
+
+    evidence = {}
+    doc_text = {}
+    for d in documents:
+        for b in d.get("blocks", []) + d.get("furniture", []):
+            evidence[b["id"]] = {"doc": b["doc"], "page": b["page"],
+                                 "bbox": b.get("bbox"), "text": b["text"],
+                                 "type": b.get("type", "body")}
+        for p in d.get("pages", []):
+            key = f"{d['name']}:p{p['page']}"
+            body = " ".join(b["text"] for b in d.get("blocks", [])
+                            if b["page"] == p["page"])
+            doc_text[key] = norm_text(body)
+
+    out = {
+        "created_at": now_utc_iso(),
+        "documents": documents,
+        "evidence_index": evidence,
+        "normalized_text_by_page": doc_text,
+        "materials": materials,
+        "warnings": warnings,
+    }
+    ensure_dir(Path(args.out).parent)
+    write_json(args.out, out)
+    summary = {
+        "documents": len(documents),
+        "blocks": sum(len(d.get("blocks", [])) for d in documents),
+        "tables": sum(len(d.get("tables", [])) for d in documents),
+        "captions": sum(len(d.get("captions", [])) for d in documents),
+        "formulas": sum(len(d.get("formulas", [])) for d in documents),
+        "sections": sum(len(d.get("sections", [])) for d in documents),
+        "warnings": warnings[:20],
+        "out": args.out,
+    }
+    print(json.dumps(summary, ensure_ascii=False, indent=2))
+
+
+if __name__ == "__main__":
+    main()

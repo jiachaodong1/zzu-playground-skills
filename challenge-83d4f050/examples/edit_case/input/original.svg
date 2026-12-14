@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400">
+<rect width="900" height="400" fill="#ffffff"/>
+<g id="layer-main">
+<g id="node-smad3"><rect x="120" y="150" width="180" height="70" rx="12" fill="#E3F2FD" stroke="#1565C0" stroke-width="2"/><text x="210" y="192" font-size="20" text-anchor="middle" fill="#111111">SMAD3</text></g>
+<g id="node-col1a1"><rect x="560" y="150" width="200" height="70" rx="12" fill="#E3F2FD" stroke="#1565C0" stroke-width="2"/><text x="660" y="192" font-size="20" text-anchor="middle" fill="#111111">COL1A1</text></g>
+<g id="edge-1"><path d="M 300 185 L 560 185" fill="none" stroke="#2E7D32" stroke-width="2.5"/><polygon points="560,185 548,179 548,191" fill="#2E7D32"/></g>
+<text x="30" y="30" font-size="22" fill="#111111">TGF-beta pathway</text>
+</g>
+</svg>

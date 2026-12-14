@@ -1,0 +1,14 @@
+{
+  "id": "ppt-c7b80f0d",
+  "slug": "paper-to-academic-deck",
+  "title_zh": "论文转学术 PPT",
+  "title_en": "Paper to Academic Deck",
+  "desc": "Convert a research paper or report into an editable academic slide deck: one claim per slide, every figure and number mapped back to the paper, speaker notes, and validated PPTX/PDF exports.",
+  "focus": "paper structure extraction, claim-evidence mapping, figure reuse and speaker notes",
+  "rules": [
+    "Extract the paper's question, methods, results and limitations before writing any slide; each slide's title is a claim, not a section label.",
+    "Every number on a slide must come with its source page/quote and its unit; do not round silently.",
+    "Each reused figure keeps its original caption meaning, figure number and panel labels; never crop away a scale bar or axis unit.",
+    "Speaker notes say what to say beyond the slide, not a copy of the bullets; keep the evidence map for Q&A."
+  ]
+}

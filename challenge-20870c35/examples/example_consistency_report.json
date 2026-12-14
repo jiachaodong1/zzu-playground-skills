@@ -1,0 +1,101 @@
+{
+  "created_at": "2026-12-11T20:55:58+00:00",
+  "overall": "pass",
+  "counts": {
+    "pass": 18,
+    "warn": 0,
+    "fail": 0
+  },
+  "checks": [
+    {
+      "id": "plan:slide_count",
+      "status": "pass",
+      "detail": "7 stage slides equals the target 7"
+    },
+    {
+      "id": "plan:claim_source",
+      "status": "pass",
+      "detail": "every content slide carries a source quote"
+    },
+    {
+      "id": "plan:content",
+      "status": "pass",
+      "detail": "5/5 content slides carry a source quote"
+    },
+    {
+      "id": "plan:quote_resolves",
+      "status": "pass",
+      "detail": "all stage quotes resolve on the cited page"
+    },
+    {
+      "id": "plan:strength",
+      "status": "pass",
+      "detail": "evidence strength labelled on every slide; result labels: ['moderate', 'strong']"
+    },
+    {
+      "id": "plan:notes_add_value",
+      "status": "pass",
+      "detail": "notes add transitions, evidence pointers or Q&A cues (>=25% new wording)"
+    },
+    {
+      "id": "qa:bank",
+      "status": "pass",
+      "detail": "13 predicted questions across ['audience', 'controls', 'data', 'limitations', 'mechanism', 'methods', 'next_steps', 'novelty']"
+    },
+    {
+      "id": "qa:core_categories",
+      "status": "pass",
+      "detail": "data, limitation and novelty questions covered"
+    },
+    {
+      "id": "qa:answers",
+      "status": "pass",
+      "detail": "every predicted question has answer points"
+    },
+    {
+      "id": "qa:backup_refs",
+      "status": "pass",
+      "detail": "9 backup pages mapped to 13 questions"
+    },
+    {
+      "id": "qa:evidence",
+      "status": "pass",
+      "detail": "every answer is sourced or explicitly marked not stated"
+    },
+    {
+      "id": "plan:one_claim",
+      "status": "pass",
+      "detail": "every content slide has exactly one sourced primary claim (conclusion may restate)"
+    },
+    {
+      "id": "plan:notes_distinct",
+      "status": "pass",
+      "detail": "speaker notes add wording and pointers beyond the slide body"
+    },
+    {
+      "id": "plan:timing_exact",
+      "status": "pass",
+      "detail": "per-slide seconds [('s-title', 28), ('s-question', 62), ('s-method', 71), ('s-result', 109), ('s-result-1', 108), ('s-conclusion', 62), ('s-qa', 40)] sum to 480s = duration 480s"
+    },
+    {
+      "id": "qa:evidence_located",
+      "status": "pass",
+      "detail": "every answer carries a resolvable doc/page/quote locator or is explicitly not stated"
+    },
+    {
+      "id": "qa:cite_slides",
+      "status": "pass",
+      "detail": "every predicted question cites a real stage slide and/or backup page"
+    },
+    {
+      "id": "plan:time_fit",
+      "status": "pass",
+      "detail": "stage timings 480s vs 480s (1.00)"
+    },
+    {
+      "id": "plan:speakable",
+      "status": "pass",
+      "detail": "slide text is within a speakable density"
+    }
+  ]
+}

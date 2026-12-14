@@ -1,0 +1,519 @@
+{
+  "schema_version": "1.2",
+  "deck_id": "selftest-synthetic",
+  "title": "A Synthetic Study of Widget Calibration",
+  "audience": "lab meeting",
+  "goal": "Align the group on progress, the method and the main risk; agree the next step.",
+  "talk_type": "group",
+  "duration_min": 8.0,
+  "target_slides": 7,
+  "stage_slide_count": 7,
+  "backup_slide_count": 9,
+  "language": "en",
+  "template": {
+    "path": "examples/synthetic/template.pptx",
+    "mode": "starter",
+    "theme_font": "Calibri",
+    "footer_policy": "preserve"
+  },
+  "style": {
+    "font_family": "Calibri",
+    "cjk_font_family": "Droid Sans Fallback",
+    "title_size": 28,
+    "body_size": 18,
+    "small_size": 12,
+    "primary": "#1F3864",
+    "accent": "#2E75B6",
+    "text": "#222222",
+    "background": "#FFFFFF",
+    "footer": true,
+    "slide_numbers": true,
+    "language": "en"
+  },
+  "draft": {
+    "generated_by": "draft_spec.py",
+    "from": "talk_plan.json",
+    "review_required": true,
+    "note": "Claims and sources are extracted; improve wording and the narrative if needed, but never replace a sourced claim with an invented one."
+  },
+  "slides": [
+    {
+      "id": "s-title",
+      "role": "title",
+      "layout": "title",
+      "title": "A Synthetic Study of Widget Calibration",
+      "claim": "",
+      "bullets": [
+        "Audience: lab meeting",
+        "8 min · 7 slides",
+        "Goal: Align the group on progress, the method and the main risk; agree the next step."
+      ],
+      "notes": "Open with the question this audience cares about, not with the paper title. State the goal of the talk in one sentence and signpost the arc.",
+      "source": {},
+      "sources": [],
+      "strength": "background",
+      "timing_s": 28,
+      "derived": false,
+      "subtitle": "lab meeting · 8 min",
+      "base_slide": 1
+    },
+    {
+      "id": "s-question",
+      "role": "question",
+      "layout": "bullets",
+      "title": "We test a synthetic calibration procedure on 24 runs.",
+      "claim": "",
+      "bullets": [],
+      "notes": "Open with the gap: state what is not known and why this audience should care. Evidence: paper.pdf p.1. If challenged, read the quoted sentence at paper.pdf p.1. Signpost the next slide.",
+      "source": {
+        "doc": "paper.pdf",
+        "page": 1,
+        "block": "d1-p1-b2",
+        "quote": "We test a synthetic calibration procedure on 24 runs."
+      },
+      "sources": [
+        {
+          "doc": "paper.pdf",
+          "page": 1,
+          "block": "d1-p1-b2",
+          "quote": "We test a synthetic calibration procedure on 24 runs."
+        }
+      ],
+      "strength": "background",
+      "timing_s": 62,
+      "derived": false,
+      "base_slide": 2
+    },
+    {
+      "id": "s-method",
+      "role": "method",
+      "layout": "bullets",
+      "title": "We compared calibration with an uncorrected baseline.",
+      "claim": "",
+      "bullets": [
+        "Widget calibration is important but protocol details differ."
+      ],
+      "notes": "Explain the design choice and the control that makes the result believable; do not read the protocol. Evidence: paper.pdf p.1.",
+      "source": {
+        "doc": "paper.pdf",
+        "page": 1,
+        "block": "d1-p1-b4",
+        "quote": "We compared calibration with an uncorrected baseline."
+      },
+      "sources": [
+        {
+          "doc": "paper.pdf",
+          "page": 1,
+          "block": "d1-p1-b4",
+          "quote": "We compared calibration with an uncorrected baseline."
+        },
+        {
+          "doc": "paper.pdf",
+          "page": 1,
+          "block": "d1-p1-b3",
+          "quote": "Widget calibration is important but protocol details differ."
+        }
+      ],
+      "strength": "background",
+      "timing_s": 71,
+      "derived": false,
+      "kind": "method",
+      "base_slide": 3
+    },
+    {
+      "id": "s-result",
+      "role": "result",
+      "layout": "bullets_figure",
+      "title": "The calibrated model reached 68.2% at day 10, compared with 61.5% for the baseline",
+      "claim": "",
+      "bullets": [
+        "A fixed 10-day window improved the synthetic score from 61.5% to 68.2%."
+      ],
+      "notes": "Transition: first point the audience at the comparison on this slide, then interpret the direction, size and uncertainty in your own words instead of reading the text. Evidence: paper.pdf p.2. If asked how strong this is, call it strong and cite the same page. Point to Figure 1 and name the axes, units and comparison groups; keep the published caption and do not redraw it.",
+      "source": {
+        "doc": "paper.pdf",
+        "page": 2,
+        "block": "d1-p2-b1",
+        "quote": "The calibrated model reached 68.2% at day 10, compared with 61.5% for the baseline (n = 24 runs; 95% CI 4.1 to 9.3 points)."
+      },
+      "sources": [
+        {
+          "doc": "paper.pdf",
+          "page": 2,
+          "block": "d1-p2-b1",
+          "quote": "The calibrated model reached 68.2% at day 10, compared with 61.5% for the baseline (n = 24 runs; 95% CI 4.1 to 9.3 points)."
+        },
+        {
+          "doc": "paper.pdf",
+          "page": 2,
+          "block": "d1-p2-b5",
+          "quote": "A fixed 10-day window improved the synthetic score from 61.5% to 68.2%."
+        }
+      ],
+      "strength": "strong",
+      "timing_s": 109,
+      "derived": false,
+      "figures": [
+        {
+          "path": "examples/synthetic/figures/paper-p2-region1.png",
+          "label": "Figure 1",
+          "caption": "Figure 1. Synthetic score over the calibration window (n = 24 runs).",
+          "doc": "paper.pdf",
+          "page": 2,
+          "source": {
+            "doc": "paper.pdf",
+            "page": 2,
+            "caption": "Figure 1. Synthetic score over the calibration window (n = 24 runs).",
+            "kind": "page_region"
+          }
+        }
+      ],
+      "kind": "result",
+      "base_slide": 4
+    },
+    {
+      "id": "s-result-1",
+      "role": "result",
+      "layout": "bullets",
+      "title": "We ask whether a fixed 10-day window reduces drift.",
+      "claim": "",
+      "bullets": [],
+      "notes": "Transition: first point the audience at the comparison on this slide, then interpret the direction, size and uncertainty in your own words instead of reading the text. Evidence: paper.pdf p.1. If asked how strong this is, call it moderate and cite the same page. No figure was extracted; say the material supplies none and do not draw a replacement curve.",
+      "source": {
+        "doc": "paper.pdf",
+        "page": 1,
+        "block": "d1-p1-b3",
+        "quote": "We ask whether a fixed 10-day window reduces drift."
+      },
+      "sources": [
+        {
+          "doc": "paper.pdf",
+          "page": 1,
+          "block": "d1-p1-b3",
+          "quote": "We ask whether a fixed 10-day window reduces drift."
+        }
+      ],
+      "strength": "moderate",
+      "timing_s": 108,
+      "derived": false,
+      "kind": "result"
+    },
+    {
+      "id": "s-conclusion",
+      "role": "conclusion",
+      "layout": "bullets",
+      "title": "Take-home: A fixed 10-day window improved the synthetic score from 61.5% to 68.2%.",
+      "claim": "",
+      "bullets": [],
+      "notes": "Restate the single take-home claim and the evidence behind it; repeat the scope limit in one clause. Evidence: paper.pdf p.2.",
+      "source": {
+        "doc": "paper.pdf",
+        "page": 2,
+        "block": "d1-p2-b5",
+        "quote": "A fixed 10-day window improved the synthetic score from 61.5% to 68.2%."
+      },
+      "sources": [
+        {
+          "doc": "paper.pdf",
+          "page": 2,
+          "block": "d1-p2-b5",
+          "quote": "A fixed 10-day window improved the synthetic score from 61.5% to 68.2%."
+        }
+      ],
+      "strength": "moderate",
+      "timing_s": 62,
+      "derived": false
+    },
+    {
+      "id": "s-qa",
+      "role": "qa",
+      "layout": "closing",
+      "title": "Questions",
+      "claim": "",
+      "bullets": [
+        "Evidence map and backup pages are available"
+      ],
+      "notes": "Answer from the cited page, not from memory. The backup deck holds the detailed answers predicted in the Q&A bank.",
+      "source": {},
+      "sources": [],
+      "strength": "background",
+      "timing_s": 40,
+      "derived": false,
+      "subtitle": "Backup slides and evidence map available"
+    }
+  ],
+  "qna": [
+    {
+      "id": "q01",
+      "category": "data",
+      "question": "What exactly does “The calibrated model reached 68.2% at day 10” rest on — sample, uncertainty and comparison?",
+      "answer_points": [
+        "The calibrated model reached 68.2% at day 10, compared with 61.5% for the baseline (n = 24 runs; 95% CI 4.1 to 9.3 points)."
+      ],
+      "evidence": [
+        {
+          "doc": "paper.pdf",
+          "page": 2,
+          "block": "d1-p2-b1",
+          "quote": "The calibrated model reached 68.2% at day 10, compared with 61.5% for the baseline (n = 24 runs; 95% CI 4.1 to 9.3 points)."
+        }
+      ],
+      "cite_slides": [
+        "s-result"
+      ],
+      "backup_slide": "b-data",
+      "evidence_status": "located",
+      "confidence": "high"
+    },
+    {
+      "id": "q02",
+      "category": "data",
+      "question": "What exactly does “We ask whether a fixed 10-day window reduces drift.” rest on — sample, uncertainty and comparison?",
+      "answer_points": [
+        "We ask whether a fixed 10-day window reduces drift."
+      ],
+      "evidence": [
+        {
+          "doc": "paper.pdf",
+          "page": 1,
+          "block": "d1-p1-b3",
+          "quote": "We ask whether a fixed 10-day window reduces drift."
+        }
+      ],
+      "cite_slides": [
+        "s-result-1"
+      ],
+      "backup_slide": "b-data",
+      "evidence_status": "located",
+      "confidence": "high"
+    },
+    {
+      "id": "q03",
+      "category": "data",
+      "question": "What exactly does “Calibration improved the score from 61.5% to 68.2% (gain 6.7 points).” rest on — sample, uncertainty and comparison?",
+      "answer_points": [
+        "Calibration improved the score from 61.5% to 68.2% (gain 6.7 points)."
+      ],
+      "evidence": [
+        {
+          "doc": "paper.pdf",
+          "page": 1,
+          "block": "d1-p1-b2",
+          "quote": "Calibration improved the score from 61.5% to 68.2% (gain 6.7 points)."
+        }
+      ],
+      "cite_slides": [
+        "s-result-1"
+      ],
+      "backup_slide": "b-data",
+      "evidence_status": "located",
+      "confidence": "high"
+    },
+    {
+      "id": "q04",
+      "category": "mechanism",
+      "question": "What mechanism or causal chain do you propose for this effect?",
+      "answer_points": [
+        "A fixed 10-day window improved the synthetic score from 61.5% to 68.2%."
+      ],
+      "evidence": [
+        {
+          "doc": "paper.pdf",
+          "page": 2,
+          "block": "d1-p2-b5",
+          "quote": "A fixed 10-day window improved the synthetic score from 61.5% to 68.2%."
+        }
+      ],
+      "cite_slides": [
+        "s-result"
+      ],
+      "backup_slide": "b-mechanism",
+      "evidence_status": "located",
+      "confidence": "medium"
+    },
+    {
+      "id": "q05",
+      "category": "controls",
+      "question": "What controls, replicates or comparison groups support this result?",
+      "answer_points": [
+        "Widget calibration is important but protocol details differ."
+      ],
+      "evidence": [
+        {
+          "doc": "paper.pdf",
+          "page": 1,
+          "block": "d1-p1-b3",
+          "quote": "Widget calibration is important but protocol details differ."
+        }
+      ],
+      "cite_slides": [
+        "s-method"
+      ],
+      "backup_slide": "b-controls",
+      "evidence_status": "located",
+      "confidence": "high"
+    },
+    {
+      "id": "q06",
+      "category": "methods",
+      "question": "Why were these doses / time points / samples chosen?",
+      "answer_points": [
+        "We ran 24 synthetic runs with a 10-day window and a rate of"
+      ],
+      "evidence": [
+        {
+          "doc": "paper.pdf",
+          "page": 1,
+          "block": "d1-p1-b4",
+          "quote": "We ran 24 synthetic runs with a 10-day window and a rate of"
+        }
+      ],
+      "cite_slides": [
+        "s-method"
+      ],
+      "backup_slide": "b-methods",
+      "evidence_status": "located",
+      "confidence": "medium"
+    },
+    {
+      "id": "q07",
+      "category": "limitations",
+      "question": "What are the main limitations of this study?",
+      "answer_points": [
+        "Future work should test longer windows."
+      ],
+      "evidence": [
+        {
+          "doc": "paper.pdf",
+          "page": 2,
+          "block": "d1-p2-b5",
+          "quote": "Future work should test longer windows."
+        }
+      ],
+      "cite_slides": [
+        "s-conclusion"
+      ],
+      "backup_slide": "b-limitations",
+      "evidence_status": "located",
+      "confidence": "high"
+    },
+    {
+      "id": "q08",
+      "category": "novelty",
+      "question": "What is new here compared with prior work?",
+      "answer_points": [
+        "The material does not make an explicit novelty claim."
+      ],
+      "evidence": [],
+      "cite_slides": [
+        "s-question"
+      ],
+      "backup_slide": "b-novelty",
+      "evidence_status": "not_stated",
+      "confidence": "low"
+    },
+    {
+      "id": "q09",
+      "category": "next_steps",
+      "question": "What is the main risk or blocker, and what is the fallback?",
+      "answer_points": [
+        "The material does not state a risk plan; name the open question and the evidence that is still missing."
+      ],
+      "evidence": [],
+      "cite_slides": [
+        "s-question"
+      ],
+      "backup_slide": "b-next_steps",
+      "evidence_status": "not_stated",
+      "confidence": "low"
+    },
+    {
+      "id": "q10",
+      "category": "audience",
+      "question": "What is the progress since the last meeting?",
+      "answer_points": [
+        "Answer from the cited evidence; if the material is silent, say so explicitly."
+      ],
+      "evidence": [
+        {
+          "doc": "paper.pdf",
+          "page": 2,
+          "block": "d1-p2-b1",
+          "quote": "The calibrated model reached 68.2% at day 10, compared with 61.5% for the baseline (n = 24 runs; 95% CI 4.1 to 9.3 points)."
+        }
+      ],
+      "cite_slides": [
+        "s-result"
+      ],
+      "backup_slide": "b-audience",
+      "evidence_status": "located",
+      "confidence": "medium"
+    },
+    {
+      "id": "q11",
+      "category": "audience",
+      "question": "Which result is solid and which is preliminary?",
+      "answer_points": [
+        "Answer from the cited evidence; if the material is silent, say so explicitly."
+      ],
+      "evidence": [
+        {
+          "doc": "paper.pdf",
+          "page": 2,
+          "block": "d1-p2-b1",
+          "quote": "The calibrated model reached 68.2% at day 10, compared with 61.5% for the baseline (n = 24 runs; 95% CI 4.1 to 9.3 points)."
+        }
+      ],
+      "cite_slides": [
+        "s-result"
+      ],
+      "backup_slide": "b-audience",
+      "evidence_status": "located",
+      "confidence": "medium"
+    },
+    {
+      "id": "q12",
+      "category": "audience",
+      "question": "What is the main risk / blocker?",
+      "answer_points": [
+        "Answer from the cited evidence; if the material is silent, say so explicitly."
+      ],
+      "evidence": [
+        {
+          "doc": "paper.pdf",
+          "page": 2,
+          "block": "d1-p2-b1",
+          "quote": "The calibrated model reached 68.2% at day 10, compared with 61.5% for the baseline (n = 24 runs; 95% CI 4.1 to 9.3 points)."
+        }
+      ],
+      "cite_slides": [
+        "s-result"
+      ],
+      "backup_slide": "b-audience",
+      "evidence_status": "located",
+      "confidence": "medium"
+    },
+    {
+      "id": "q13",
+      "category": "audience",
+      "question": "What is the next experiment?",
+      "answer_points": [
+        "Answer from the cited evidence; if the material is silent, say so explicitly."
+      ],
+      "evidence": [
+        {
+          "doc": "paper.pdf",
+          "page": 2,
+          "block": "d1-p2-b1",
+          "quote": "The calibrated model reached 68.2% at day 10, compared with 61.5% for the baseline (n = 24 runs; 95% CI 4.1 to 9.3 points)."
+        }
+      ],
+      "cite_slides": [
+        "s-result"
+      ],
+      "backup_slide": "b-audience-2",
+      "evidence_status": "located",
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "_template_note": "Copy to /app/work/figure_spec.json and replace every placeholder with sourced content. Do not keep placeholder text in a final figure.",
+  "schema_version": "1.1",
+  "figure_id": "figure03",
+  "kind": "graphical_abstract",
+  "mode": "generate",
+  "title": "[study title from the paper or case]",
+  "headline": "[one-sentence takeaway stated or supported by the source]",
+  "canvas": {"width": 2100, "height": 1400, "background": "#FFFFFF", "dpi": 300},
+  "style": {
+    "font_family": "DejaVu Sans",
+    "cjk_font_family": "Droid Sans Fallback",
+    "title_px": 58, "headline_px": 30, "panel_title_px": 36,
+    "body_px": 32, "small_px": 24, "min_px": 21,
+    "palette": {"problem": "#D55E00", "method": "#0072B2", "result": "#009E73",
+                "conclusion": "#CC79A7", "entity": "#4D6B8A", "evidence": "#E69F00"}
+  },
+  "layout": {"template": "linear4", "margin_px": 46, "gutter_px": 26, "transitions": true},
+  "panels": [
+    {"id": "p1", "role": "problem", "title": "The question",
+     "subtitle": "[one line, grounded in the source]",
+     "entities": [
+       {"id": "placeholder-problem", "label": "[sourced problem statement]",
+        "shape": "note", "color_key": "problem",
+        "source": {"doc": "[file]", "page": 1, "block": "[block id]", "quote": "[verbatim quote]"}}
+     ]},
+    {"id": "p2", "role": "method", "title": "Approach",
+     "subtitle": "[model / assay / conditions]",
+     "entities": [
+       {"id": "placeholder-method", "label": "[sourced method phrase]",
+        "shape": "pill", "color_key": "method",
+        "source": {"doc": "[file]", "page": 1, "block": "[block id]", "quote": "[verbatim quote]"}}
+     ]},
+    {"id": "p3", "role": "result", "title": "Key result",
+     "subtitle": "[readout and direction]",
+     "entities": [
+       {"id": "placeholder-stat", "label": "[value with unit]", "sublabel": "[what it measures]",
+        "shape": "stat", "color_key": "result",
+        "source": {"doc": "[file]", "page": 1, "quote": "[verbatim quote containing the value]"}}
+     ]},
+    {"id": "p4", "role": "conclusion", "title": "Conclusion",
+     "subtitle": "[what the evidence supports]",
+     "entities": [
+       {"id": "placeholder-conclusion", "label": "[sourced conclusion]",
+        "shape": "note", "color_key": "conclusion",
+        "source": {"doc": "[file]", "page": 1, "block": "[block id]", "quote": "[verbatim quote]"}}
+     ]}
+  ],
+  "legend": {"mode": "auto", "labels": {}},
+  "footer": {"source_note": "[documents and value provenance]", "height_px": 66}
+}

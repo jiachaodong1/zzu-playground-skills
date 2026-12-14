@@ -1,0 +1,292 @@
+{
+  "created_at": "2026-12-11T20:55:58+00:00",
+  "questions": [
+    {
+      "id": "q01",
+      "category": "data",
+      "question": "What exactly does “The calibrated model reached 68.2% at day 10” rest on — sample, uncertainty and comparison?",
+      "answer_points": [
+        "The calibrated model reached 68.2% at day 10, compared with 61.5% for the baseline (n = 24 runs; 95% CI 4.1 to 9.3 points)."
+      ],
+      "evidence": [
+        {
+          "doc": "paper.pdf",
+          "page": 2,
+          "block": "d1-p2-b1",
+          "quote": "The calibrated model reached 68.2% at day 10, compared with 61.5% for the baseline (n = 24 runs; 95% CI 4.1 to 9.3 points)."
+        }
+      ],
+      "cite_slides": [
+        "s-result"
+      ],
+      "backup_slide": "b-data",
+      "evidence_status": "located",
+      "confidence": "high"
+    },
+    {
+      "id": "q02",
+      "category": "data",
+      "question": "What exactly does “We ask whether a fixed 10-day window reduces drift.” rest on — sample, uncertainty and comparison?",
+      "answer_points": [
+        "We ask whether a fixed 10-day window reduces drift."
+      ],
+      "evidence": [
+        {
+          "doc": "paper.pdf",
+          "page": 1,
+          "block": "d1-p1-b3",
+          "quote": "We ask whether a fixed 10-day window reduces drift."
+        }
+      ],
+      "cite_slides": [
+        "s-result-1"
+      ],
+      "backup_slide": "b-data",
+      "evidence_status": "located",
+      "confidence": "high"
+    },
+    {
+      "id": "q03",
+      "category": "data",
+      "question": "What exactly does “Calibration improved the score from 61.5% to 68.2% (gain 6.7 points).” rest on — sample, uncertainty and comparison?",
+      "answer_points": [
+        "Calibration improved the score from 61.5% to 68.2% (gain 6.7 points)."
+      ],
+      "evidence": [
+        {
+          "doc": "paper.pdf",
+          "page": 1,
+          "block": "d1-p1-b2",
+          "quote": "Calibration improved the score from 61.5% to 68.2% (gain 6.7 points)."
+        }
+      ],
+      "cite_slides": [
+        "s-result-1"
+      ],
+      "backup_slide": "b-data",
+      "evidence_status": "located",
+      "confidence": "high"
+    },
+    {
+      "id": "q04",
+      "category": "mechanism",
+      "question": "What mechanism or causal chain do you propose for this effect?",
+      "answer_points": [
+        "A fixed 10-day window improved the synthetic score from 61.5% to 68.2%."
+      ],
+      "evidence": [
+        {
+          "doc": "paper.pdf",
+          "page": 2,
+          "block": "d1-p2-b5",
+          "quote": "A fixed 10-day window improved the synthetic score from 61.5% to 68.2%."
+        }
+      ],
+      "cite_slides": [
+        "s-result"
+      ],
+      "backup_slide": "b-mechanism",
+      "evidence_status": "located",
+      "confidence": "medium"
+    },
+    {
+      "id": "q05",
+      "category": "controls",
+      "question": "What controls, replicates or comparison groups support this result?",
+      "answer_points": [
+        "Widget calibration is important but protocol details differ."
+      ],
+      "evidence": [
+        {
+          "doc": "paper.pdf",
+          "page": 1,
+          "block": "d1-p1-b3",
+          "quote": "Widget calibration is important but protocol details differ."
+        }
+      ],
+      "cite_slides": [
+        "s-method"
+      ],
+      "backup_slide": "b-controls",
+      "evidence_status": "located",
+      "confidence": "high"
+    },
+    {
+      "id": "q06",
+      "category": "methods",
+      "question": "Why were these doses / time points / samples chosen?",
+      "answer_points": [
+        "We ran 24 synthetic runs with a 10-day window and a rate of"
+      ],
+      "evidence": [
+        {
+          "doc": "paper.pdf",
+          "page": 1,
+          "block": "d1-p1-b4",
+          "quote": "We ran 24 synthetic runs with a 10-day window and a rate of"
+        }
+      ],
+      "cite_slides": [
+        "s-method"
+      ],
+      "backup_slide": "b-methods",
+      "evidence_status": "located",
+      "confidence": "medium"
+    },
+    {
+      "id": "q07",
+      "category": "limitations",
+      "question": "What are the main limitations of this study?",
+      "answer_points": [
+        "Future work should test longer windows."
+      ],
+      "evidence": [
+        {
+          "doc": "paper.pdf",
+          "page": 2,
+          "block": "d1-p2-b5",
+          "quote": "Future work should test longer windows."
+        }
+      ],
+      "cite_slides": [
+        "s-conclusion"
+      ],
+      "backup_slide": "b-limitations",
+      "evidence_status": "located",
+      "confidence": "high"
+    },
+    {
+      "id": "q08",
+      "category": "novelty",
+      "question": "What is new here compared with prior work?",
+      "answer_points": [
+        "The material does not make an explicit novelty claim."
+      ],
+      "evidence": [],
+      "cite_slides": [
+        "s-question"
+      ],
+      "backup_slide": "b-novelty",
+      "evidence_status": "not_stated",
+      "confidence": "low"
+    },
+    {
+      "id": "q09",
+      "category": "next_steps",
+      "question": "What is the main risk or blocker, and what is the fallback?",
+      "answer_points": [
+        "The material does not state a risk plan; name the open question and the evidence that is still missing."
+      ],
+      "evidence": [],
+      "cite_slides": [
+        "s-question"
+      ],
+      "backup_slide": "b-next_steps",
+      "evidence_status": "not_stated",
+      "confidence": "low"
+    },
+    {
+      "id": "q10",
+      "category": "audience",
+      "question": "What is the progress since the last meeting?",
+      "answer_points": [
+        "Answer from the cited evidence; if the material is silent, say so explicitly."
+      ],
+      "evidence": [
+        {
+          "doc": "paper.pdf",
+          "page": 2,
+          "block": "d1-p2-b1",
+          "quote": "The calibrated model reached 68.2% at day 10, compared with 61.5% for the baseline (n = 24 runs; 95% CI 4.1 to 9.3 points)."
+        }
+      ],
+      "cite_slides": [
+        "s-result"
+      ],
+      "backup_slide": "b-audience",
+      "evidence_status": "located",
+      "confidence": "medium"
+    },
+    {
+      "id": "q11",
+      "category": "audience",
+      "question": "Which result is solid and which is preliminary?",
+      "answer_points": [
+        "Answer from the cited evidence; if the material is silent, say so explicitly."
+      ],
+      "evidence": [
+        {
+          "doc": "paper.pdf",
+          "page": 2,
+          "block": "d1-p2-b1",
+          "quote": "The calibrated model reached 68.2% at day 10, compared with 61.5% for the baseline (n = 24 runs; 95% CI 4.1 to 9.3 points)."
+        }
+      ],
+      "cite_slides": [
+        "s-result"
+      ],
+      "backup_slide": "b-audience",
+      "evidence_status": "located",
+      "confidence": "medium"
+    },
+    {
+      "id": "q12",
+      "category": "audience",
+      "question": "What is the main risk / blocker?",
+      "answer_points": [
+        "Answer from the cited evidence; if the material is silent, say so explicitly."
+      ],
+      "evidence": [
+        {
+          "doc": "paper.pdf",
+          "page": 2,
+          "block": "d1-p2-b1",
+          "quote": "The calibrated model reached 68.2% at day 10, compared with 61.5% for the baseline (n = 24 runs; 95% CI 4.1 to 9.3 points)."
+        }
+      ],
+      "cite_slides": [
+        "s-result"
+      ],
+      "backup_slide": "b-audience",
+      "evidence_status": "located",
+      "confidence": "medium"
+    },
+    {
+      "id": "q13",
+      "category": "audience",
+      "question": "What is the next experiment?",
+      "answer_points": [
+        "Answer from the cited evidence; if the material is silent, say so explicitly."
+      ],
+      "evidence": [
+        {
+          "doc": "paper.pdf",
+          "page": 2,
+          "block": "d1-p2-b1",
+          "quote": "The calibrated model reached 68.2% at day 10, compared with 61.5% for the baseline (n = 24 runs; 95% CI 4.1 to 9.3 points)."
+        }
+      ],
+      "cite_slides": [
+        "s-result"
+      ],
+      "backup_slide": "b-audience-2",
+      "evidence_status": "located",
+      "confidence": "medium"
+    }
+  ],
+  "backup_slides": [
+    "b-data",
+    "b-mechanism",
+    "b-controls",
+    "b-methods",
+    "b-limitations",
+    "b-novelty",
+    "b-next_steps",
+    "b-audience",
+    "b-audience-2"
+  ],
+  "counts": {
+    "questions": 13,
+    "backup_pages": 9
+  }
+}

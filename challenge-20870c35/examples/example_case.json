@@ -1,0 +1,22 @@
+{
+ "case_id": "example-synthetic-001",
+ "title": "RTK inhibition in a xenograft model",
+ "materials": [
+  "paper.pdf",
+  "data.csv"
+ ],
+ "template": {
+  "path": "template.pptx",
+  "mode": "layout"
+ },
+ "audience": "thesis committee",
+ "duration_min": 10,
+ "output_contract": {
+  "slides": 10,
+  "notes": true,
+  "format": "pptx+pdf",
+  "language": "en",
+  "evidence_map": true,
+  "previews": true
+ }
+}

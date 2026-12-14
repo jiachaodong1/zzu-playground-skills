@@ -1,0 +1,9 @@
+{
+  "name": "cell-like",
+  "note": "Generic double-column journal style (not an official template): wide canvas, larger fonts, 300 DPI.",
+  "canvas": {"width": 2100, "height": 1200, "background": "#FFFFFF", "units_per_inch": 300},
+  "style": {"font_family": "DejaVu Sans, Arial, Noto Sans CJK SC, sans-serif",
+            "base_font_size": 34, "title_font_size": 40, "legend_font_size": 28,
+            "line_width": 2.4, "palette": "okabe-ito"},
+  "exports": {"formats": ["svg", "png", "pdf"], "png_dpi": 300}
+}

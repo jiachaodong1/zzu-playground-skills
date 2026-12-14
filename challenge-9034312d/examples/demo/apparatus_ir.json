@@ -1,0 +1,309 @@
+{
+ "ir_version": "1.0",
+ "case_id": "demo-example",
+ "figure": {
+  "kind": "graph",
+  "title": "光催化 CO2 还原实验装置示意图",
+  "subtitle": "Example only - synthetic demo case, not an official case result",
+  "number": "A1",
+  "canvas": {
+   "width_mm": 180,
+   "height_mm": 120,
+   "dpi": 300,
+   "margin_mm": 10
+  },
+  "language": "zh",
+  "source_note": "示例来源 / Example sources: examples/demo/materials/demo_methods.md §2.1（合成示例，非正式案例）"
+ },
+ "entities": [
+  {
+   "id": "E01",
+   "label": "CO2 气瓶",
+   "kind": "reservoir",
+   "details": [
+    "99.999%"
+   ],
+   "step_no": null,
+   "source": {
+    "file": "demo_methods.md",
+    "locator": "§2.1 L3",
+    "quote": "CO2 (99.999%) is supplied from a cylinder through a mass flow controller",
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "E02",
+   "label": "质量流量控制器",
+   "kind": "instrument",
+   "details": [
+    "20 mL/min"
+   ],
+   "source": {
+    "file": "demo_methods.md",
+    "locator": "§2.1 L3-L4",
+    "quote": "mass flow controller set to 20 mL/min",
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "E03",
+   "label": "光反应器",
+   "kind": "reactor",
+   "details": [
+    "300 mL",
+    "25 °C"
+   ],
+   "params": {
+    "catalyst": "0.1 g TiO2"
+   },
+   "source": {
+    "file": "demo_methods.md",
+    "locator": "§2.2 L7",
+    "quote": "A 300 mL quartz reactor charged with 0.1 g TiO2 was kept at 25 °C",
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "E04",
+   "label": "氙灯光源",
+   "kind": "instrument",
+   "details": [
+    "300 W"
+   ],
+   "source": {
+    "file": "demo_methods.md",
+    "locator": "§2.2 L9",
+    "quote": "Irradiation was provided by a 300 W Xe lamp.",
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "E05",
+   "label": "恒温水浴",
+   "kind": "heater",
+   "details": [
+    "25 ± 0.5 °C"
+   ],
+   "source": {
+    "file": "demo_methods.md",
+    "locator": "§2.2 L8",
+    "quote": "reactor temperature was maintained by a water bath at 25 ± 0.5 °C",
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "E06",
+   "label": "在线气相色谱",
+   "kind": "instrument",
+   "details": [
+    "TCD, 5 min"
+   ],
+   "source": {
+    "file": "demo_methods.md",
+    "locator": "§2.3 L12",
+    "quote": "Gas samples were analysed every 5 min on an online GC-TCD.",
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "E07",
+   "label": "尾气吸收瓶",
+   "kind": "waste",
+   "details": [
+    "NaOH 1 M"
+   ],
+   "source": {
+    "file": "demo_methods.md",
+    "locator": "§2.3 L14",
+    "quote": "The effluent was bubbled through 1 M NaOH before venting.",
+    "confidence": "high"
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "C01",
+   "from": "E01",
+   "to": "E02",
+   "flow": "gas",
+   "label": "CO2",
+   "source": {
+    "file": "demo_methods.md",
+    "locator": "§2.1 L3",
+    "quote": "from a cylinder through a mass flow controller",
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "C02",
+   "from": "E02",
+   "to": "E03",
+   "flow": "gas",
+   "label": "CO2 20 mL/min",
+   "source": {
+    "file": "demo_methods.md",
+    "locator": "§2.1 L3-L4",
+    "quote": "mass flow controller set to 20 mL/min",
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "C03",
+   "from": "E04",
+   "to": "E03",
+   "flow": "energy",
+   "label": "光照",
+   "source": {
+    "file": "demo_methods.md",
+    "locator": "§2.2 L9",
+    "quote": "300 W Xe lamp",
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "C04",
+   "from": "E05",
+   "to": "E03",
+   "flow": "heat",
+   "label": "循环水",
+   "source": {
+    "file": "demo_methods.md",
+    "locator": "§2.2 L8",
+    "quote": "water bath at 25 ± 0.5 °C",
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "C05",
+   "from": "E03",
+   "to": "E06",
+   "flow": "gas",
+   "label": "取样",
+   "source": {
+    "file": "demo_methods.md",
+    "locator": "§2.3 L12",
+    "quote": "Gas samples were analysed every 5 min on an online GC-TCD.",
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "C06",
+   "from": "E06",
+   "to": "E07",
+   "flow": "waste",
+   "label": "尾气",
+   "source": {
+    "file": "demo_methods.md",
+    "locator": "§2.3 L14",
+    "quote": "The effluent was bubbled through 1 M NaOH before venting.",
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "C07",
+   "from": "E06",
+   "to": "E03",
+   "flow": "signal",
+   "label": "数据反馈",
+   "source": {
+    "file": "demo_methods.md",
+    "locator": "§2.3 L12",
+    "quote": "Gas samples were analysed every 5 min on an online GC-TCD.",
+    "confidence": "inferred",
+    "note": "feedback wording inferred from sampling loop"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "id": "S1",
+   "order": 1,
+   "text": "连接气路并以 20 mL/min 通入 CO2",
+   "entity_ref": [
+    "E01",
+    "E02"
+   ],
+   "source": {
+    "file": "demo_methods.md",
+    "locator": "§2.1",
+    "quote": "CO2 (99.999%) is supplied from a cylinder through a mass flow controller set to 20 mL/min"
+   }
+  },
+  {
+   "id": "S2",
+   "order": 2,
+   "text": "加入 0.1 g TiO2 催化剂并密封反应器",
+   "entity_ref": [
+    "E03"
+   ],
+   "source": {
+    "file": "demo_methods.md",
+    "locator": "§2.2",
+    "quote": "A 300 mL quartz reactor charged with 0.1 g TiO2"
+   }
+  },
+  {
+   "id": "S3",
+   "order": 3,
+   "text": "开启水浴控温至 25 °C",
+   "entity_ref": [
+    "E05"
+   ],
+   "source": {
+    "file": "demo_methods.md",
+    "locator": "§2.2",
+    "quote": "water bath at 25 ± 0.5 °C"
+   }
+  },
+  {
+   "id": "S4",
+   "order": 4,
+   "text": "氙灯照射并每 5 min 取样",
+   "entity_ref": [
+    "E04",
+    "E06"
+   ],
+   "source": {
+    "file": "demo_methods.md",
+    "locator": "§2.2-2.3",
+    "quote": "Irradiation was provided by a 300 W Xe lamp.",
+     "confidence": "high",
+     "note": "Sampling interval is separately supported by §2.3"
+   }
+  },
+  {
+   "id": "S5",
+   "order": 5,
+   "text": "尾气经 1 M NaOH 吸收后排放",
+   "entity_ref": [
+    "E07"
+   ],
+   "source": {
+    "file": "demo_methods.md",
+    "locator": "§2.3",
+    "quote": "bubbled through 1 M NaOH"
+   }
+  }
+ ],
+ "zones": [
+  {
+   "id": "Z1",
+   "label": "配气区",
+   "entities": [
+    "E01",
+    "E02"
+   ],
+   "color": "#7d9bb8"
+  },
+  {
+   "id": "Z2",
+   "label": "反应与检测区",
+   "entities": [
+    "E03",
+    "E04",
+    "E05",
+    "E06"
+   ]
+  }
+ ]
+}

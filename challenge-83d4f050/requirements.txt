@@ -1,0 +1,7 @@
+# Core pipeline: Python 3.9+ standard library only.
+# Optional (better PDF/OCR/export fidelity; the scripts probe and degrade honestly):
+pymupdf>=1.23      # PDF text/layout extraction, OCR rendering, SVG->PDF fallback
+cairosvg>=2.7      # SVG -> PNG (300 DPI) / vector PDF
+pillow>=9.0        # PNG DPI inspection
+lxml>=4.9          # SVG geometry parsing (optional; ElementTree fallback exists)
+pytesseract>=0.3   # OCR for image-only PDF pages (needs the tesseract binary)

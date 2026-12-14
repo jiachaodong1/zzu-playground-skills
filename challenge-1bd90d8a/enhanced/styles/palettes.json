@@ -1,0 +1,6 @@
+{
+  "okabe-ito": {"source": "Okabe & Ito (2008), Color Universal Design", "colors": ["#0072B2", "#D55E00", "#009E73", "#E69F00", "#CC79A7", "#56B4E9", "#F0E442", "#000000"]},
+  "tol-bright": {"source": "Paul Tol, SRON/EPSRC colour-blind-safe palettes", "colors": ["#4477AA", "#EE6677", "#228833", "#CCBB44", "#66CCEE", "#AA3377", "#BBBBBB"]},
+  "tol-muted": {"source": "Paul Tol, SRON/EPSRC colour-blind-safe palettes", "colors": ["#332288", "#88CCEE", "#44AA99", "#117733", "#999933", "#DDCC77", "#CC6677", "#882255", "#AA4499"]},
+  "grayscale": {"source": "printer-safe grayscale ramp", "colors": ["#000000", "#444444", "#777777", "#AAAAAA", "#CCCCCC"]}
+}

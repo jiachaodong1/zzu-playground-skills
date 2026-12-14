@@ -1,0 +1,9 @@
+{
+  "name": "slide-16x9",
+  "note": "Presentation style for a 16:9 slide; larger type for projection, vector export for re-editing.",
+  "canvas": {"width": 1600, "height": 900, "background": "#FFFFFF", "units_per_inch": 160},
+  "style": {"font_family": "DejaVu Sans, Arial, Noto Sans CJK SC, sans-serif",
+            "base_font_size": 30, "title_font_size": 40, "legend_font_size": 24,
+            "palette": "okabe-ito"},
+  "exports": {"formats": ["svg", "png", "pdf"], "png_dpi": 300}
+}

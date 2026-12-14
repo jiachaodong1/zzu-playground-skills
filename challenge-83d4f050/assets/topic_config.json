@@ -1,0 +1,42 @@
+{
+  "id": "challenge-83d4f050",
+  "slug": "biological-mechanism-pathways",
+  "family": "bio",
+  "title_zh": "生物机制与通路图绘制 Skill",
+  "title_en": "Biological Mechanism and Pathway Diagrams",
+  "desc": "Draw biological mechanism/pathway diagrams with correct entity types, compartment placement, activation/inhibition semantics and per-arrow provenance.",
+  "workorder": "biological_mechanism_pathway",
+  "roles": [
+    "gene",
+    "protein",
+    "complex",
+    "metabolite",
+    "cell_type",
+    "compartment",
+    "drug",
+    "process",
+    "note"
+  ],
+  "relations": [
+    "activation",
+    "inhibition",
+    "binding",
+    "phosphorylation",
+    "ubiquitination",
+    "transport",
+    "transcription",
+    "translation",
+    "secretion",
+    "association"
+  ],
+  "figure_types": "receptor-to-nucleus signalling, metabolic pathways, cell-cell interaction, disease mechanism",
+  "pitfalls": "inhibition drawn as an arrow; upstream/downstream reversed; a cytoplasmic protein placed in the nucleus; membrane receptor orientation flipped; invented gene/protein names; complex stoichiometry altered",
+  "validation": "edge glyph semantics (arrow vs T-bar); compartment membership; receptor/membrane orientation; source per entity and arrow; no invented molecules",
+  "key_rules": [
+    "Place entities in explicit compartments (extracellular, plasma membrane, cytoplasm, nucleus, organelle) using `groups`; a node belongs to exactly one compartment group.",
+    "Membrane receptors straddle the membrane band; the ligand side and the cytoplasmic side must be visually distinct.",
+    "Use `inhibition` (T-bar) for repression/blocking and `activation` (arrow) for promotion; do not encode inhibition with a plain arrow.",
+    "Modification edges (`phosphorylation`, `ubiquitination`) name the residue/site only when the source states it; otherwise leave the site off and mark the edge `reported` with the source quote."
+  ],
+  "max_text_chars": 4000
+}

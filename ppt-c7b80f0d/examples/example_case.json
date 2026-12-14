@@ -1,0 +1,14 @@
+{
+  "case_id": "example-ppt-c7b80f0d",
+  "task_id": "example-task",
+  "title": "Example: RTK signalling in 8 minutes",
+  "materials": [
+    "example_sources.md"
+  ],
+  "template": null,
+  "output_contract": {
+    "slides": 6,
+    "notes": true,
+    "format": "pptx+pdf"
+  }
+}

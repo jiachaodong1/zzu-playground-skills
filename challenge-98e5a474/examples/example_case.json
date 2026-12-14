@@ -1,0 +1,9 @@
+{
+  "case_id": "example-case-001",
+  "task_id": "example-task",
+  "figure_id": "example-signaling",
+  "title": "Example: RTK to MAPK signalling (synthetic, not a real case)",
+  "materials": ["example_sources.md"],
+  "requested_outputs": ["figure.svg", "figure.png", "figure.pdf", "result.json"],
+  "notes": "Synthetic demo case shipped with the skill. It is intentionally marked as an example and must not be presented as a formal test result."
+}

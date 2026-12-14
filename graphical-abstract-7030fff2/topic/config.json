@@ -1,0 +1,20 @@
+{
+  "id": "graphical-abstract-7030fff2",
+  "slug": "editable-graphical-abstract",
+  "family": "ga",
+  "title_zh": "制作可编辑的科研图形摘要",
+  "title_en": "Editable Graphical Abstracts",
+  "workorder": "graphical_abstract",
+  "roles": ["problem", "method", "result", "conclusion", "entity", "key_number", "note", "annotation", "context", "extra"],
+  "relations": ["flow", "activation", "inhibition", "association", "containment", "binding", "transport", "conversion", "phosphorylation"],
+  "figure_types": "3-5 panel graphical abstract, central mechanism plus result callouts, before/after comparison",
+  "pitfalls": "too much text; headline numbers not in the source; panels not connected; text unreadable at print size; decorative art that contradicts the science; missing units/scale",
+  "validation": "panel coverage (problem/method/result/conclusion); key numbers sourced; one-sentence takeaway; font size at print; colour semantics; no unsourced claims",
+  "max_text_chars": 1000,
+  "key_rules": [
+    "Use 3-5 explicit panels with roles problem, method, result and conclusion; every panel must contain at least one sourced element.",
+    "Key numbers must carry the exact source quote and unit; never round or embellish.",
+    "Keep the main takeaway to one sentence; body text must fit at the target print size (>= 7 pt at final width).",
+    "The visual flow must follow the science: problem -> approach -> evidence -> conclusion."
+  ]
+}

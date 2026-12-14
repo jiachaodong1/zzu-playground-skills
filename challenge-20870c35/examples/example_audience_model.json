@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "audience": "lab meeting",
+  "talk_type": "group",
+  "prior_knowledge": "expert",
+  "background_ratio_target": 0.1,
+  "primary_concerns": [
+    "progress versus plan",
+    "method pitfalls",
+    "preliminary vs confirmed",
+    "next steps and risks"
+  ],
+  "likely_challenges": [
+    "What is the progress since the last meeting?",
+    "Which result is solid and which is preliminary?",
+    "What is the main risk / blocker?",
+    "What is the next experiment?"
+  ],
+  "term_policy": "Use domain terms without expansion; define only non-standard symbols.",
+  "evidence_depth": "show effect sizes, uncertainty, controls and n",
+  "implications_for_plan": [
+    "Background should be about 10% of the talk.",
+    "Put one claim and one piece of evidence on each results page.",
+    "Keep method detail proportional to the audience's need to trust the result."
+  ]
+}

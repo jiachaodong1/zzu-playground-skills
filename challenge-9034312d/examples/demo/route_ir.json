@@ -1,0 +1,123 @@
+{
+ "ir_version": "1.0",
+ "case_id": "demo-example",
+ "figure": {
+  "kind": "technical_route",
+  "title": "技术路线示意图（示例）",
+  "subtitle": "Example only - synthetic",
+  "canvas": {
+   "width_mm": 170,
+   "height_mm": 90,
+   "dpi": 300
+  },
+  "source_note": "示例 / Example: synthetic demo"
+ },
+ "stages": [
+  {
+   "id": "T1",
+   "order": 1,
+   "title": "文献与体系筛选",
+   "goal": "确定模型反应与候选催化剂",
+   "methods": [
+    "文献计量筛选",
+    "热力学可行性计算"
+   ],
+   "inputs": [
+    "已发表动力学数据"
+   ],
+   "outputs": [
+    "候选体系清单"
+   ],
+   "milestone": "体系冻结",
+   "source": {
+    "file": "demo_route.md",
+    "locator": "阶段一",
+    "quote": "阶段一：文献与体系筛选",
+    "confidence": "high"
+   }
+  },
+  {
+   "id": "T2",
+   "order": 2,
+   "title": "催化剂制备与表征",
+   "goal": "获得结构明确的催化剂",
+   "methods": [
+    "浸渍法",
+    "XRD/TEM/BET"
+   ],
+   "inputs": [
+    "载体",
+    "金属前驱体"
+   ],
+   "outputs": [
+    "催化剂库"
+   ],
+   "deliverables": [
+    "表征数据集"
+   ],
+   "source": {
+    "file": "demo_route.md",
+    "locator": "阶段二",
+    "quote": "阶段二：催化剂制备",
+    "confidence": "high"
+   },
+   "depends_on": [
+    "T1"
+   ]
+  },
+  {
+   "id": "T3",
+   "order": 3,
+   "title": "性能评价",
+   "goal": "建立活性-结构关系",
+   "methods": [
+    "固定床评价",
+    "GC 定量"
+   ],
+   "inputs": [
+    "催化剂库"
+   ],
+   "outputs": [
+    "转化率/选择性"
+   ],
+   "milestone": "最优配方",
+   "source": {
+    "file": "demo_route.md",
+    "locator": "阶段三",
+    "quote": "阶段三：性能评价",
+    "confidence": "high"
+   },
+   "depends_on": [
+    "T2"
+   ]
+  },
+  {
+   "id": "T4",
+   "order": 4,
+   "title": "机理与放大验证",
+   "goal": "验证工业可行性",
+   "methods": [
+    "原位光谱",
+    "100 h 稳定性"
+   ],
+   "inputs": [
+    "最优配方"
+   ],
+   "outputs": [
+    "放大方案"
+   ],
+   "deliverables": [
+    "技术报告"
+   ],
+   "source": {
+    "file": "demo_route.md",
+    "locator": "阶段四",
+    "quote": "阶段四：机理与放大",
+    "confidence": "high"
+   },
+   "depends_on": [
+    "T3"
+   ]
+  }
+ ]
+}

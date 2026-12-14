@@ -1,0 +1,1955 @@
+{
+  "case_id": "selftest-synthetic",
+  "status": "partial",
+  "summary": "8 slides built from 8 plan slides; audit partial; export ok.",
+  "inputs": {
+    "input_dir": "/tmp/academic-deck-selftest-2aqv34im/in",
+    "template": "/tmp/academic-deck-selftest-2aqv34im/in/template.pptx",
+    "template_synthesized": false,
+    "starting_deck": null,
+    "sources": [
+      "/tmp/academic-deck-selftest-2aqv34im/in/paper.pdf"
+    ],
+    "constraints": {
+      "audience": "interdisciplinary seminar",
+      "duration_min": 8,
+      "slide_count": 8,
+      "language": null,
+      "output_contract": null,
+      "sources": [
+        "case.json:audience",
+        "case.json:duration_min",
+        "case.json:slide_count"
+      ],
+      "notes": []
+    },
+    "case_json": {
+      "case_id": "selftest-synthetic",
+      "title": "Adaptive Sampling for Low-Cost Water Quality Monitoring",
+      "audience": "interdisciplinary seminar",
+      "duration_min": 8,
+      "slide_count": 8
+    }
+  },
+  "outputs": {
+    "pptx": "/tmp/academic-deck-selftest-2aqv34im/out/deck.pptx",
+    "pdf": "/tmp/academic-deck-selftest-2aqv34im/out/deck.pdf",
+    "previews_dir": "/tmp/academic-deck-selftest-2aqv34im/out/previews",
+    "notes_md": "/tmp/academic-deck-selftest-2aqv34im/out/notes.md",
+    "evidence_map_json": "/tmp/academic-deck-selftest-2aqv34im/out/evidence_map.json",
+    "evidence_map_md": "/tmp/academic-deck-selftest-2aqv34im/out/evidence_map.md",
+    "audit_json": "/tmp/academic-deck-selftest-2aqv34im/out/audit.json",
+    "build_log": "/tmp/academic-deck-selftest-2aqv34im/out/build_log.json",
+    "render_report": "/tmp/academic-deck-selftest-2aqv34im/out/render_report.json",
+    "inheritance": "/tmp/academic-deck-selftest-2aqv34im/out/inheritance.json",
+    "font_report": "/tmp/academic-deck-selftest-2aqv34im/out/font_report.json",
+    "overflow_report": "/tmp/academic-deck-selftest-2aqv34im/out/overflow_report.json",
+    "source_index": "/tmp/academic-deck-selftest-2aqv34im/out/source_index.json",
+    "template_profile": "/tmp/academic-deck-selftest-2aqv34im/out/template_profile.json",
+    "result_json": "/tmp/academic-deck-selftest-2aqv34im/out/result.json"
+  },
+  "deck": {
+    "slide_count": 8,
+    "slides": [
+      {
+        "index": 1,
+        "title": "Adaptive Sampling for Low-Cost Water Quality Monitoring",
+        "role": "title",
+        "layout": "Title Slide"
+      },
+      {
+        "index": 2,
+        "title": "We evaluate a two-stage adaptive sampler on 240 sites over 12 weeks.",
+        "role": "bullets",
+        "layout": "Title and Content"
+      },
+      {
+        "index": 3,
+        "title": "a two-stage adaptive sampler on 240 sites over 12 weeks.",
+        "role": "figure",
+        "layout": "Title and Content"
+      },
+      {
+        "index": 4,
+        "title": "Operators need a sampling policy that reallocates a fixed assay budget toward the sites most likely to be contaminated now.",
+        "role": "bullets",
+        "layout": "Title and Content"
+      },
+      {
+        "index": 5,
+        "title": "We monitored 240 river sites for 12 weeks.",
+        "role": "bullets",
+        "layout": "Title and Content"
+      },
+      {
+        "index": 6,
+        "title": "Across 12 weeks the adaptive policy raised AUROC from 0.71 (95% CI 0.66-0.76) to 0.82 (0.78-0.86); p = 0.003.",
+        "role": "bullets",
+        "layout": "Title and Content"
+      },
+      {
+        "index": 7,
+        "title": "Adaptive vs Fixed: Events detected 14 of 18 vs 9 of 18",
+        "role": "table",
+        "layout": "Title and Content"
+      },
+      {
+        "index": 8,
+        "title": "A cheap weekly risk score can reallocate a fixed assay budget and detect more contamination events without new laboratory capacity.",
+        "role": "conclusion",
+        "layout": "Title and Content"
+      }
+    ],
+    "layouts_used": [
+      "Title Slide",
+      "Title and Content"
+    ],
+    "continuation_slides": 0
+  },
+  "checks": {
+    "gates": {
+      "package": {
+        "status": "pass",
+        "detail": {
+          "slides": 8,
+          "slide_size_in": [
+            10.0,
+            7.5
+          ],
+          "template_slide_size_in": [
+            10.0,
+            7.5
+          ]
+        }
+      },
+      "theme_preserved": {
+        "status": "pass",
+        "detail": {
+          "theme_hashes_equal": true,
+          "contrast": {
+            "body_on_bg": 21.0,
+            "accent1_on_bg": 4.03
+          },
+          "fonts": {
+            "major": {
+              "requested": "Calibri",
+              "matched": "DejaVu Sans",
+              "exact": false,
+              "path": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+            },
+            "minor": {
+              "requested": "Calibri",
+              "matched": "DejaVu Sans",
+              "exact": false,
+              "path": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+            }
+          }
+        }
+      },
+      "layout_inheritance": {
+        "status": "pass",
+        "detail": {
+          "template_layout_parts": 11,
+          "slides_checked": 8
+        }
+      },
+      "text_fit": {
+        "status": "pass",
+        "detail": {
+          "overflow_count": 0,
+          "overflows": [],
+          "outside_slide": []
+        }
+      },
+      "no_overlap": {
+        "status": "pass",
+        "detail": {
+          "overlap_count": 0,
+          "overlaps": []
+        }
+      },
+      "master_layout_chain": {
+        "status": "pass",
+        "detail": {
+          "slides_checked": 8,
+          "layout_parts_template": 11,
+          "layout_parts_output": 11,
+          "master_parts_template": 1,
+          "master_parts_output": 1,
+          "problems": [],
+          "slides": [
+            {
+              "slide": 1,
+              "layout_part": "/ppt/slideLayouts/slideLayout1.xml",
+              "layout_name": "Title Slide",
+              "layout_sha256": "25c93a2f186df69897585729d52fc610349e29dcf0b5b6080160df6490698709",
+              "layout_in_template": true,
+              "layout_xml_identical": true,
+              "master_part": "/ppt/slideMasters/slideMaster1.xml",
+              "master_in_template": true,
+              "master_xml_identical": true,
+              "theme_part": "/ppt/theme/theme1.xml",
+              "theme_xml_identical": true,
+              "placeholders_mapped": 1,
+              "placeholder_mismatch": [],
+              "placeholder_xfrm_overridden": [],
+              "placeholder_geometry_changed": [],
+              "status": "pass"
+            },
+            {
+              "slide": 2,
+              "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+              "layout_name": "Title and Content",
+              "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+              "layout_in_template": true,
+              "layout_xml_identical": true,
+              "master_part": "/ppt/slideMasters/slideMaster1.xml",
+              "master_in_template": true,
+              "master_xml_identical": true,
+              "theme_part": "/ppt/theme/theme1.xml",
+              "theme_xml_identical": true,
+              "placeholders_mapped": 4,
+              "placeholder_mismatch": [],
+              "placeholder_xfrm_overridden": [],
+              "placeholder_geometry_changed": [],
+              "status": "pass"
+            },
+            {
+              "slide": 3,
+              "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+              "layout_name": "Title and Content",
+              "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+              "layout_in_template": true,
+              "layout_xml_identical": true,
+              "master_part": "/ppt/slideMasters/slideMaster1.xml",
+              "master_in_template": true,
+              "master_xml_identical": true,
+              "theme_part": "/ppt/theme/theme1.xml",
+              "theme_xml_identical": true,
+              "placeholders_mapped": 3,
+              "placeholder_mismatch": [],
+              "placeholder_xfrm_overridden": [],
+              "placeholder_geometry_changed": [],
+              "status": "pass"
+            },
+            {
+              "slide": 4,
+              "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+              "layout_name": "Title and Content",
+              "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+              "layout_in_template": true,
+              "layout_xml_identical": true,
+              "master_part": "/ppt/slideMasters/slideMaster1.xml",
+              "master_in_template": true,
+              "master_xml_identical": true,
+              "theme_part": "/ppt/theme/theme1.xml",
+              "theme_xml_identical": true,
+              "placeholders_mapped": 4,
+              "placeholder_mismatch": [],
+              "placeholder_xfrm_overridden": [],
+              "placeholder_geometry_changed": [],
+              "status": "pass"
+            },
+            {
+              "slide": 5,
+              "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+              "layout_name": "Title and Content",
+              "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+              "layout_in_template": true,
+              "layout_xml_identical": true,
+              "master_part": "/ppt/slideMasters/slideMaster1.xml",
+              "master_in_template": true,
+              "master_xml_identical": true,
+              "theme_part": "/ppt/theme/theme1.xml",
+              "theme_xml_identical": true,
+              "placeholders_mapped": 4,
+              "placeholder_mismatch": [],
+              "placeholder_xfrm_overridden": [],
+              "placeholder_geometry_changed": [],
+              "status": "pass"
+            },
+            {
+              "slide": 6,
+              "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+              "layout_name": "Title and Content",
+              "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+              "layout_in_template": true,
+              "layout_xml_identical": true,
+              "master_part": "/ppt/slideMasters/slideMaster1.xml",
+              "master_in_template": true,
+              "master_xml_identical": true,
+              "theme_part": "/ppt/theme/theme1.xml",
+              "theme_xml_identical": true,
+              "placeholders_mapped": 4,
+              "placeholder_mismatch": [],
+              "placeholder_xfrm_overridden": [],
+              "placeholder_geometry_changed": [],
+              "status": "pass"
+            },
+            {
+              "slide": 7,
+              "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+              "layout_name": "Title and Content",
+              "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+              "layout_in_template": true,
+              "layout_xml_identical": true,
+              "master_part": "/ppt/slideMasters/slideMaster1.xml",
+              "master_in_template": true,
+              "master_xml_identical": true,
+              "theme_part": "/ppt/theme/theme1.xml",
+              "theme_xml_identical": true,
+              "placeholders_mapped": 4,
+              "placeholder_mismatch": [],
+              "placeholder_xfrm_overridden": [],
+              "placeholder_geometry_changed": [],
+              "status": "pass"
+            },
+            {
+              "slide": 8,
+              "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+              "layout_name": "Title and Content",
+              "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+              "layout_in_template": true,
+              "layout_xml_identical": true,
+              "master_part": "/ppt/slideMasters/slideMaster1.xml",
+              "master_in_template": true,
+              "master_xml_identical": true,
+              "theme_part": "/ppt/theme/theme1.xml",
+              "theme_xml_identical": true,
+              "placeholders_mapped": 4,
+              "placeholder_mismatch": [],
+              "placeholder_xfrm_overridden": [],
+              "placeholder_geometry_changed": [],
+              "status": "pass"
+            }
+          ]
+        }
+      },
+      "font_substitution": {
+        "status": "pass",
+        "detail": {
+          "fonts": [
+            {
+              "family": "Calibri",
+              "roles": [
+                "theme_major_latin",
+                "theme_minor_latin"
+              ],
+              "present_in_pdf": false,
+              "pdf_family": null,
+              "requested": "Calibri",
+              "matched": "DejaVu Sans",
+              "path": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+              "exact": false,
+              "fc_match": true,
+              "matched_family": "DejaVu Sans",
+              "font_file": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+              "installed": false
+            }
+          ],
+          "not_installed": [
+            "Calibri"
+          ],
+          "export_substitutions": [
+            {
+              "family": "Calibri",
+              "roles": [
+                "theme_major_latin",
+                "theme_minor_latin"
+              ],
+              "matched": "DejaVu Sans",
+              "present_in_pdf": false
+            }
+          ],
+          "replacement_chars": 0,
+          "note": "Theme/declared fonts stay in the PPTX; the PDF font list is compared against them and every substitution is recorded. A missing font is a warning on the theme gate, not a silent swap.",
+          "broken_text_fonts": [
+            "Calibri"
+          ]
+        }
+      },
+      "content_coverage": {
+        "status": "pass",
+        "detail": {
+          "plan_slides": 8,
+          "with_evidence": 8,
+          "coverage": 1.0,
+          "problems": []
+        }
+      },
+      "figure_integrity": {
+        "status": "pass",
+        "detail": {
+          "pictures": [
+            {
+              "slide": 3,
+              "name": "Picture 6",
+              "px": [
+                1812,
+                1034
+              ],
+              "display_in": [
+                6.08,
+                3.47
+              ],
+              "aspect_native": 1.7524,
+              "aspect_display": 1.7524,
+              "aspect_delta": 0.0,
+              "crop": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "effective_dpi": 298.0
+            }
+          ],
+          "issues": 0,
+          "numbers_seen": [
+            {
+              "slide": 3,
+              "kind": "Figure",
+              "number": "1"
+            },
+            {
+              "slide": 3,
+              "kind": "Figure",
+              "number": "1"
+            },
+            {
+              "slide": 7,
+              "kind": "Table",
+              "number": "1"
+            }
+          ]
+        }
+      },
+      "readability": {
+        "status": "pass",
+        "detail": {
+          "body_floor_pt": 14.0,
+          "title_floor_pt": 22.0,
+          "aux_floor_pt": 9.0,
+          "violations": [],
+          "per_slide_min_pt": [
+            {
+              "slide": 1,
+              "body": null,
+              "title": 22.0,
+              "aux": null
+            },
+            {
+              "slide": 2,
+              "body": 14.0,
+              "title": 22.0,
+              "aux": 9.0
+            },
+            {
+              "slide": 3,
+              "body": null,
+              "title": 22.0,
+              "aux": 9.0
+            },
+            {
+              "slide": 4,
+              "body": 14.0,
+              "title": 22.0,
+              "aux": 9.0
+            },
+            {
+              "slide": 5,
+              "body": 14.0,
+              "title": 22.0,
+              "aux": 9.0
+            },
+            {
+              "slide": 6,
+              "body": 14.0,
+              "title": 22.0,
+              "aux": 9.0
+            },
+            {
+              "slide": 7,
+              "body": null,
+              "title": 22.0,
+              "aux": 9.0
+            },
+            {
+              "slide": 8,
+              "body": 14.0,
+              "title": 22.0,
+              "aux": 9.0
+            }
+          ]
+        }
+      },
+      "batch_consistency": {
+        "status": "pass",
+        "detail": {
+          "issues": [],
+          "footer": "Adaptive Sampling for Low-Cost Water Quality Monitoring",
+          "page_numbers": true,
+          "footer_variants": {
+            "Adaptive Sampling for Low-Cost Water Quality Monitoring": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          "page_number_errors": [],
+          "per_slide": [
+            {
+              "slide": 1,
+              "role": "title",
+              "footer": "",
+              "page_number": "",
+              "title_rect_in": [
+                0.75,
+                2.3299,
+                8.5,
+                1.6076
+              ]
+            },
+            {
+              "slide": 2,
+              "role": "bullets",
+              "footer": "Adaptive Sampling for Low-Cost Water Quality Monitoring",
+              "page_number": "2",
+              "title_rect_in": [
+                0.5,
+                0.3003,
+                9.0,
+                1.25
+              ],
+              "body_rect_in": [
+                0.5,
+                1.75,
+                9.0,
+                4.9497
+              ]
+            },
+            {
+              "slide": 3,
+              "role": "figure",
+              "footer": "Adaptive Sampling for Low-Cost Water Quality Monitoring",
+              "page_number": "3",
+              "title_rect_in": [
+                0.5,
+                0.3003,
+                9.0,
+                1.25
+              ]
+            },
+            {
+              "slide": 4,
+              "role": "bullets",
+              "footer": "Adaptive Sampling for Low-Cost Water Quality Monitoring",
+              "page_number": "4",
+              "title_rect_in": [
+                0.5,
+                0.3003,
+                9.0,
+                1.25
+              ],
+              "body_rect_in": [
+                0.5,
+                1.75,
+                9.0,
+                4.9497
+              ]
+            },
+            {
+              "slide": 5,
+              "role": "bullets",
+              "footer": "Adaptive Sampling for Low-Cost Water Quality Monitoring",
+              "page_number": "5",
+              "title_rect_in": [
+                0.5,
+                0.3003,
+                9.0,
+                1.25
+              ],
+              "body_rect_in": [
+                0.5,
+                1.75,
+                9.0,
+                4.9497
+              ]
+            },
+            {
+              "slide": 6,
+              "role": "bullets",
+              "footer": "Adaptive Sampling for Low-Cost Water Quality Monitoring",
+              "page_number": "6",
+              "title_rect_in": [
+                0.5,
+                0.3003,
+                9.0,
+                1.25
+              ],
+              "body_rect_in": [
+                0.5,
+                1.75,
+                9.0,
+                4.9497
+              ]
+            },
+            {
+              "slide": 7,
+              "role": "table",
+              "footer": "Adaptive Sampling for Low-Cost Water Quality Monitoring",
+              "page_number": "7",
+              "title_rect_in": [
+                0.5,
+                0.3003,
+                9.0,
+                1.25
+              ]
+            },
+            {
+              "slide": 8,
+              "role": "conclusion",
+              "footer": "Adaptive Sampling for Low-Cost Water Quality Monitoring",
+              "page_number": "8",
+              "title_rect_in": [
+                0.5,
+                0.3003,
+                9.0,
+                1.25
+              ],
+              "body_rect_in": [
+                0.5,
+                1.75,
+                9.0,
+                4.9497
+              ]
+            }
+          ]
+        }
+      },
+      "grounding": {
+        "status": "warn",
+        "detail": {
+          "available": true,
+          "ungrounded_numbers": [],
+          "quote_issues": 1
+        }
+      },
+      "export_render": {
+        "status": "pass",
+        "detail": {
+          "status": "ok",
+          "pdf": "/tmp/academic-deck-selftest-2aqv34im/out/deck.pdf",
+          "renderer": null,
+          "pages": 8,
+          "expected_pages": 8,
+          "fonts": [
+            "DejaVuSans",
+            "DejaVuSans-Bold",
+            "LiberationSans"
+          ],
+          "substitutions": [
+            {
+              "family": "Calibri",
+              "role": "major_latin",
+              "pdf_fonts_present": [
+                "DejaVuSans",
+                "DejaVuSans-Bold",
+                "LiberationSans"
+              ]
+            },
+            {
+              "family": "Calibri",
+              "role": "minor_latin",
+              "pdf_fonts_present": [
+                "DejaVuSans",
+                "DejaVuSans-Bold",
+                "LiberationSans"
+              ]
+            }
+          ],
+          "font_substitutions": [
+            {
+              "family": "Calibri",
+              "roles": [
+                "theme_major_latin",
+                "theme_minor_latin"
+              ],
+              "installed": false,
+              "matched_for_export": "DejaVu Sans",
+              "pdf_fonts_present": [
+                "DejaVuSans",
+                "DejaVuSans-Bold",
+                "LiberationSans"
+              ],
+              "reason": "font not installed; the renderer substituted"
+            }
+          ],
+          "per_slide_issues": 1
+        }
+      },
+      "overflow_render": {
+        "status": "pass",
+        "detail": {
+          "shape_boxes_checked": 17,
+          "errors": [],
+          "warnings": [],
+          "not_located": 0,
+          "note": "PDF text bboxes are compared with the shape rectangles from the saved PPTX; >6pt outside is a warning, >14pt an error."
+        }
+      },
+      "slide_budget": {
+        "status": "pass",
+        "detail": {
+          "slides": 8,
+          "planned_limit": 8
+        }
+      },
+      "claim_per_slide": {
+        "status": "pass",
+        "detail": {
+          "content_slides": 7,
+          "fail": 0,
+          "warn": 0,
+          "slides": {}
+        }
+      },
+      "notes_distinct": {
+        "status": "pass",
+        "detail": {
+          "fail": 0,
+          "warn": 0,
+          "slides": {}
+        }
+      },
+      "figure_conclusion": {
+        "status": "pass",
+        "detail": {
+          "figure_and_table_slides": 2,
+          "fail": 0,
+          "warn": 0,
+          "slides": {}
+        }
+      }
+    },
+    "audit_status": "partial",
+    "errors": 0,
+    "warnings": 5,
+    "render_status": "ok",
+    "renderer": null,
+    "render_pages": 8,
+    "font_substitutions": [
+      {
+        "family": "Calibri",
+        "role": "major_latin",
+        "pdf_fonts_present": [
+          "DejaVuSans",
+          "DejaVuSans-Bold",
+          "LiberationSans"
+        ]
+      },
+      {
+        "family": "Calibri",
+        "role": "minor_latin",
+        "pdf_fonts_present": [
+          "DejaVuSans",
+          "DejaVuSans-Bold",
+          "LiberationSans"
+        ]
+      }
+    ],
+    "font_inventory": [
+      {
+        "family": "Calibri",
+        "roles": [
+          "theme_major_latin",
+          "theme_minor_latin"
+        ],
+        "present_in_pdf": false,
+        "pdf_family": null,
+        "requested": "Calibri",
+        "matched": "DejaVu Sans",
+        "path": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+        "exact": false,
+        "fc_match": true
+      }
+    ],
+    "font_substitution_gate": {
+      "status": "pass",
+      "detail": {
+        "fonts": [
+          {
+            "family": "Calibri",
+            "roles": [
+              "theme_major_latin",
+              "theme_minor_latin"
+            ],
+            "present_in_pdf": false,
+            "pdf_family": null,
+            "requested": "Calibri",
+            "matched": "DejaVu Sans",
+            "path": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+            "exact": false,
+            "fc_match": true,
+            "matched_family": "DejaVu Sans",
+            "font_file": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+            "installed": false
+          }
+        ],
+        "not_installed": [
+          "Calibri"
+        ],
+        "export_substitutions": [
+          {
+            "family": "Calibri",
+            "roles": [
+              "theme_major_latin",
+              "theme_minor_latin"
+            ],
+            "matched": "DejaVu Sans",
+            "present_in_pdf": false
+          }
+        ],
+        "replacement_chars": 0,
+        "note": "Theme/declared fonts stay in the PPTX; the PDF font list is compared against them and every substitution is recorded. A missing font is a warning on the theme gate, not a silent swap.",
+        "broken_text_fonts": [
+          "Calibri"
+        ]
+      }
+    },
+    "master_layout_chain_gate": {
+      "status": "pass",
+      "detail": {
+        "slides_checked": 8,
+        "layout_parts_template": 11,
+        "layout_parts_output": 11,
+        "master_parts_template": 1,
+        "master_parts_output": 1,
+        "problems": [],
+        "slides": [
+          {
+            "slide": 1,
+            "layout_part": "/ppt/slideLayouts/slideLayout1.xml",
+            "layout_name": "Title Slide",
+            "layout_sha256": "25c93a2f186df69897585729d52fc610349e29dcf0b5b6080160df6490698709",
+            "layout_in_template": true,
+            "layout_xml_identical": true,
+            "master_part": "/ppt/slideMasters/slideMaster1.xml",
+            "master_in_template": true,
+            "master_xml_identical": true,
+            "theme_part": "/ppt/theme/theme1.xml",
+            "theme_xml_identical": true,
+            "placeholders_mapped": 1,
+            "placeholder_mismatch": [],
+            "placeholder_xfrm_overridden": [],
+            "placeholder_geometry_changed": [],
+            "status": "pass"
+          },
+          {
+            "slide": 2,
+            "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+            "layout_name": "Title and Content",
+            "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+            "layout_in_template": true,
+            "layout_xml_identical": true,
+            "master_part": "/ppt/slideMasters/slideMaster1.xml",
+            "master_in_template": true,
+            "master_xml_identical": true,
+            "theme_part": "/ppt/theme/theme1.xml",
+            "theme_xml_identical": true,
+            "placeholders_mapped": 4,
+            "placeholder_mismatch": [],
+            "placeholder_xfrm_overridden": [],
+            "placeholder_geometry_changed": [],
+            "status": "pass"
+          },
+          {
+            "slide": 3,
+            "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+            "layout_name": "Title and Content",
+            "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+            "layout_in_template": true,
+            "layout_xml_identical": true,
+            "master_part": "/ppt/slideMasters/slideMaster1.xml",
+            "master_in_template": true,
+            "master_xml_identical": true,
+            "theme_part": "/ppt/theme/theme1.xml",
+            "theme_xml_identical": true,
+            "placeholders_mapped": 3,
+            "placeholder_mismatch": [],
+            "placeholder_xfrm_overridden": [],
+            "placeholder_geometry_changed": [],
+            "status": "pass"
+          },
+          {
+            "slide": 4,
+            "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+            "layout_name": "Title and Content",
+            "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+            "layout_in_template": true,
+            "layout_xml_identical": true,
+            "master_part": "/ppt/slideMasters/slideMaster1.xml",
+            "master_in_template": true,
+            "master_xml_identical": true,
+            "theme_part": "/ppt/theme/theme1.xml",
+            "theme_xml_identical": true,
+            "placeholders_mapped": 4,
+            "placeholder_mismatch": [],
+            "placeholder_xfrm_overridden": [],
+            "placeholder_geometry_changed": [],
+            "status": "pass"
+          },
+          {
+            "slide": 5,
+            "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+            "layout_name": "Title and Content",
+            "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+            "layout_in_template": true,
+            "layout_xml_identical": true,
+            "master_part": "/ppt/slideMasters/slideMaster1.xml",
+            "master_in_template": true,
+            "master_xml_identical": true,
+            "theme_part": "/ppt/theme/theme1.xml",
+            "theme_xml_identical": true,
+            "placeholders_mapped": 4,
+            "placeholder_mismatch": [],
+            "placeholder_xfrm_overridden": [],
+            "placeholder_geometry_changed": [],
+            "status": "pass"
+          },
+          {
+            "slide": 6,
+            "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+            "layout_name": "Title and Content",
+            "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+            "layout_in_template": true,
+            "layout_xml_identical": true,
+            "master_part": "/ppt/slideMasters/slideMaster1.xml",
+            "master_in_template": true,
+            "master_xml_identical": true,
+            "theme_part": "/ppt/theme/theme1.xml",
+            "theme_xml_identical": true,
+            "placeholders_mapped": 4,
+            "placeholder_mismatch": [],
+            "placeholder_xfrm_overridden": [],
+            "placeholder_geometry_changed": [],
+            "status": "pass"
+          },
+          {
+            "slide": 7,
+            "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+            "layout_name": "Title and Content",
+            "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+            "layout_in_template": true,
+            "layout_xml_identical": true,
+            "master_part": "/ppt/slideMasters/slideMaster1.xml",
+            "master_in_template": true,
+            "master_xml_identical": true,
+            "theme_part": "/ppt/theme/theme1.xml",
+            "theme_xml_identical": true,
+            "placeholders_mapped": 4,
+            "placeholder_mismatch": [],
+            "placeholder_xfrm_overridden": [],
+            "placeholder_geometry_changed": [],
+            "status": "pass"
+          },
+          {
+            "slide": 8,
+            "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+            "layout_name": "Title and Content",
+            "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+            "layout_in_template": true,
+            "layout_xml_identical": true,
+            "master_part": "/ppt/slideMasters/slideMaster1.xml",
+            "master_in_template": true,
+            "master_xml_identical": true,
+            "theme_part": "/ppt/theme/theme1.xml",
+            "theme_xml_identical": true,
+            "placeholders_mapped": 4,
+            "placeholder_mismatch": [],
+            "placeholder_xfrm_overridden": [],
+            "placeholder_geometry_changed": [],
+            "status": "pass"
+          }
+        ]
+      }
+    },
+    "overflow_render_gate": {
+      "status": "pass",
+      "detail": {
+        "shape_boxes_checked": 17,
+        "errors": [],
+        "warnings": [],
+        "not_located": 0,
+        "note": "PDF text bboxes are compared with the shape rectangles from the saved PPTX; >6pt outside is a warning, >14pt an error."
+      }
+    },
+    "inheritance": {
+      "slides": [
+        {
+          "slide": 1,
+          "layout_part": "/ppt/slideLayouts/slideLayout1.xml",
+          "layout_name": "Title Slide",
+          "layout_sha256": "25c93a2f186df69897585729d52fc610349e29dcf0b5b6080160df6490698709",
+          "layout_in_template": true,
+          "layout_xml_identical": true,
+          "master_part": "/ppt/slideMasters/slideMaster1.xml",
+          "master_in_template": true,
+          "master_xml_identical": true,
+          "theme_part": "/ppt/theme/theme1.xml",
+          "theme_xml_identical": true,
+          "placeholders_mapped": 1,
+          "placeholder_mismatch": [],
+          "placeholder_xfrm_overridden": [],
+          "placeholder_geometry_changed": [],
+          "status": "pass"
+        },
+        {
+          "slide": 2,
+          "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+          "layout_name": "Title and Content",
+          "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+          "layout_in_template": true,
+          "layout_xml_identical": true,
+          "master_part": "/ppt/slideMasters/slideMaster1.xml",
+          "master_in_template": true,
+          "master_xml_identical": true,
+          "theme_part": "/ppt/theme/theme1.xml",
+          "theme_xml_identical": true,
+          "placeholders_mapped": 4,
+          "placeholder_mismatch": [],
+          "placeholder_xfrm_overridden": [],
+          "placeholder_geometry_changed": [],
+          "status": "pass"
+        },
+        {
+          "slide": 3,
+          "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+          "layout_name": "Title and Content",
+          "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+          "layout_in_template": true,
+          "layout_xml_identical": true,
+          "master_part": "/ppt/slideMasters/slideMaster1.xml",
+          "master_in_template": true,
+          "master_xml_identical": true,
+          "theme_part": "/ppt/theme/theme1.xml",
+          "theme_xml_identical": true,
+          "placeholders_mapped": 3,
+          "placeholder_mismatch": [],
+          "placeholder_xfrm_overridden": [],
+          "placeholder_geometry_changed": [],
+          "status": "pass"
+        },
+        {
+          "slide": 4,
+          "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+          "layout_name": "Title and Content",
+          "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+          "layout_in_template": true,
+          "layout_xml_identical": true,
+          "master_part": "/ppt/slideMasters/slideMaster1.xml",
+          "master_in_template": true,
+          "master_xml_identical": true,
+          "theme_part": "/ppt/theme/theme1.xml",
+          "theme_xml_identical": true,
+          "placeholders_mapped": 4,
+          "placeholder_mismatch": [],
+          "placeholder_xfrm_overridden": [],
+          "placeholder_geometry_changed": [],
+          "status": "pass"
+        },
+        {
+          "slide": 5,
+          "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+          "layout_name": "Title and Content",
+          "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+          "layout_in_template": true,
+          "layout_xml_identical": true,
+          "master_part": "/ppt/slideMasters/slideMaster1.xml",
+          "master_in_template": true,
+          "master_xml_identical": true,
+          "theme_part": "/ppt/theme/theme1.xml",
+          "theme_xml_identical": true,
+          "placeholders_mapped": 4,
+          "placeholder_mismatch": [],
+          "placeholder_xfrm_overridden": [],
+          "placeholder_geometry_changed": [],
+          "status": "pass"
+        },
+        {
+          "slide": 6,
+          "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+          "layout_name": "Title and Content",
+          "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+          "layout_in_template": true,
+          "layout_xml_identical": true,
+          "master_part": "/ppt/slideMasters/slideMaster1.xml",
+          "master_in_template": true,
+          "master_xml_identical": true,
+          "theme_part": "/ppt/theme/theme1.xml",
+          "theme_xml_identical": true,
+          "placeholders_mapped": 4,
+          "placeholder_mismatch": [],
+          "placeholder_xfrm_overridden": [],
+          "placeholder_geometry_changed": [],
+          "status": "pass"
+        },
+        {
+          "slide": 7,
+          "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+          "layout_name": "Title and Content",
+          "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+          "layout_in_template": true,
+          "layout_xml_identical": true,
+          "master_part": "/ppt/slideMasters/slideMaster1.xml",
+          "master_in_template": true,
+          "master_xml_identical": true,
+          "theme_part": "/ppt/theme/theme1.xml",
+          "theme_xml_identical": true,
+          "placeholders_mapped": 4,
+          "placeholder_mismatch": [],
+          "placeholder_xfrm_overridden": [],
+          "placeholder_geometry_changed": [],
+          "status": "pass"
+        },
+        {
+          "slide": 8,
+          "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+          "layout_name": "Title and Content",
+          "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+          "layout_in_template": true,
+          "layout_xml_identical": true,
+          "master_part": "/ppt/slideMasters/slideMaster1.xml",
+          "master_in_template": true,
+          "master_xml_identical": true,
+          "theme_part": "/ppt/theme/theme1.xml",
+          "theme_xml_identical": true,
+          "placeholders_mapped": 4,
+          "placeholder_mismatch": [],
+          "placeholder_xfrm_overridden": [],
+          "placeholder_geometry_changed": [],
+          "status": "pass"
+        }
+      ],
+      "extra_layout_parts": [],
+      "missing_layout_parts": [],
+      "template": {
+        "masters": {
+          "/ppt/slideMasters/slideMaster1.xml": {
+            "index": 0,
+            "sha256": "44cc65956f47c1cf689803dcc7a1d9225c93d3fd90754a9f85e2bdcea27565bc",
+            "theme_part": "/ppt/theme/theme1.xml",
+            "theme_sha256": "4c3412087e8fa20cf5642f42e69f1e733881c28611a2bdd4622654ee313d214e"
+          }
+        },
+        "layout_count": 11,
+        "slide_size_in": [
+          10.0,
+          7.5
+        ]
+      },
+      "output": {
+        "masters": {
+          "/ppt/slideMasters/slideMaster1.xml": {
+            "index": 0,
+            "sha256": "44cc65956f47c1cf689803dcc7a1d9225c93d3fd90754a9f85e2bdcea27565bc",
+            "theme_part": "/ppt/theme/theme1.xml",
+            "theme_sha256": "4c3412087e8fa20cf5642f42e69f1e733881c28611a2bdd4622654ee313d214e"
+          }
+        },
+        "layout_count": 11,
+        "slide_size_in": [
+          10.0,
+          7.5
+        ]
+      }
+    },
+    "bbox_overflows": [],
+    "per_slide": [
+      {
+        "slide": 1,
+        "title": "Adaptive Sampling for Low-Cost Water Quality Monitoring",
+        "role": "title",
+        "layout": "Title Slide",
+        "claim": {
+          "status": "pass",
+          "reasons": []
+        },
+        "notes": {
+          "status": "pass",
+          "reasons": [],
+          "metrics": {
+            "body_tokens": 6,
+            "notes_tokens": 8,
+            "containment": 0.0,
+            "jaccard": 0.0,
+            "new_tokens": 8
+          }
+        },
+        "figure_link": null,
+        "text_fit": {
+          "status": "pass",
+          "overflows": []
+        },
+        "readability": {
+          "status": "pass",
+          "min_pt": {
+            "slide": 1,
+            "body": null,
+            "title": 22.0,
+            "aux": null
+          },
+          "violations": []
+        },
+        "render": {
+          "status": "pass",
+          "missing_text": 0,
+          "pictures": 0,
+          "preview": "/tmp/academic-deck-selftest-2aqv34im/out/previews/slide-01.png"
+        },
+        "overall": "pass"
+      },
+      {
+        "slide": 2,
+        "title": "We evaluate a two-stage adaptive sampler on 240 sites over 12 weeks.",
+        "role": "bullets",
+        "layout": "Title and Content",
+        "claim": {
+          "status": "pass",
+          "reasons": []
+        },
+        "notes": {
+          "status": "pass",
+          "reasons": [],
+          "metrics": {
+            "body_tokens": 34,
+            "notes_tokens": 17,
+            "containment": 0.0,
+            "jaccard": 0.0,
+            "new_tokens": 17
+          }
+        },
+        "figure_link": null,
+        "text_fit": {
+          "status": "pass",
+          "overflows": []
+        },
+        "readability": {
+          "status": "pass",
+          "min_pt": {
+            "slide": 2,
+            "body": 14.0,
+            "title": 22.0,
+            "aux": 9.0
+          },
+          "violations": []
+        },
+        "render": {
+          "status": "pass",
+          "missing_text": 0,
+          "pictures": 0,
+          "preview": "/tmp/academic-deck-selftest-2aqv34im/out/previews/slide-02.png"
+        },
+        "overall": "pass"
+      },
+      {
+        "slide": 3,
+        "title": "a two-stage adaptive sampler on 240 sites over 12 weeks.",
+        "role": "figure",
+        "layout": "Title and Content",
+        "claim": {
+          "status": "pass",
+          "reasons": []
+        },
+        "notes": {
+          "status": "pass",
+          "reasons": [],
+          "metrics": {
+            "body_tokens": 18,
+            "notes_tokens": 29,
+            "containment": 0.389,
+            "jaccard": 0.175,
+            "new_tokens": 22
+          }
+        },
+        "figure_link": {
+          "status": "pass",
+          "reasons": [],
+          "metrics": {
+            "takeaway_chars": 56,
+            "caption_chars": 123,
+            "shared_tokens": 7,
+            "takeaway": "a two-stage adaptive sampler on 240 sites over 12 weeks.",
+            "caption": "Figure 1. AUROC by sampling strategy across 12 weeks. The adaptive policy stays above the fixed schedule in 10 of 12 weeks."
+          },
+          "kind": "figure",
+          "number": "Figure 1",
+          "caption": "Figure 1. AUROC by sampling strategy across 12 weeks. The adaptive policy stays above the fixed schedule in 10 of 12 weeks.",
+          "rendered": true
+        },
+        "text_fit": {
+          "status": "pass",
+          "overflows": []
+        },
+        "readability": {
+          "status": "pass",
+          "min_pt": {
+            "slide": 3,
+            "body": null,
+            "title": 22.0,
+            "aux": 9.0
+          },
+          "violations": []
+        },
+        "render": {
+          "status": "pass",
+          "missing_text": 0,
+          "pictures": 1,
+          "preview": "/tmp/academic-deck-selftest-2aqv34im/out/previews/slide-03.png"
+        },
+        "overall": "pass"
+      },
+      {
+        "slide": 4,
+        "title": "Operators need a sampling policy that reallocates a fixed assay budget toward the sites most likely to be contaminated now.",
+        "role": "bullets",
+        "layout": "Title and Content",
+        "claim": {
+          "status": "pass",
+          "reasons": []
+        },
+        "notes": {
+          "status": "pass",
+          "reasons": [],
+          "metrics": {
+            "body_tokens": 20,
+            "notes_tokens": 17,
+            "containment": 0.0,
+            "jaccard": 0.0,
+            "new_tokens": 17
+          }
+        },
+        "figure_link": null,
+        "text_fit": {
+          "status": "pass",
+          "overflows": []
+        },
+        "readability": {
+          "status": "pass",
+          "min_pt": {
+            "slide": 4,
+            "body": 14.0,
+            "title": 22.0,
+            "aux": 9.0
+          },
+          "violations": []
+        },
+        "render": {
+          "status": "pass",
+          "missing_text": 0,
+          "pictures": 0,
+          "preview": "/tmp/academic-deck-selftest-2aqv34im/out/previews/slide-04.png"
+        },
+        "overall": "pass"
+      },
+      {
+        "slide": 5,
+        "title": "We monitored 240 river sites for 12 weeks.",
+        "role": "bullets",
+        "layout": "Title and Content",
+        "claim": {
+          "status": "pass",
+          "reasons": []
+        },
+        "notes": {
+          "status": "pass",
+          "reasons": [],
+          "metrics": {
+            "body_tokens": 24,
+            "notes_tokens": 17,
+            "containment": 0.0,
+            "jaccard": 0.0,
+            "new_tokens": 17
+          }
+        },
+        "figure_link": null,
+        "text_fit": {
+          "status": "pass",
+          "overflows": []
+        },
+        "readability": {
+          "status": "pass",
+          "min_pt": {
+            "slide": 5,
+            "body": 14.0,
+            "title": 22.0,
+            "aux": 9.0
+          },
+          "violations": []
+        },
+        "render": {
+          "status": "pass",
+          "missing_text": 0,
+          "pictures": 0,
+          "preview": "/tmp/academic-deck-selftest-2aqv34im/out/previews/slide-05.png"
+        },
+        "overall": "pass"
+      },
+      {
+        "slide": 6,
+        "title": "Across 12 weeks the adaptive policy raised AUROC from 0.71 (95% CI 0.66-0.76) to 0.82 (0.78-0.86); p = 0.003.",
+        "role": "bullets",
+        "layout": "Title and Content",
+        "claim": {
+          "status": "pass",
+          "reasons": []
+        },
+        "notes": {
+          "status": "pass",
+          "reasons": [],
+          "metrics": {
+            "body_tokens": 29,
+            "notes_tokens": 16,
+            "containment": 0.0,
+            "jaccard": 0.0,
+            "new_tokens": 16
+          }
+        },
+        "figure_link": null,
+        "text_fit": {
+          "status": "pass",
+          "overflows": []
+        },
+        "readability": {
+          "status": "pass",
+          "min_pt": {
+            "slide": 6,
+            "body": 14.0,
+            "title": 22.0,
+            "aux": 9.0
+          },
+          "violations": []
+        },
+        "render": {
+          "status": "pass",
+          "missing_text": 0,
+          "pictures": 0,
+          "preview": "/tmp/academic-deck-selftest-2aqv34im/out/previews/slide-06.png"
+        },
+        "overall": "pass"
+      },
+      {
+        "slide": 7,
+        "title": "Adaptive vs Fixed: Events detected 14 of 18 vs 9 of 18",
+        "role": "table",
+        "layout": "Title and Content",
+        "claim": {
+          "status": "pass",
+          "reasons": []
+        },
+        "notes": {
+          "status": "pass",
+          "reasons": [],
+          "metrics": {
+            "body_tokens": 13,
+            "notes_tokens": 26,
+            "containment": 0.154,
+            "jaccard": 0.054,
+            "new_tokens": 24
+          }
+        },
+        "figure_link": {
+          "status": "pass",
+          "reasons": [],
+          "metrics": {
+            "takeaway_chars": 54,
+            "caption_chars": 36,
+            "shared_tokens": 6,
+            "takeaway": "Adaptive vs Fixed: Events detected 14 of 18 vs 9 of 18",
+            "caption": "Table 1. Detection events by policy."
+          },
+          "kind": "table",
+          "number": "1",
+          "caption": "Table 1. Detection events by policy.",
+          "rendered": true
+        },
+        "text_fit": {
+          "status": "pass",
+          "overflows": []
+        },
+        "readability": {
+          "status": "pass",
+          "min_pt": {
+            "slide": 7,
+            "body": null,
+            "title": 22.0,
+            "aux": 9.0
+          },
+          "violations": []
+        },
+        "render": {
+          "status": "pass",
+          "missing_text": 0,
+          "pictures": 0,
+          "preview": "/tmp/academic-deck-selftest-2aqv34im/out/previews/slide-07.png"
+        },
+        "overall": "pass"
+      },
+      {
+        "slide": 8,
+        "title": "A cheap weekly risk score can reallocate a fixed assay budget and detect more contamination events without new laboratory capacity.",
+        "role": "conclusion",
+        "layout": "Title and Content",
+        "claim": {
+          "status": "pass",
+          "reasons": []
+        },
+        "notes": {
+          "status": "pass",
+          "reasons": [],
+          "metrics": {
+            "body_tokens": 15,
+            "notes_tokens": 13,
+            "containment": 0.0,
+            "jaccard": 0.0,
+            "new_tokens": 13
+          }
+        },
+        "figure_link": null,
+        "text_fit": {
+          "status": "pass",
+          "overflows": []
+        },
+        "readability": {
+          "status": "pass",
+          "min_pt": {
+            "slide": 8,
+            "body": 14.0,
+            "title": 22.0,
+            "aux": 9.0
+          },
+          "violations": []
+        },
+        "render": {
+          "status": "pass",
+          "missing_text": 0,
+          "pictures": 0,
+          "preview": "/tmp/academic-deck-selftest-2aqv34im/out/previews/slide-08.png"
+        },
+        "overall": "pass"
+      }
+    ],
+    "slide_quality_summary": {
+      "slides_with_failure": [],
+      "slides_with_warning": [],
+      "overflow_slides": [],
+      "claim_fail_slides": [],
+      "notes_fail_slides": [],
+      "figure_link_fail_slides": []
+    }
+  },
+  "evidence": {
+    "slide_count": 8,
+    "unresolved_locators": 1,
+    "status": "partial"
+  },
+  "sources": [
+    {
+      "path": "/tmp/academic-deck-selftest-2aqv34im/in/paper.pdf",
+      "sha256": "48c1f516f5c9f6be3b3999c3cacc0da951d7a3c7a804b361f916a69ae12475f1"
+    }
+  ],
+  "uncertainties": [
+    "no authored plan: built from auto_plan.py extractive draft; review claims and figures against the source",
+    "theme: contrast accent1_on_bg=4.03 below 4.5 (body text)",
+    "theme: theme major font 'Calibri' is not installed; renderer will substitute 'DejaVu Sans'",
+    "theme: theme minor font 'Calibri' is not installed; renderer will substitute 'DejaVu Sans'",
+    "grounding: plan slide 2: evidence quote is not verbatim in the source; verify before presenting",
+    "render: render slide None: font 'Calibri' is declared by the deck but not installed; PDF uses 'DejaVu Sans'"
+  ],
+  "changes": {
+    "plan_path_resolutions": [],
+    "build_decisions": [
+      {
+        "slide": 1,
+        "decision": "title_fit",
+        "base_pt": 44.0,
+        "chosen_scale": 0.5,
+        "overflow": false,
+        "estimated_height_in": 0.84,
+        "box_h_in": 1.6076,
+        "explicit_font_size": true
+      },
+      {
+        "slide": 2,
+        "decision": "title_fit",
+        "base_pt": 44.0,
+        "chosen_scale": 0.5,
+        "overflow": false,
+        "estimated_height_in": 0.84,
+        "box_h_in": 1.25,
+        "explicit_font_size": true
+      },
+      {
+        "slide": 2,
+        "decision": "body_fit",
+        "placeholder_idx": 1,
+        "base_pt_l1": 32.0,
+        "chosen_scale": 0.438,
+        "overflow": false,
+        "estimated_height_in": 1.37,
+        "box_h_in": 4.9497,
+        "paragraphs": 3,
+        "explicit_font_size": true
+      },
+      {
+        "slide": 3,
+        "decision": "title_fit",
+        "base_pt": 44.0,
+        "chosen_scale": 0.5,
+        "overflow": false,
+        "estimated_height_in": 0.84,
+        "box_h_in": 1.25,
+        "explicit_font_size": true
+      },
+      {
+        "slide": 4,
+        "decision": "title_fit",
+        "base_pt": 44.0,
+        "chosen_scale": 0.5,
+        "overflow": false,
+        "estimated_height_in": 1.21,
+        "box_h_in": 1.25,
+        "explicit_font_size": true
+      },
+      {
+        "slide": 4,
+        "decision": "body_fit",
+        "placeholder_idx": 1,
+        "base_pt_l1": 32.0,
+        "chosen_scale": 0.438,
+        "overflow": false,
+        "estimated_height_in": 0.84,
+        "box_h_in": 4.9497,
+        "paragraphs": 2,
+        "explicit_font_size": true
+      },
+      {
+        "slide": 5,
+        "decision": "title_fit",
+        "base_pt": 44.0,
+        "chosen_scale": 0.5,
+        "overflow": false,
+        "estimated_height_in": 0.47,
+        "box_h_in": 1.25,
+        "explicit_font_size": true
+      },
+      {
+        "slide": 5,
+        "decision": "body_fit",
+        "placeholder_idx": 1,
+        "base_pt_l1": 32.0,
+        "chosen_scale": 0.438,
+        "overflow": false,
+        "estimated_height_in": 0.84,
+        "box_h_in": 4.9497,
+        "paragraphs": 2,
+        "explicit_font_size": true
+      },
+      {
+        "slide": 6,
+        "decision": "title_fit",
+        "base_pt": 44.0,
+        "chosen_scale": 0.5,
+        "overflow": false,
+        "estimated_height_in": 1.21,
+        "box_h_in": 1.25,
+        "explicit_font_size": true
+      },
+      {
+        "slide": 6,
+        "decision": "body_fit",
+        "placeholder_idx": 1,
+        "base_pt_l1": 32.0,
+        "chosen_scale": 0.438,
+        "overflow": false,
+        "estimated_height_in": 0.91,
+        "box_h_in": 4.9497,
+        "paragraphs": 3,
+        "explicit_font_size": true
+      },
+      {
+        "slide": 7,
+        "decision": "title_fit",
+        "base_pt": 44.0,
+        "chosen_scale": 0.5,
+        "overflow": false,
+        "estimated_height_in": 0.47,
+        "box_h_in": 1.25,
+        "explicit_font_size": true
+      },
+      {
+        "slide": 8,
+        "decision": "title_fit",
+        "base_pt": 44.0,
+        "chosen_scale": 0.5,
+        "overflow": false,
+        "estimated_height_in": 1.21,
+        "box_h_in": 1.25,
+        "explicit_font_size": true
+      },
+      {
+        "slide": 8,
+        "decision": "body_fit",
+        "placeholder_idx": 1,
+        "base_pt_l1": 32.0,
+        "chosen_scale": 0.438,
+        "overflow": false,
+        "estimated_height_in": 0.54,
+        "box_h_in": 4.9497,
+        "paragraphs": 1,
+        "explicit_font_size": true
+      }
+    ],
+    "removed_template_slides": null,
+    "theme_unchanged": true
+  },
+  "deviations": [
+    {
+      "slide": null,
+      "area": "theme",
+      "severity": "warn",
+      "message": "contrast accent1_on_bg=4.03 below 4.5 (body text)",
+      "evidence": null
+    },
+    {
+      "slide": null,
+      "area": "theme",
+      "severity": "warn",
+      "message": "theme major font 'Calibri' is not installed; renderer will substitute 'DejaVu Sans'",
+      "evidence": null
+    },
+    {
+      "slide": null,
+      "area": "theme",
+      "severity": "warn",
+      "message": "theme minor font 'Calibri' is not installed; renderer will substitute 'DejaVu Sans'",
+      "evidence": null
+    },
+    {
+      "slide": null,
+      "area": "grounding",
+      "severity": "warn",
+      "message": "plan slide 2: evidence quote is not verbatim in the source; verify before presenting",
+      "evidence": {
+        "quote": "Okafor Fixed monitoring schedules visit each site twice per season, so short contamination peaks are missed."
+      }
+    },
+    {
+      "slide": null,
+      "area": "render",
+      "severity": "warn",
+      "message": "render slide None: font 'Calibri' is declared by the deck but not installed; PDF uses 'DejaVu Sans'",
+      "evidence": null
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "audit.json",
+      "bytes": 36437,
+      "sha256": "003a385fb930ddaaecdbfc96614b54e63e0cc2b6b90bc861e456226701aecc0c"
+    },
+    {
+      "path": "audit.md",
+      "bytes": 1099,
+      "sha256": "a05bfd694b75d612592782ce1bc93c4f98fdc85e1479629cd59c69d051c509cb"
+    },
+    {
+      "path": "build_log.json",
+      "bytes": 10418,
+      "sha256": "1f683a79627d9eb0d351ce1cadd3af62e593a3581418246da0411cdb789bfe01"
+    },
+    {
+      "path": "deck.pdf",
+      "bytes": 79113,
+      "sha256": "29488ce50d70f732f7f6972b1340329abc6381594ee5396939f83c6806c7013d"
+    },
+    {
+      "path": "deck.pptx",
+      "bytes": 60225,
+      "sha256": "dfe3f3a4c5e2a091aa896f92be761eba3cb154e6827381aa27c7d4cfbbf98f6f"
+    },
+    {
+      "path": "evidence_map.json",
+      "bytes": 23645,
+      "sha256": "9e89712349bcb780e735d00aaf4ca5426b90670ff7ac1575194c51a344f802f9"
+    },
+    {
+      "path": "evidence_map.md",
+      "bytes": 2677,
+      "sha256": "a7594bb8b0cbb389cb244489ea5f02d5da52153ef0732ede9a6dbb0f8ea390e4"
+    },
+    {
+      "path": "figures/p2_Figure1.png",
+      "bytes": 15846,
+      "sha256": "a482c3389054c8fb2cc9d0141e8ab66592063c39f547b804d758b364df7e452a"
+    },
+    {
+      "path": "font_report.json",
+      "bytes": 4395,
+      "sha256": "1148721d60f9f1bb4d87d5ff649c8b6e4ddac9e8a82c07981477dbbe1b176188"
+    },
+    {
+      "path": "inheritance.json",
+      "bytes": 6317,
+      "sha256": "d8bd0cc45e51fcb470445671b56f24d7808b59cee5fd4fde41b374491e923727"
+    },
+    {
+      "path": "inputs.json",
+      "bytes": 3541,
+      "sha256": "591a3277664fffd3084f6328010f6f3ff6639cc506ba996ceddfb3802991b6fb"
+    },
+    {
+      "path": "notes.md",
+      "bytes": 5829,
+      "sha256": "4f9e3fb22bd921e2afa47f54391945cd5d4a66a8d51455394ab20959896f110e"
+    },
+    {
+      "path": "overflow_report.json",
+      "bytes": 1745,
+      "sha256": "7abbca8cc1c62b266a4dc65b986570d478623f29ddbee6fd585501a2b5d873cb"
+    },
+    {
+      "path": "plan.json",
+      "bytes": 9876,
+      "sha256": "28cd257f2e975646b9bf7c61e2adf36428d33a195f89289ef18541b67db1f2e5"
+    },
+    {
+      "path": "previews/slide-01.png",
+      "bytes": 18326,
+      "sha256": "c048d6990f27ca541298dc1f47318b14f0c5cc4bc0f0a17aba252d5c7dc88c23"
+    },
+    {
+      "path": "previews/slide-02.png",
+      "bytes": 57760,
+      "sha256": "fda267909d10516322f4ae1ddfab231e95af0b346e2d706ddb12e54a4c7d3d77"
+    },
+    {
+      "path": "previews/slide-03.png",
+      "bytes": 56537,
+      "sha256": "497c98aa73d4d94b5543d6b2153ea1af317d9fed28c9ca85e02c1ec149375840"
+    },
+    {
+      "path": "previews/slide-04.png",
+      "bytes": 52903,
+      "sha256": "b9d8e2ee2b41e840339e183dd3c169a7c80abe2661eacaef6c78ba9bd5950013"
+    },
+    {
+      "path": "previews/slide-05.png",
+      "bytes": 37405,
+      "sha256": "8f38e31f027a0d5623334c730c1a13b3b4db680487f8ff67c2a8e27d5e4e5c13"
+    },
+    {
+      "path": "previews/slide-06.png",
+      "bytes": 54649,
+      "sha256": "ec478cfc5488b050688d3c2e29b6bec27c34be373e32b812ef1af009b135caa3"
+    },
+    {
+      "path": "previews/slide-07.png",
+      "bytes": 44303,
+      "sha256": "47fd2e2254fcbceeb314974d0ffb72a3b1086566d6643dec81db5de2c8109322"
+    },
+    {
+      "path": "previews/slide-08.png",
+      "bytes": 47380,
+      "sha256": "27835ad1cd25ce4c9249056a0ea82ddadb6312c14321e5b9327108d501cb24d7"
+    },
+    {
+      "path": "render_report.json",
+      "bytes": 16118,
+      "sha256": "b5b4c671858dadd6065f5e0f233bc19c3c9d8e7cfefc580e19d2c9a480bcf53b"
+    },
+    {
+      "path": "slide_manifest.json",
+      "bytes": 30379,
+      "sha256": "ecfd3ed00a8fcc97b5a193b72beb4488b30281a5b5ac5e1624977a96f6fd9d17"
+    },
+    {
+      "path": "source_index.json",
+      "bytes": 9811,
+      "sha256": "fe8beed9e04d5e66ab8d2bb789a793bdbd4c0ae7cf7bbebe5767f2a1051de210"
+    },
+    {
+      "path": "source_text.md",
+      "bytes": 1666,
+      "sha256": "7a74ee2e17d74d2698bef7edf2d859b846724cdf577154357d3da8abdb9caf94"
+    },
+    {
+      "path": "template_profile.json",
+      "bytes": 37969,
+      "sha256": "08452f18b49c0a83b0c5f9316fa1f378549294748918fcb09c0a30807b917f34"
+    },
+    {
+      "path": "template_profile.md",
+      "bytes": 1383,
+      "sha256": "babdba0e6a2e8f778d5cc6c8d1b79a83fab64be6ba89a2a9017df965df860915"
+    }
+  ],
+  "steps": [
+    {
+      "script": "discover_inputs.py",
+      "returncode": 0,
+      "stderr_tail": ""
+    },
+    {
+      "script": "template_introspect.py",
+      "returncode": 0,
+      "stderr_tail": ""
+    },
+    {
+      "script": "source_index.py",
+      "returncode": 0,
+      "stderr_tail": ""
+    },
+    {
+      "script": "auto_plan.py",
+      "returncode": 0,
+      "stderr_tail": ""
+    },
+    {
+      "script": "build_deck.py",
+      "returncode": 0,
+      "stderr_tail": ""
+    },
+    {
+      "script": "render_export.py",
+      "returncode": 0,
+      "stderr_tail": ""
+    },
+    {
+      "script": "audit_deck.py",
+      "returncode": 0,
+      "stderr_tail": ""
+    },
+    {
+      "script": "make_evidence.py",
+      "returncode": 0,
+      "stderr_tail": ""
+    }
+  ],
+  "limitations": [],
+  "exceptions": [
+    {
+      "kind": "font_substitution",
+      "detail": "major_latin: Calibri"
+    },
+    {
+      "kind": "font_substitution",
+      "detail": "minor_latin: Calibri"
+    }
+  ]
+}

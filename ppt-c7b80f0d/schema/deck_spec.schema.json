@@ -1,0 +1,127 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://play.bohrium.com/schemas/editable-academic-deck/deck_spec/v1",
+  "title": "Editable Academic Deck Spec",
+  "version": "1.0",
+  "type": "object",
+  "required": ["schema_version", "deck_id", "title", "slides"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "deck_id": {"type": "string"},
+    "title": {"type": "string"},
+    "subtitle": {"type": "string"},
+    "audience": {"type": "string"},
+    "duration_min": {"type": "number", "minimum": 1},
+    "target_slides": {"type": "integer", "minimum": 1},
+    "template": {
+      "type": "object",
+      "properties": {
+        "path": {"type": "string"},
+        "mode": {"enum": ["layout", "starter", "reuse", "edit"], "default": "layout",
+                 "description": "layout: place slides on template layouts; starter: reuse the supplied starting deck's slides"},
+        "inherit_theme": {"type": "boolean", "default": true},
+        "require_layout": {"type": "boolean", "default": false}
+      }
+    },
+    "style": {
+      "type": "object",
+      "properties": {
+        "font_family": {"type": "string", "default": "DejaVu Sans"},
+        "cjk_font_family": {"type": "string", "default": "Noto Sans CJK SC"},
+        "title_size": {"type": "number", "default": 28},
+        "body_size": {"type": "number", "default": 18},
+        "small_size": {"type": "number", "default": 12},
+        "primary": {"type": "string", "default": "#1F3864"},
+        "accent": {"type": "string", "default": "#2E75B6"},
+        "text": {"type": "string", "default": "#222222"},
+        "background": {"type": "string", "default": "#FFFFFF"},
+        "footer": {"type": "boolean", "default": true},
+        "slide_numbers": {"type": "boolean", "default": true}
+      }
+    },
+    "slides": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "layout", "title"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[A-Za-z0-9_\\-]+$"},
+          "layout": {"enum": ["title", "section", "bullets", "bullets_figure", "figure", "two_column", "quote", "closing"]},
+          "title": {"type": "string"},
+          "subtitle": {"type": "string"},
+          "claim": {"type": "string"},
+          "bullets": {"type": "array", "items": {"type": "string"}},
+          "left_bullets": {"type": "array", "items": {"type": "string"}},
+          "right_bullets": {"type": "array", "items": {"type": "string"}},
+          "notes": {"type": "string"},
+          "timing_s": {"type": "number"},
+          "figures": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["path"],
+              "properties": {
+                "path": {"type": "string"},
+                "caption": {"type": "string"},
+                "label": {"type": "string", "description": "original figure/table label, e.g. 'Figure 2A'"},
+                "source": {"$ref": "#/definitions/source"}
+              }
+            }
+          },
+          "source": {"$ref": "#/definitions/source"},
+          "qna": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "question": {"type": "string"},
+                "answer": {"type": "string"}
+              }
+            }
+          }
+        }
+      }
+    },
+    "evidence_map": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "slide_id": {"type": "string"},
+          "claim": {"type": "string"},
+          "doc": {"type": "string"},
+          "page": {"type": ["number", "string"]},
+          "quote": {"type": "string"}
+        }
+      }
+    },
+    "qna": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {"type": "string"},
+          {"type": "object", "properties": {
+            "question": {"type": "string"},
+            "answer": {"type": "string"},
+            "source": {"$ref": "#/definitions/source"}
+          }}
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "source": {
+      "type": "object",
+      "properties": {
+        "doc": {"type": "string"},
+        "page": {"type": ["number", "string"]},
+        "block": {"type": "string"},
+        "quote": {"type": "string"},
+        "section": {"type": "string"},
+        "status": {"enum": ["reported", "derived", "inferred", "unknown"]},
+        "reason": {"type": "string"}
+      }
+    }
+  }
+}

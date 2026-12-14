@@ -1,0 +1,10 @@
+{
+  "case_id": "EXAMPLE-NOT-A-REAL-CASE",
+  "title": "Example: body weight change under two diets",
+  "task": "EXAMPLE ONLY. Draw a grouped bar chart of body weight change over 4 weeks for Control and HFD, with SEM error bars, n=8, and units g.",
+  "materials": ["example_data.csv"],
+  "chart": {"type": "bar_grouped", "error_bar_kind": "sem", "show_n": true,
+            "x_label": "Week", "y_label": "Body weight change (g)"},
+  "output_contract": {"editable_source": "figure.svg", "preview": "figure.png",
+                      "vector": "figure.pdf", "result": "result.json"}
+}

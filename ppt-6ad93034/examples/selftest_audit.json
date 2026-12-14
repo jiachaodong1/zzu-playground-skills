@@ -1,0 +1,710 @@
+{
+ "case_id": "selftest-synthetic",
+ "generated_utc": "2026-12-11T19:30:49+00:00",
+ "status": "partial",
+ "gates": {
+  "package": {
+   "status": "pass",
+   "detail": {
+    "slides": 8,
+    "slide_size_in": [
+     10.0,
+     7.5
+    ],
+    "template_slide_size_in": [
+     10.0,
+     7.5
+    ]
+   }
+  },
+  "theme_preserved": {
+   "status": "pass",
+   "detail": {
+    "theme_hashes_equal": true,
+    "contrast": {
+     "body_on_bg": 21.0,
+     "accent1_on_bg": 4.03
+    },
+    "fonts": {
+     "major": {
+      "requested": "Calibri",
+      "matched": "DejaVu Sans",
+      "exact": false,
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+     },
+     "minor": {
+      "requested": "Calibri",
+      "matched": "DejaVu Sans",
+      "exact": false,
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+     }
+    }
+   }
+  },
+  "layout_inheritance": {
+   "status": "pass",
+   "detail": {
+    "template_layout_parts": 11,
+    "slides_checked": 8
+   }
+  },
+  "text_fit": {
+   "status": "pass",
+   "detail": {
+    "overflow_count": 0,
+    "overflows": [],
+    "outside_slide": []
+   }
+  },
+  "no_overlap": {
+   "status": "pass",
+   "detail": {
+    "overlap_count": 0,
+    "overlaps": []
+   }
+  },
+  "content_coverage": {
+   "status": "pass",
+   "detail": {
+    "plan_slides": 8,
+    "with_evidence": 8,
+    "coverage": 1.0,
+    "problems": []
+   }
+  },
+  "figure_integrity": {
+   "status": "pass",
+   "detail": {
+    "pictures": [
+     {
+      "slide": 3,
+      "name": "Picture 6",
+      "px": [
+       1812,
+       1034
+      ],
+      "display_in": [
+       6.08,
+       3.47
+      ],
+      "aspect_native": 1.7524,
+      "aspect_display": 1.7524,
+      "aspect_delta": 0.0,
+      "crop": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "effective_dpi": 298.0
+     }
+    ],
+    "issues": 0,
+    "numbers_seen": [
+     {
+      "slide": 3,
+      "kind": "Figure",
+      "number": "1"
+     },
+     {
+      "slide": 3,
+      "kind": "Figure",
+      "number": "1"
+     },
+     {
+      "slide": 7,
+      "kind": "Table",
+      "number": "1"
+     }
+    ]
+   }
+  },
+  "readability": {
+   "status": "pass",
+   "detail": {
+    "body_floor_pt": 14.0,
+    "title_floor_pt": 22.0,
+    "aux_floor_pt": 9.0,
+    "violations": [],
+    "per_slide_min_pt": [
+     {
+      "slide": 1,
+      "body": null,
+      "title": 22.0,
+      "aux": null
+     },
+     {
+      "slide": 2,
+      "body": 14.0,
+      "title": 22.0,
+      "aux": 9.0
+     },
+     {
+      "slide": 3,
+      "body": null,
+      "title": 22.0,
+      "aux": 9.0
+     },
+     {
+      "slide": 4,
+      "body": 14.0,
+      "title": 22.0,
+      "aux": 9.0
+     },
+     {
+      "slide": 5,
+      "body": 14.0,
+      "title": 22.0,
+      "aux": 9.0
+     },
+     {
+      "slide": 6,
+      "body": 14.0,
+      "title": 22.0,
+      "aux": 9.0
+     },
+     {
+      "slide": 7,
+      "body": null,
+      "title": 22.0,
+      "aux": 9.0
+     },
+     {
+      "slide": 8,
+      "body": 14.0,
+      "title": 22.0,
+      "aux": 9.0
+     }
+    ]
+   }
+  },
+  "batch_consistency": {
+   "status": "pass",
+   "detail": {
+    "issues": [],
+    "footer": "Adaptive Sampling for Low-Cost Water Quality Monitoring",
+    "page_numbers": true
+   }
+  },
+  "grounding": {
+   "status": "warn",
+   "detail": {
+    "available": true,
+    "ungrounded_numbers": [],
+    "quote_issues": 2
+   }
+  },
+  "export_render": {
+   "status": "pass",
+   "detail": {
+    "status": "ok",
+    "pdf": "$EXAMPLE_ROOT/out/deck.pdf",
+    "renderer": null,
+    "pages": 8,
+    "expected_pages": 8,
+    "fonts": [
+     "DejaVuSans",
+     "DejaVuSans-Bold",
+     "LiberationSans"
+    ],
+    "substitutions": [
+     {
+      "family": "Calibri",
+      "role": "major_latin",
+      "pdf_fonts_present": [
+       "DejaVuSans",
+       "DejaVuSans-Bold",
+       "LiberationSans"
+      ]
+     },
+     {
+      "family": "Calibri",
+      "role": "minor_latin",
+      "pdf_fonts_present": [
+       "DejaVuSans",
+       "DejaVuSans-Bold",
+       "LiberationSans"
+      ]
+     }
+    ],
+    "per_slide_issues": 0
+   }
+  },
+  "slide_budget": {
+   "status": "pass",
+   "detail": {
+    "slides": 8,
+    "planned_limit": 8
+   }
+  },
+  "claim_per_slide": {
+   "status": "pass",
+   "detail": {
+    "content_slides": 7,
+    "fail": 0,
+    "warn": 0,
+    "slides": {}
+   }
+  },
+  "notes_distinct": {
+   "status": "pass",
+   "detail": {
+    "fail": 0,
+    "warn": 0,
+    "slides": {}
+   }
+  },
+  "figure_conclusion": {
+   "status": "pass",
+   "detail": {
+    "figure_and_table_slides": 2,
+    "fail": 0,
+    "warn": 0,
+    "slides": {}
+   }
+  }
+ },
+ "findings": [
+  {
+   "area": "theme",
+   "severity": "warn",
+   "message": "contrast accent1_on_bg=4.03 below 4.5 (body text)",
+   "slide": null
+  },
+  {
+   "area": "theme",
+   "severity": "warn",
+   "message": "theme major font 'Calibri' is not installed; renderer will substitute 'DejaVu Sans'",
+   "slide": null
+  },
+  {
+   "area": "theme",
+   "severity": "warn",
+   "message": "theme minor font 'Calibri' is not installed; renderer will substitute 'DejaVu Sans'",
+   "slide": null
+  },
+  {
+   "area": "grounding",
+   "severity": "warn",
+   "message": "plan slide 1: evidence quote is not verbatim in the source; verify before presenting",
+   "slide": null,
+   "evidence": {
+    "quote": "Adaptive Sampling for Low-Cost Water Quality Monitoring A. Rivera, B. Chen, C. Okafor Fixed monitoring schedules visit e"
+   }
+  },
+  {
+   "area": "grounding",
+   "severity": "warn",
+   "message": "plan slide 2: evidence quote is not verbatim in the source; verify before presenting",
+   "slide": null,
+   "evidence": {
+    "quote": "Okafor Fixed monitoring schedules visit each site twice per season, so short contamination peaks are missed."
+   }
+  },
+  {
+   "area": "grounding",
+   "severity": "warn",
+   "message": "plan slide 3: quote found in source but not on cited page 2",
+   "slide": null,
+   "evidence": {
+    "quote": "a two-stage adaptive sampler on 240 sites over 12 weeks."
+   }
+  }
+ ],
+ "counts": {
+  "errors": 0,
+  "warnings": 6
+ },
+ "slide_quality": {
+  "slide_count": 8,
+  "per_slide": [
+   {
+    "slide": 1,
+    "title": "Adaptive Sampling for Low-Cost Water Quality Monitoring",
+    "role": "title",
+    "layout": "Title Slide",
+    "claim": {
+     "status": "pass",
+     "reasons": []
+    },
+    "notes": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "body_tokens": 6,
+      "notes_tokens": 8,
+      "containment": 0.0,
+      "jaccard": 0.0,
+      "new_tokens": 8
+     }
+    },
+    "figure_link": null,
+    "text_fit": {
+     "status": "pass",
+     "overflows": []
+    },
+    "readability": {
+     "status": "pass",
+     "min_pt": {
+      "slide": 1,
+      "body": null,
+      "title": 22.0,
+      "aux": null
+     },
+     "violations": []
+    },
+    "render": {
+     "status": "pass",
+     "missing_text": 0,
+     "pictures": 0,
+     "preview": "$EXAMPLE_ROOT/out/previews/slide-01.png"
+    },
+    "overall": "pass"
+   },
+   {
+    "slide": 2,
+    "title": "We evaluate a two-stage adaptive sampler on 240 sites over 12 weeks.",
+    "role": "bullets",
+    "layout": "Title and Content",
+    "claim": {
+     "status": "pass",
+     "reasons": []
+    },
+    "notes": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "body_tokens": 34,
+      "notes_tokens": 17,
+      "containment": 0.0,
+      "jaccard": 0.0,
+      "new_tokens": 17
+     }
+    },
+    "figure_link": null,
+    "text_fit": {
+     "status": "pass",
+     "overflows": []
+    },
+    "readability": {
+     "status": "pass",
+     "min_pt": {
+      "slide": 2,
+      "body": 14.0,
+      "title": 22.0,
+      "aux": 9.0
+     },
+     "violations": []
+    },
+    "render": {
+     "status": "pass",
+     "missing_text": 0,
+     "pictures": 0,
+     "preview": "$EXAMPLE_ROOT/out/previews/slide-02.png"
+    },
+    "overall": "pass"
+   },
+   {
+    "slide": 3,
+    "title": "a two-stage adaptive sampler on 240 sites over 12 weeks.",
+    "role": "figure",
+    "layout": "Title and Content",
+    "claim": {
+     "status": "pass",
+     "reasons": []
+    },
+    "notes": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "body_tokens": 18,
+      "notes_tokens": 29,
+      "containment": 0.389,
+      "jaccard": 0.175,
+      "new_tokens": 22
+     }
+    },
+    "figure_link": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "takeaway_chars": 56,
+      "caption_chars": 123,
+      "shared_tokens": 7,
+      "takeaway": "a two-stage adaptive sampler on 240 sites over 12 weeks.",
+      "caption": "Figure 1. AUROC by sampling strategy across 12 weeks. The adaptive policy stays above the fixed schedule in 10 of 12 weeks."
+     },
+     "kind": "figure",
+     "number": "Figure 1",
+     "caption": "Figure 1. AUROC by sampling strategy across 12 weeks. The adaptive policy stays above the fixed schedule in 10 of 12 weeks.",
+     "rendered": true
+    },
+    "text_fit": {
+     "status": "pass",
+     "overflows": []
+    },
+    "readability": {
+     "status": "pass",
+     "min_pt": {
+      "slide": 3,
+      "body": null,
+      "title": 22.0,
+      "aux": 9.0
+     },
+     "violations": []
+    },
+    "render": {
+     "status": "pass",
+     "missing_text": 0,
+     "pictures": 1,
+     "preview": "$EXAMPLE_ROOT/out/previews/slide-03.png"
+    },
+    "overall": "pass"
+   },
+   {
+    "slide": 4,
+    "title": "Operators need a sampling policy that reallocates a fixed assay budget toward the sites most likely to be contaminated now.",
+    "role": "bullets",
+    "layout": "Title and Content",
+    "claim": {
+     "status": "pass",
+     "reasons": []
+    },
+    "notes": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "body_tokens": 20,
+      "notes_tokens": 17,
+      "containment": 0.0,
+      "jaccard": 0.0,
+      "new_tokens": 17
+     }
+    },
+    "figure_link": null,
+    "text_fit": {
+     "status": "pass",
+     "overflows": []
+    },
+    "readability": {
+     "status": "pass",
+     "min_pt": {
+      "slide": 4,
+      "body": 14.0,
+      "title": 22.0,
+      "aux": 9.0
+     },
+     "violations": []
+    },
+    "render": {
+     "status": "pass",
+     "missing_text": 0,
+     "pictures": 0,
+     "preview": "$EXAMPLE_ROOT/out/previews/slide-04.png"
+    },
+    "overall": "pass"
+   },
+   {
+    "slide": 5,
+    "title": "We monitored 240 river sites for 12 weeks.",
+    "role": "bullets",
+    "layout": "Title and Content",
+    "claim": {
+     "status": "pass",
+     "reasons": []
+    },
+    "notes": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "body_tokens": 24,
+      "notes_tokens": 17,
+      "containment": 0.0,
+      "jaccard": 0.0,
+      "new_tokens": 17
+     }
+    },
+    "figure_link": null,
+    "text_fit": {
+     "status": "pass",
+     "overflows": []
+    },
+    "readability": {
+     "status": "pass",
+     "min_pt": {
+      "slide": 5,
+      "body": 14.0,
+      "title": 22.0,
+      "aux": 9.0
+     },
+     "violations": []
+    },
+    "render": {
+     "status": "pass",
+     "missing_text": 0,
+     "pictures": 0,
+     "preview": "$EXAMPLE_ROOT/out/previews/slide-05.png"
+    },
+    "overall": "pass"
+   },
+   {
+    "slide": 6,
+    "title": "Across 12 weeks the adaptive policy raised AUROC from 0.71 (95% CI 0.66-0.76) to 0.82 (0.78-0.86); p = 0.003.",
+    "role": "bullets",
+    "layout": "Title and Content",
+    "claim": {
+     "status": "pass",
+     "reasons": []
+    },
+    "notes": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "body_tokens": 29,
+      "notes_tokens": 16,
+      "containment": 0.0,
+      "jaccard": 0.0,
+      "new_tokens": 16
+     }
+    },
+    "figure_link": null,
+    "text_fit": {
+     "status": "pass",
+     "overflows": []
+    },
+    "readability": {
+     "status": "pass",
+     "min_pt": {
+      "slide": 6,
+      "body": 14.0,
+      "title": 22.0,
+      "aux": 9.0
+     },
+     "violations": []
+    },
+    "render": {
+     "status": "pass",
+     "missing_text": 0,
+     "pictures": 0,
+     "preview": "$EXAMPLE_ROOT/out/previews/slide-06.png"
+    },
+    "overall": "pass"
+   },
+   {
+    "slide": 7,
+    "title": "Adaptive vs Fixed: Events detected 14 of 18 vs 9 of 18",
+    "role": "table",
+    "layout": "Title and Content",
+    "claim": {
+     "status": "pass",
+     "reasons": []
+    },
+    "notes": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "body_tokens": 13,
+      "notes_tokens": 26,
+      "containment": 0.154,
+      "jaccard": 0.054,
+      "new_tokens": 24
+     }
+    },
+    "figure_link": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "takeaway_chars": 54,
+      "caption_chars": 36,
+      "shared_tokens": 6,
+      "takeaway": "Adaptive vs Fixed: Events detected 14 of 18 vs 9 of 18",
+      "caption": "Table 1. Detection events by policy."
+     },
+     "kind": "table",
+     "number": "1",
+     "caption": "Table 1. Detection events by policy.",
+     "rendered": true
+    },
+    "text_fit": {
+     "status": "pass",
+     "overflows": []
+    },
+    "readability": {
+     "status": "pass",
+     "min_pt": {
+      "slide": 7,
+      "body": null,
+      "title": 22.0,
+      "aux": 9.0
+     },
+     "violations": []
+    },
+    "render": {
+     "status": "pass",
+     "missing_text": 0,
+     "pictures": 0,
+     "preview": "$EXAMPLE_ROOT/out/previews/slide-07.png"
+    },
+    "overall": "pass"
+   },
+   {
+    "slide": 8,
+    "title": "A cheap weekly risk score can reallocate a fixed assay budget and detect more contamination events without new laboratory capacity.",
+    "role": "conclusion",
+    "layout": "Title and Content",
+    "claim": {
+     "status": "pass",
+     "reasons": []
+    },
+    "notes": {
+     "status": "pass",
+     "reasons": [],
+     "metrics": {
+      "body_tokens": 15,
+      "notes_tokens": 13,
+      "containment": 0.0,
+      "jaccard": 0.0,
+      "new_tokens": 13
+     }
+    },
+    "figure_link": null,
+    "text_fit": {
+     "status": "pass",
+     "overflows": []
+    },
+    "readability": {
+     "status": "pass",
+     "min_pt": {
+      "slide": 8,
+      "body": 14.0,
+      "title": 22.0,
+      "aux": 9.0
+     },
+     "violations": []
+    },
+    "render": {
+     "status": "pass",
+     "missing_text": 0,
+     "pictures": 0,
+     "preview": "$EXAMPLE_ROOT/out/previews/slide-08.png"
+    },
+    "overall": "pass"
+   }
+  ],
+  "summary": {
+   "slides_with_failure": [],
+   "slides_with_warning": [],
+   "overflow_slides": [],
+   "claim_fail_slides": [],
+   "notes_fail_slides": [],
+   "figure_link_fail_slides": []
+  }
+ },
+ "files": {
+  "pptx": "$EXAMPLE_ROOT/out/deck.pptx",
+  "template": "$EXAMPLE_ROOT/in/template.pptx",
+  "plan": "$EXAMPLE_ROOT/work/plan.json",
+  "manifest": "$EXAMPLE_ROOT/work/slide_manifest.json"
+ },
+ "limitations": []
+}

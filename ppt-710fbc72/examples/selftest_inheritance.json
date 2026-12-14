@@ -1,0 +1,181 @@
+{
+  "template": {
+    "masters": {
+      "/ppt/slideMasters/slideMaster1.xml": {
+        "index": 0,
+        "sha256": "44cc65956f47c1cf689803dcc7a1d9225c93d3fd90754a9f85e2bdcea27565bc",
+        "theme_part": "/ppt/theme/theme1.xml",
+        "theme_sha256": "4c3412087e8fa20cf5642f42e69f1e733881c28611a2bdd4622654ee313d214e"
+      }
+    },
+    "layout_count": 11,
+    "slide_size_in": [
+      10.0,
+      7.5
+    ]
+  },
+  "output": {
+    "masters": {
+      "/ppt/slideMasters/slideMaster1.xml": {
+        "index": 0,
+        "sha256": "44cc65956f47c1cf689803dcc7a1d9225c93d3fd90754a9f85e2bdcea27565bc",
+        "theme_part": "/ppt/theme/theme1.xml",
+        "theme_sha256": "4c3412087e8fa20cf5642f42e69f1e733881c28611a2bdd4622654ee313d214e"
+      }
+    },
+    "layout_count": 11,
+    "slide_size_in": [
+      10.0,
+      7.5
+    ]
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "layout_part": "/ppt/slideLayouts/slideLayout1.xml",
+      "layout_name": "Title Slide",
+      "layout_sha256": "25c93a2f186df69897585729d52fc610349e29dcf0b5b6080160df6490698709",
+      "layout_in_template": true,
+      "layout_xml_identical": true,
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "master_in_template": true,
+      "master_xml_identical": true,
+      "theme_part": "/ppt/theme/theme1.xml",
+      "theme_xml_identical": true,
+      "placeholders_mapped": 1,
+      "placeholder_mismatch": [],
+      "placeholder_xfrm_overridden": [],
+      "placeholder_geometry_changed": [],
+      "status": "pass"
+    },
+    {
+      "slide": 2,
+      "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+      "layout_name": "Title and Content",
+      "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+      "layout_in_template": true,
+      "layout_xml_identical": true,
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "master_in_template": true,
+      "master_xml_identical": true,
+      "theme_part": "/ppt/theme/theme1.xml",
+      "theme_xml_identical": true,
+      "placeholders_mapped": 4,
+      "placeholder_mismatch": [],
+      "placeholder_xfrm_overridden": [],
+      "placeholder_geometry_changed": [],
+      "status": "pass"
+    },
+    {
+      "slide": 3,
+      "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+      "layout_name": "Title and Content",
+      "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+      "layout_in_template": true,
+      "layout_xml_identical": true,
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "master_in_template": true,
+      "master_xml_identical": true,
+      "theme_part": "/ppt/theme/theme1.xml",
+      "theme_xml_identical": true,
+      "placeholders_mapped": 3,
+      "placeholder_mismatch": [],
+      "placeholder_xfrm_overridden": [],
+      "placeholder_geometry_changed": [],
+      "status": "pass"
+    },
+    {
+      "slide": 4,
+      "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+      "layout_name": "Title and Content",
+      "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+      "layout_in_template": true,
+      "layout_xml_identical": true,
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "master_in_template": true,
+      "master_xml_identical": true,
+      "theme_part": "/ppt/theme/theme1.xml",
+      "theme_xml_identical": true,
+      "placeholders_mapped": 4,
+      "placeholder_mismatch": [],
+      "placeholder_xfrm_overridden": [],
+      "placeholder_geometry_changed": [],
+      "status": "pass"
+    },
+    {
+      "slide": 5,
+      "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+      "layout_name": "Title and Content",
+      "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+      "layout_in_template": true,
+      "layout_xml_identical": true,
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "master_in_template": true,
+      "master_xml_identical": true,
+      "theme_part": "/ppt/theme/theme1.xml",
+      "theme_xml_identical": true,
+      "placeholders_mapped": 4,
+      "placeholder_mismatch": [],
+      "placeholder_xfrm_overridden": [],
+      "placeholder_geometry_changed": [],
+      "status": "pass"
+    },
+    {
+      "slide": 6,
+      "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+      "layout_name": "Title and Content",
+      "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+      "layout_in_template": true,
+      "layout_xml_identical": true,
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "master_in_template": true,
+      "master_xml_identical": true,
+      "theme_part": "/ppt/theme/theme1.xml",
+      "theme_xml_identical": true,
+      "placeholders_mapped": 4,
+      "placeholder_mismatch": [],
+      "placeholder_xfrm_overridden": [],
+      "placeholder_geometry_changed": [],
+      "status": "pass"
+    },
+    {
+      "slide": 7,
+      "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+      "layout_name": "Title and Content",
+      "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+      "layout_in_template": true,
+      "layout_xml_identical": true,
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "master_in_template": true,
+      "master_xml_identical": true,
+      "theme_part": "/ppt/theme/theme1.xml",
+      "theme_xml_identical": true,
+      "placeholders_mapped": 4,
+      "placeholder_mismatch": [],
+      "placeholder_xfrm_overridden": [],
+      "placeholder_geometry_changed": [],
+      "status": "pass"
+    },
+    {
+      "slide": 8,
+      "layout_part": "/ppt/slideLayouts/slideLayout2.xml",
+      "layout_name": "Title and Content",
+      "layout_sha256": "5f800acd9e43b9b438c987bd71cf0966b27ad02ce8df14df80708510cbd700be",
+      "layout_in_template": true,
+      "layout_xml_identical": true,
+      "master_part": "/ppt/slideMasters/slideMaster1.xml",
+      "master_in_template": true,
+      "master_xml_identical": true,
+      "theme_part": "/ppt/theme/theme1.xml",
+      "theme_xml_identical": true,
+      "placeholders_mapped": 4,
+      "placeholder_mismatch": [],
+      "placeholder_xfrm_overridden": [],
+      "placeholder_geometry_changed": [],
+      "status": "pass"
+    }
+  ],
+  "extra_layout_parts": [],
+  "missing_layout_parts": [],
+  "problems": []
+}

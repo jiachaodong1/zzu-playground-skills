@@ -1,0 +1,30 @@
+{
+  "schema": "biopath.relation_vocab/1.0",
+  "note": "Verb → semantic relation → glyph. The renderer never infers a glyph from colour; the kind controls the endpoint.",
+  "relations": {
+    "activation":      {"glyph": "arrow",        "sign": 1,  "line": "solid",  "synonyms": ["activate", "promote", "induce", "upregulate", "enhance", "stimulate", "increase", "drive", "trigger", "initiate", "facilitate", "required for", "necessary for"]},
+    "inhibition":      {"glyph": "tbar",         "sign": -1, "line": "solid",  "synonyms": ["inhibit", "repress", "suppress", "block", "attenuate", "reduce", "decrease", "prevent", "impair", "antagonize", "negatively regulate"]},
+    "regulation":      {"glyph": "arrow",        "sign": 0,  "line": "solid",  "synonyms": ["regulate", "modulate", "control"]},
+    "binding":         {"glyph": "line",         "sign": 0,  "line": "solid",  "synonyms": ["bind", "bound", "interact with", "associate with", "form a complex with", "dimerize with", "complex with"]},
+    "association":     {"glyph": "line",         "sign": 0,  "line": "solid",  "synonyms": ["associate", "co-localize", "co-localise"]},
+    "phosphorylation": {"glyph": "arrow+Pb",     "sign": 1,  "line": "solid",  "synonyms": ["phosphorylate", "phosphorylated"]},
+    "ubiquitination":  {"glyph": "arrow+Ub",     "sign": -1, "line": "solid",  "synonyms": ["ubiquitinate", "ubiquitinated"]},
+    "acetylation":     {"glyph": "arrow+Ac",     "sign": 0,  "line": "solid",  "synonyms": ["acetylate", "acetylated"]},
+    "methylation":     {"glyph": "arrow+Me",     "sign": 0,  "line": "solid",  "synonyms": ["methylate", "methylated"]},
+    "cleavage":        {"glyph": "arrow",        "sign": 0,  "line": "solid",  "synonyms": ["cleave", "cleaved", "cleavage"]},
+    "transport":       {"glyph": "dashed-arrow", "sign": 1,  "line": "dashed", "synonyms": ["transport", "translocate", "shuttle", "move to", "enter", "export", "import"]},
+    "secretion":       {"glyph": "dashed-arrow", "sign": 1,  "line": "dashed", "synonyms": ["secrete", "secreted", "release"]},
+    "transcription":   {"glyph": "arrow",        "sign": 1,  "line": "solid",  "synonyms": ["transcribe", "promote transcription", "drive transcription"]},
+    "translation":     {"glyph": "arrow",        "sign": 1,  "line": "solid",  "synonyms": ["translate", "translated"]},
+    "conversion":      {"glyph": "arrow",        "sign": 1,  "line": "solid",  "synonyms": ["convert", "conversion"]},
+    "catalysis":       {"glyph": "arrow",        "sign": 1,  "line": "solid",  "synonyms": ["catalyze", "catalysed"]},
+    "flow":            {"glyph": "arrow",        "sign": 1,  "line": "solid",  "synonyms": ["flow", "leads to", "results in"]}
+  },
+  "edge_cases": {
+    "passive_voice": "reverse: 'B is activated by A' -> A activates B",
+    "downstream_of": "'B is downstream of A' -> A activates B",
+    "loss_of_function": "'loss of A increases B' -> A inhibits B; 'loss of A reduces B' -> A activates B",
+    "containment": "use a compartment band or complex group, never an arrow",
+    "unknown_direction": "keep the entity pair, mark the edge inferred/unknown, do not draw an arrowhead"
+  }
+}

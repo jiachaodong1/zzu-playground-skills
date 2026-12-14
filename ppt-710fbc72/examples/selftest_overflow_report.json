@@ -1,0 +1,81 @@
+{
+  "case_id": "selftest-synthetic",
+  "gate": {
+    "status": "pass",
+    "detail": {
+      "shape_boxes_checked": 17,
+      "errors": [],
+      "warnings": [],
+      "not_located": 0,
+      "note": "PDF text bboxes are compared with the shape rectangles from the saved PPTX; >6pt outside is a warning, >14pt an error."
+    }
+  },
+  "per_slide": [
+    {
+      "slide": 1,
+      "shape_boxes_checked": 1,
+      "bbox_overflows": [],
+      "pictures": []
+    },
+    {
+      "slide": 2,
+      "shape_boxes_checked": 2,
+      "bbox_overflows": [],
+      "pictures": []
+    },
+    {
+      "slide": 3,
+      "shape_boxes_checked": 3,
+      "bbox_overflows": [],
+      "pictures": [
+        {
+          "bbox": [
+            141.1,
+            126.0,
+            578.9,
+            375.8
+          ],
+          "px": [
+            1812,
+            1034
+          ],
+          "aspect_native": 1.7524,
+          "aspect_rendered": 1.7525,
+          "aspect_delta": 0.0,
+          "effective_dpi": 298.0
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "shape_boxes_checked": 2,
+      "bbox_overflows": [],
+      "pictures": []
+    },
+    {
+      "slide": 5,
+      "shape_boxes_checked": 2,
+      "bbox_overflows": [],
+      "pictures": []
+    },
+    {
+      "slide": 6,
+      "shape_boxes_checked": 2,
+      "bbox_overflows": [],
+      "pictures": []
+    },
+    {
+      "slide": 7,
+      "shape_boxes_checked": 3,
+      "bbox_overflows": [],
+      "pictures": []
+    },
+    {
+      "slide": 8,
+      "shape_boxes_checked": 2,
+      "bbox_overflows": [],
+      "pictures": []
+    }
+  ],
+  "note": "Per-shape text bboxes from the exported PDF compared with the saved PPTX shape rectangles; picture aspect ratios compared with intrinsic pixels."
+}
