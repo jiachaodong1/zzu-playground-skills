@@ -1,0 +1,60 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://play.bohrium.com/schemas/editable-research-schematics/result/v1",
+  "title": "Case result",
+  "type": "object",
+  "required": ["case_id", "status", "artifacts"],
+  "properties": {
+    "case_id": {"type": ["string", "number"]},
+    "task_id": {"type": ["string", "number", "null"]},
+    "status": {"enum": ["success", "partial", "unable", "failed"]},
+    "summary": {"type": "string"},
+    "reason": {"type": ["string", "null"]},
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["role", "path"],
+        "properties": {
+          "role": {"type": "string"},
+          "path": {"type": "string"},
+          "format": {"type": "string"},
+          "bytes": {"type": "number"},
+          "sha256": {"type": "string"},
+          "editable": {"type": "boolean"},
+          "dpi": {"type": "number"},
+          "vector": {"type": "boolean"},
+          "fonts_embedded": {"type": "boolean"}
+        }
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "element_id": {"type": ["string", "null"]},
+          "doc": {"type": ["string", "null"]},
+          "page": {"type": ["number", "string", "null"]},
+          "block": {"type": ["string", "null"]},
+          "quote": {"type": ["string", "null"]}
+        }
+      }
+    },
+    "uncertainty": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "element_id": {"type": ["string", "null"]},
+          "status": {"type": "string"},
+          "reason": {"type": "string"}
+        }
+      }
+    },
+    "changes": {"type": "array"},
+    "checks": {"type": "object"},
+    "output_contract": {"type": ["object", "null"]}
+  },
+  "additionalProperties": true
+}

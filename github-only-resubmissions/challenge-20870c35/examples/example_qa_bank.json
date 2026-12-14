@@ -1,0 +1,145 @@
+{
+ "created_at": "2026-12-11T16:23:42+00:00",
+ "backup_slides": [
+  "b-data",
+  "b-mechanism",
+  "b-controls",
+  "b-methods",
+  "b-limitations",
+  "b-novelty",
+  "b-audience"
+ ],
+ "counts": {
+  "questions": 12,
+  "backup_pages": 7
+ },
+ "questions": [
+  {
+   "id": "q01",
+   "category": "data",
+   "question": "What exactly does “Inhibition of RTK reduced the signal by 80 percent at day 21 (p < 0.01).” rest on — sample, uncertainty and comparison?",
+   "answer_points": [
+    "We measured the response across four doses and found that inhibition of RTK reduced the signal by 80 percent at day 21 (p < 0.01)."
+   ],
+   "evidence": [
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b3",
+     "quote": "We measured the response across four doses and found that inhibition of RTK reduced the signal by 80 percent at day 21 (p < 0.01)."
+    }
+   ],
+   "cite_slides": [
+    "s-result"
+   ],
+   "backup_slide": "b-data",
+   "confidence": "high"
+  },
+  {
+   "id": "q02",
+   "category": "data",
+   "question": "What exactly does “Response by dose: 100 at dose 0, 80 at dose 1, 55 at dose 4 (tabulated values)” rest on — sample, uncertainty and comparison?",
+   "answer_points": [
+    "Response by dose: 100 at dose 0, 80 at dose 1, 55 at dose 4 (tabulated values)"
+   ],
+   "evidence": [
+    {
+     "doc": "data.csv",
+     "page": 1,
+     "block": "d2-p1-t1",
+     "quote": "dose response 0 100 1 80 4 55"
+    }
+   ],
+   "cite_slides": [
+    "s-result"
+   ],
+   "backup_slide": "b-data",
+   "confidence": "high"
+  },
+  {
+   "id": "q03",
+   "category": "mechanism",
+   "question": "What mechanism or causal chain do you propose for this effect?",
+   "answer_points": [
+    "RTK signalling drives proliferation in the model system."
+   ],
+   "evidence": [
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b3",
+     "quote": "RTK signalling drives proliferation in the model system."
+    }
+   ],
+   "cite_slides": [
+    "s-result"
+   ],
+   "backup_slide": "b-mechanism",
+   "confidence": "medium"
+  },
+  {
+   "id": "q04",
+   "category": "controls",
+   "question": "What controls, replicates or comparison groups support this result?",
+   "answer_points": [
+    "We used wild type and knockout cells across four doses, with triplicate measurements."
+   ],
+   "evidence": [
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b11",
+     "quote": "We used wild type and knockout cells across four doses, with triplicate measurements."
+    }
+   ],
+   "cite_slides": [
+    "s-method"
+   ],
+   "backup_slide": "b-controls",
+   "confidence": "high"
+  },
+  {
+   "id": "q05",
+   "category": "methods",
+   "question": "Why were these doses / time points / samples chosen?",
+   "answer_points": [
+    "Tumour volume was measured at day 14 and day 21."
+   ],
+   "evidence": [
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b11",
+     "quote": "Tumour volume was measured at day 14 and day 21."
+    }
+   ],
+   "cite_slides": [
+    "s-method"
+   ],
+   "backup_slide": "b-methods",
+   "confidence": "medium"
+  },
+  {
+   "id": "q06",
+   "category": "limitations",
+   "question": "What are the main limitations of this study?",
+   "answer_points": [
+    "The supplied material does not state an explicit limitation; say so instead of inventing one and point to the evidence scope."
+   ],
+   "evidence": [
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b3",
+     "quote": "However, the upstream node is not established."
+    }
+   ],
+   "cite_slides": [
+    "s-limitations"
+   ],
+   "backup_slide": "b-limitations",
+   "confidence": "low"
+  }
+ ],
+ "note": "SYNTHETIC EXAMPLE ONLY - answers derive from the synthetic sample material"
+}

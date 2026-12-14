@@ -1,0 +1,16 @@
+{
+  "case_id": "example-challenge-1bd90d8a",
+  "task_id": "example-task",
+  "figure_id": "example-dose-response",
+  "title": "Example: dose response (synthetic)",
+  "materials": [
+    "example_sources.md"
+  ],
+  "requested_outputs": [
+    "figure.svg",
+    "figure.png",
+    "figure.pdf",
+    "result.json"
+  ],
+  "notes": "Synthetic demo case; not a formal evaluation case."
+}

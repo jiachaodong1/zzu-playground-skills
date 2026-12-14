@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="590" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="34" font-size="20" font-weight="bold" fill="#1F3864">Synthetic example: 10-slide stage plan (SYNTHETIC EXAMPLE ONLY)</text>
+<text x="24" y="56" font-size="12" fill="#777777">claim per page · evidence strength · seconds · audience: thesis committee · 10 min</text>
+<rect x="24" y="80" width="1232" height="44" rx="6" fill="#F3F6FA" stroke="#D6DEEA"/>
+<text x="38" y="100" font-size="13" font-weight="bold" fill="#2E75B6">01</text>
+<text x="70" y="100" font-size="13" font-weight="bold" fill="#1F3864">RTK inhibition in a xenograft model</text>
+<text x="70" y="116" font-size="11" fill="#555555">Audience: thesis committee / 10 min · 10 slides</text>
+<text x="1130" y="100" font-size="11" fill="#666666">title</text>
+<text x="1130" y="116" font-size="11" fill="#666666">background · 25s</text>
+<rect x="24" y="132" width="1232" height="44" rx="6" fill="#F3F6FA" stroke="#D6DEEA"/>
+<text x="38" y="152" font-size="13" font-weight="bold" fill="#2E75B6">02</text>
+<text x="70" y="152" font-size="13" font-weight="bold" fill="#1F3864">The upstream node is not established.</text>
+<text x="70" y="168" font-size="11" fill="#555555">Prior work proposed a branched model, but direct dose-response evidence is missing.</text>
+<text x="1130" y="152" font-size="11" fill="#666666">question</text>
+<text x="1130" y="168" font-size="11" fill="#666666">background · 56s</text>
+<rect x="24" y="184" width="1232" height="44" rx="6" fill="#F3F6FA" stroke="#D6DEEA"/>
+<text x="38" y="204" font-size="13" font-weight="bold" fill="#2E75B6">03</text>
+<text x="70" y="204" font-size="13" font-weight="bold" fill="#1F3864">RTK signalling drives proliferation in the model system.</text>
+<text x="70" y="220" font-size="11" fill="#555555">Receptor tyrosine kinase (RTK) signalling is a central regulator of cell growth.</text>
+<text x="1130" y="204" font-size="11" fill="#666666">background</text>
+<text x="1130" y="220" font-size="11" fill="#666666">background · 51s</text>
+<rect x="24" y="236" width="1232" height="44" rx="6" fill="#F3F6FA" stroke="#D6DEEA"/>
+<text x="38" y="256" font-size="13" font-weight="bold" fill="#2E75B6">04</text>
+<text x="70" y="256" font-size="13" font-weight="bold" fill="#1F3864">Tumour volume was measured at day 14 and day 21.</text>
+<text x="70" y="272" font-size="11" fill="#555555">We used wild type and knockout cells across four doses, with triplicate measurements.</text>
+<text x="1130" y="256" font-size="11" fill="#666666">method</text>
+<text x="1130" y="272" font-size="11" fill="#666666">background · 64s</text>
+<rect x="24" y="288" width="1232" height="44" rx="6" fill="#F3F6FA" stroke="#D6DEEA"/>
+<text x="38" y="308" font-size="13" font-weight="bold" fill="#2E75B6">05</text>
+<text x="70" y="308" font-size="13" font-weight="bold" fill="#1F3864">Inhibition of RTK reduced the signal by 80 percent at day 21 (p &lt; 0.01</text>
+<text x="70" y="324" font-size="11" fill="#555555">Our data support a linear cascade model, with one important limitation.</text>
+<text x="1130" y="308" font-size="11" fill="#666666">result</text>
+<text x="1130" y="324" font-size="11" fill="#666666">strong · 96s</text>
+<rect x="24" y="340" width="1232" height="44" rx="6" fill="#F3F6FA" stroke="#D6DEEA"/>
+<text x="38" y="360" font-size="13" font-weight="bold" fill="#2E75B6">06</text>
+<text x="70" y="360" font-size="13" font-weight="bold" fill="#1F3864">Response by dose: 100 at dose 0, 80 at dose 1, 55 at dose 4 (tabulated</text>
+<text x="70" y="376" font-size="11" fill="#555555"></text>
+<text x="1130" y="360" font-size="11" fill="#666666">result</text>
+<text x="1130" y="376" font-size="11" fill="#666666">moderate · 97s</text>
+<rect x="24" y="392" width="1232" height="44" rx="6" fill="#F3F6FA" stroke="#D6DEEA"/>
+<text x="38" y="412" font-size="13" font-weight="bold" fill="#2E75B6">07</text>
+<text x="70" y="412" font-size="13" font-weight="bold" fill="#1F3864">The material flags a boundary but does not state it explicitly</text>
+<text x="70" y="428" font-size="11" fill="#555555">The upstream node is not established.</text>
+<text x="1130" y="412" font-size="11" fill="#666666">limitations</text>
+<text x="1130" y="428" font-size="11" fill="#666666">not_stated · 58s</text>
+<rect x="24" y="444" width="1232" height="44" rx="6" fill="#F3F6FA" stroke="#D6DEEA"/>
+<text x="38" y="464" font-size="13" font-weight="bold" fill="#2E75B6">08</text>
+<text x="70" y="464" font-size="13" font-weight="bold" fill="#1F3864">Take-home: Our data support a linear cascade model, with one important</text>
+<text x="70" y="480" font-size="11" fill="#555555"></text>
+<text x="1130" y="464" font-size="11" fill="#666666">conclusion</text>
+<text x="1130" y="480" font-size="11" fill="#666666">moderate · 56s</text>
+<rect x="24" y="496" width="1232" height="44" rx="6" fill="#F3F6FA" stroke="#D6DEEA"/>
+<text x="38" y="516" font-size="13" font-weight="bold" fill="#2E75B6">09</text>
+<text x="70" y="516" font-size="13" font-weight="bold" fill="#1F3864">Evidence at a glance: claim → strength → source</text>
+<text x="70" y="532" font-size="11" fill="#555555">The upstream node is not established. — strength: background / Inhibition of RTK reduced the si</text>
+<text x="1130" y="516" font-size="11" fill="#666666">evidence</text>
+<text x="1130" y="532" font-size="11" fill="#666666">background · 61s</text>
+<rect x="24" y="548" width="1232" height="44" rx="6" fill="#F3F6FA" stroke="#D6DEEA"/>
+<text x="38" y="568" font-size="13" font-weight="bold" fill="#2E75B6">10</text>
+<text x="70" y="568" font-size="13" font-weight="bold" fill="#1F3864">Questions</text>
+<text x="70" y="584" font-size="11" fill="#555555">Evidence map and backup pages are available</text>
+<text x="1130" y="568" font-size="11" fill="#666666">qa</text>
+<text x="1130" y="584" font-size="11" fill="#666666">background · 36s</text>
+</svg>

@@ -1,0 +1,27 @@
+{
+ "schema_version": "1.0",
+ "audience": "thesis committee",
+ "talk_type": "defense",
+ "prior_knowledge": "mixed",
+ "background_ratio_target": 0.22,
+ "primary_concerns": [
+  "novelty and contribution",
+  "rigour and controls",
+  "statistical validity",
+  "boundaries of the claim"
+ ],
+ "likely_challenges": [
+  "What is genuinely new here?",
+  "Which controls rule out the alternative explanation?",
+  "How far can the result be generalised?",
+  "What is the statistical basis for the main claim?",
+  "What would you do differently?"
+ ],
+ "term_policy": "Expand each acronym at first use; one clause of context for cross-field terms.",
+ "evidence_depth": "show effect sizes, uncertainty, controls and n",
+ "implications_for_plan": [
+  "Background should be about 22% of the talk.",
+  "Put one claim and one piece of evidence on each results page.",
+  "Keep method detail proportional to the audience's need to trust the result."
+ ]
+}

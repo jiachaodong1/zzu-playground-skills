@@ -1,0 +1,76 @@
+{
+ "schema_version": "1.0",
+ "created_at": "2026-12-11T16:23:42+00:00",
+ "case_id": "e2e-synthetic-001",
+ "title": "RTK inhibition in a xenograft model",
+ "talk_type": "defense",
+ "talk_type_label": "thesis defense",
+ "audience": "thesis committee",
+ "goal": "Convince the committee of one novel, well-controlled contribution and state its boundaries.",
+ "duration_min": 10.0,
+ "slides_target": 10,
+ "slide_limit": null,
+ "language": "en",
+ "template": {
+  "path": "/tmp/playground-run-780-sVxAg0/work/testcase/template.pptx",
+  "mode": "layout",
+  "key": [
+   "template"
+  ]
+ },
+ "output_contract": {
+  "slides": 10,
+  "notes": true,
+  "format": "pptx+pdf",
+  "language": "en",
+  "evidence_map": true,
+  "previews": true
+ },
+ "evidence_rules": {
+  "every_claim_needs_source": true,
+  "quote_must_resolve_on_cited_page": true,
+  "numbers_must_occur_in_materials": true,
+  "mark_evidence_strength": true,
+  "uncertainty_must_be_reported": true
+ },
+ "checkable_goals": [
+  {
+   "id": "g1",
+   "goal": "Audience can restate the single main claim",
+   "check": "conclusion slide carries a sourced claim; notes repeat it once"
+  },
+  {
+   "id": "g2",
+   "goal": "Talk fits 10 minutes / 10 stage slides",
+   "check": "sum(slide timing_s) within 10% of duration; stage slide count equals target"
+  },
+  {
+   "id": "g3",
+   "goal": "Every scientific number is traceable",
+   "check": "numbers on stage slides occur in the materials; quotes resolve on the cited page"
+  },
+  {
+   "id": "g4",
+   "goal": "Anticipate this audience's 4 main concerns",
+   "check": "Q&A bank covers each concern with a sourced answer or an explicit not-stated answer"
+  },
+  {
+   "id": "g5",
+   "goal": "The selection is reviewable",
+   "check": "selection_audit.json lists cut candidates with a reason for each"
+  }
+ ],
+ "source_materials": [
+  "/tmp/playground-run-780-sVxAg0/work/testcase/paper.pdf",
+  "/tmp/playground-run-780-sVxAg0/work/testcase/data.csv",
+  "/tmp/playground-run-780-sVxAg0/work/testcase/template.pptx"
+ ],
+ "figure_count": 1,
+ "uncertainty": [
+  {
+   "stage": "limitations",
+   "status": "not_stated",
+   "reason": "materials state no explicit limitation; boundary slide cites the stated open question"
+  }
+ ]
+}

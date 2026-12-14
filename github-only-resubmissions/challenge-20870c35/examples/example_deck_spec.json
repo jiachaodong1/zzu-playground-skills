@@ -1,0 +1,621 @@
+{
+ "schema_version": "1.2",
+ "deck_id": "e2e-synthetic-001",
+ "title": "RTK inhibition in a xenograft model",
+ "audience": "thesis committee",
+ "goal": "Convince the committee of one novel, well-controlled contribution and state its boundaries.",
+ "talk_type": "defense",
+ "duration_min": 10.0,
+ "target_slides": 10,
+ "stage_slide_count": 10,
+ "backup_slide_count": 7,
+ "language": "en",
+ "template": {
+  "path": "template.pptx",
+  "mode": "layout",
+  "theme_font": "Calibri",
+  "footer_policy": "preserve"
+ },
+ "style": {
+  "font_family": "Calibri",
+  "cjk_font_family": "Droid Sans Fallback",
+  "title_size": 28,
+  "body_size": 18,
+  "small_size": 12,
+  "primary": "#1F3864",
+  "accent": "#2E75B6",
+  "text": "#222222",
+  "background": "#FFFFFF",
+  "footer": true,
+  "slide_numbers": true,
+  "language": "en"
+ },
+ "draft": {
+  "generated_by": "draft_spec.py",
+  "from": "talk_plan.example.json",
+  "note": "SYNTHETIC EXAMPLE ONLY - not an official case result"
+ },
+ "slides": [
+  {
+   "id": "s-title",
+   "role": "title",
+   "layout": "title",
+   "title": "RTK inhibition in a xenograft model",
+   "claim": "",
+   "bullets": [
+    "Audience: thesis committee",
+    "10 min · 10 slides",
+    "Goal: Convince the committee of one novel, well-controlled contribution and state its boundaries."
+   ],
+   "notes": "Open with the question this audience cares about, not with the paper title. State the goal of the talk in one sentence and signpost the arc.",
+   "source": {},
+   "sources": [],
+   "strength": "background",
+   "timing_s": 25,
+   "derived": false,
+   "subtitle": "thesis committee · 10 min"
+  },
+  {
+   "id": "s-question",
+   "role": "question",
+   "layout": "bullets",
+   "title": "The upstream node is not established.",
+   "claim": "",
+   "bullets": [
+    "Prior work proposed a branched model, but direct dose-response evidence is missing."
+   ],
+   "notes": "Open with the gap: state what is not known and why this audience should care. Evidence: paper.pdf p.1. If challenged, read the quoted sentence at paper.pdf p.1. Signpost the next slide.",
+   "source": {
+    "doc": "paper.pdf",
+    "page": 1,
+    "block": "d1-p1-b3",
+    "quote": "However, the upstream node is not established."
+   },
+   "sources": [
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b3",
+     "quote": "However, the upstream node is not established."
+    },
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b9",
+     "quote": "Prior work proposed a branched model, but direct dose-response evidence is missing."
+    }
+   ],
+   "strength": "background",
+   "timing_s": 56,
+   "derived": false
+  },
+  {
+   "id": "s-background",
+   "role": "background",
+   "layout": "bullets",
+   "title": "RTK signalling drives proliferation in the model system.",
+   "claim": "",
+   "bullets": [
+    "Receptor tyrosine kinase (RTK) signalling is a central regulator of cell growth."
+   ],
+   "notes": "Give only the context this audience needs; define terms in one clause, not a textbook lecture. Evidence: paper.pdf p.1.",
+   "source": {
+    "doc": "paper.pdf",
+    "page": 1,
+    "block": "d1-p1-b3",
+    "quote": "RTK signalling drives proliferation in the model system."
+   },
+   "sources": [
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b3",
+     "quote": "RTK signalling drives proliferation in the model system."
+    },
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b8",
+     "quote": "Receptor tyrosine kinase (RTK) signalling is a central regulator of cell growth."
+    }
+   ],
+   "strength": "background",
+   "timing_s": 51,
+   "derived": false
+  },
+  {
+   "id": "s-method",
+   "role": "method",
+   "layout": "bullets",
+   "title": "Tumour volume was measured at day 14 and day 21.",
+   "claim": "",
+   "bullets": [
+    "We used wild type and knockout cells across four doses, with triplicate measurements."
+   ],
+   "notes": "Explain the design choice and the control that makes the result believable; do not read the protocol. Evidence: paper.pdf p.1.",
+   "source": {
+    "doc": "paper.pdf",
+    "page": 1,
+    "block": "d1-p1-b11",
+    "quote": "Tumour volume was measured at day 14 and day 21."
+   },
+   "sources": [
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b11",
+     "quote": "Tumour volume was measured at day 14 and day 21."
+    },
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b11",
+     "quote": "We used wild type and knockout cells across four doses, with triplicate measurements."
+    }
+   ],
+   "strength": "background",
+   "timing_s": 64,
+   "derived": false,
+   "kind": "method"
+  },
+  {
+   "id": "s-result",
+   "role": "result",
+   "layout": "bullets_figure",
+   "title": "Inhibition of RTK reduced the signal by 80 percent at day 21 (p < 0.01).",
+   "claim": "Inhibition of RTK reduced the signal by 80 percent at day 21 (p < 0",
+   "bullets": [
+    "Our data support a linear cascade model, with one important limitation."
+   ],
+   "notes": "State the claim in one sentence: Inhibition of RTK reduced the signal by 80 percent at day 21 (p < 0.01). Then give the number and its context: Inhibition of RTK reduced the signal by 80 percent at day 21 (p < 0. Evidence: paper.pdf p.1. If asked how strong this is, say it is strong evidence and point to paper.pdf p.1. The figure is Figure 1; point to the axes, units and comparison groups, keep the original caption, and do not redraw it.",
+   "source": {
+    "doc": "paper.pdf",
+    "page": 1,
+    "block": "d1-p1-b3",
+    "quote": "We measured the response across four doses and found that inhibition of RTK reduced the signal by 80 percent at day 21 (p < 0.01)."
+   },
+   "sources": [
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b3",
+     "quote": "We measured the response across four doses and found that inhibition of RTK reduced the signal by 80 percent at day 21 (p < 0.01)."
+    },
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b6",
+     "quote": "Our data support a linear cascade model, with one important limitation."
+    }
+   ],
+   "strength": "strong",
+   "timing_s": 96,
+   "derived": false,
+   "figures": [
+    {
+     "path": "figures/paper-p1-img1.png",
+     "label": "Figure 1",
+     "caption": "Figure 1. Tumour volume at day 21 across treatment groups.",
+     "doc": "paper.pdf",
+     "page": 1,
+     "source": {
+      "doc": "paper.pdf",
+      "page": 1,
+      "caption": "Figure 1. Tumour volume at day 21 across treatment groups.",
+      "kind": "raster"
+     }
+    }
+   ],
+   "kind": "result"
+  },
+  {
+   "id": "s-result-1",
+   "role": "result",
+   "layout": "bullets",
+   "title": "Response by dose: 100 at dose 0, 80 at dose 1, 55 at dose 4 (tabulated values)",
+   "claim": "",
+   "bullets": [],
+   "notes": "State the claim in one sentence: Response by dose: 100 at dose 0, 80 at dose 1, 55 at dose 4 (tabulated values). Then give the number and its context: Response by dose: 100 at dose 0, 80 at dose 1, 55 at dose 4 (tabulated values). Evidence: data.csv p.1. If asked how strong this is, say it is moderate evidence and point to data.csv p.1. No figure was extracted for this claim; do not draw a replacement curve; say the material supplies no figure for it.",
+   "source": {
+    "doc": "data.csv",
+    "page": 1,
+    "block": "d2-p1-t1",
+    "quote": "dose response 0 100 1 80 4 55"
+   },
+   "sources": [
+    {
+     "doc": "data.csv",
+     "page": 1,
+     "block": "d2-p1-t1",
+     "quote": "dose response 0 100 1 80 4 55"
+    }
+   ],
+   "strength": "moderate",
+   "timing_s": 97,
+   "derived": false,
+   "kind": "result"
+  },
+  {
+   "id": "s-limitations",
+   "role": "limitations",
+   "layout": "bullets",
+   "title": "The material flags a boundary but does not state it explicitly",
+   "claim": "Open question: The upstream node is not established.",
+   "bullets": [
+    "The upstream node is not established."
+   ],
+   "notes": "Do not invent a limitation. Say the supplied material does not state one and point to the open question it does state: paper.pdf p.1.",
+   "source": {
+    "doc": "paper.pdf",
+    "page": 1,
+    "block": "d1-p1-b3",
+    "quote": "However, the upstream node is not established."
+   },
+   "sources": [
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b3",
+     "quote": "However, the upstream node is not established."
+    }
+   ],
+   "strength": "not_stated",
+   "timing_s": 58,
+   "derived": false
+  },
+  {
+   "id": "s-conclusion",
+   "role": "conclusion",
+   "layout": "bullets",
+   "title": "Take-home: Our data support a linear cascade model, with one important limitation.",
+   "claim": "Our data support a linear cascade model, with one important limitation.",
+   "bullets": [],
+   "notes": "Restate the single take-home claim and the evidence behind it; repeat the scope limit in one clause. Evidence: paper.pdf p.1.",
+   "source": {
+    "doc": "paper.pdf",
+    "page": 1,
+    "block": "d1-p1-b6",
+    "quote": "Our data support a linear cascade model, with one important limitation."
+   },
+   "sources": [
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b6",
+     "quote": "Our data support a linear cascade model, with one important limitation."
+    }
+   ],
+   "strength": "moderate",
+   "timing_s": 56,
+   "derived": false
+  },
+  {
+   "id": "s-evidence",
+   "role": "evidence",
+   "layout": "bullets",
+   "title": "Evidence at a glance: claim → strength → source",
+   "claim": "Each row is a claim already made on an earlier slide.",
+   "bullets": [
+    "The upstream node is not established. — strength: background",
+    "Inhibition of RTK reduced the signal by 80 percent at day 21 (p < 0.01). — strength: strong",
+    "Response by dose: 100 at dose 0, 80 at dose 1, 55 at dose 4 (tabulated values) — strength: moderate",
+    "Take-home: Our data support a linear cascade model, with one important limitation. — strength: moderate"
+   ],
+   "notes": "Use this page only if the audience wants the evidence map; it is a navigation aid, not a new result. Every row points back to an earlier slide.",
+   "source": {
+    "doc": "paper.pdf",
+    "page": 1,
+    "block": "d1-p1-b3",
+    "quote": "However, the upstream node is not established."
+   },
+   "sources": [
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b3",
+     "quote": "However, the upstream node is not established."
+    },
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b3",
+     "quote": "We measured the response across four doses and found that inhibition of RTK reduced the signal by 80 percent at day 21 (p < 0.01)."
+    },
+    {
+     "doc": "data.csv",
+     "page": 1,
+     "block": "d2-p1-t1",
+     "quote": "dose response 0 100 1 80 4 55"
+    },
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b6",
+     "quote": "Our data support a linear cascade model, with one important limitation."
+    }
+   ],
+   "strength": "background",
+   "timing_s": 61,
+   "derived": false,
+   "kind": "evidence_overview"
+  },
+  {
+   "id": "s-qa",
+   "role": "qa",
+   "layout": "closing",
+   "title": "Questions",
+   "claim": "",
+   "bullets": [
+    "Evidence map and backup pages are available"
+   ],
+   "notes": "Answer from the cited page, not from memory. The backup deck holds the detailed answers predicted in the Q&A bank.",
+   "source": {},
+   "sources": [],
+   "strength": "background",
+   "timing_s": 36,
+   "derived": false,
+   "subtitle": "Backup slides and evidence map available"
+  }
+ ],
+ "qna": [
+  {
+   "id": "q01",
+   "category": "data",
+   "question": "What exactly does “Inhibition of RTK reduced the signal by 80 percent at day 21 (p < 0.01).” rest on — sample, uncertainty and comparison?",
+   "answer_points": [
+    "We measured the response across four doses and found that inhibition of RTK reduced the signal by 80 percent at day 21 (p < 0.01)."
+   ],
+   "evidence": [
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b3",
+     "quote": "We measured the response across four doses and found that inhibition of RTK reduced the signal by 80 percent at day 21 (p < 0.01)."
+    }
+   ],
+   "cite_slides": [
+    "s-result"
+   ],
+   "backup_slide": "b-data",
+   "confidence": "high"
+  },
+  {
+   "id": "q02",
+   "category": "data",
+   "question": "What exactly does “Response by dose: 100 at dose 0, 80 at dose 1, 55 at dose 4 (tabulated values)” rest on — sample, uncertainty and comparison?",
+   "answer_points": [
+    "Response by dose: 100 at dose 0, 80 at dose 1, 55 at dose 4 (tabulated values)"
+   ],
+   "evidence": [
+    {
+     "doc": "data.csv",
+     "page": 1,
+     "block": "d2-p1-t1",
+     "quote": "dose response 0 100 1 80 4 55"
+    }
+   ],
+   "cite_slides": [
+    "s-result"
+   ],
+   "backup_slide": "b-data",
+   "confidence": "high"
+  },
+  {
+   "id": "q03",
+   "category": "mechanism",
+   "question": "What mechanism or causal chain do you propose for this effect?",
+   "answer_points": [
+    "RTK signalling drives proliferation in the model system."
+   ],
+   "evidence": [
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b3",
+     "quote": "RTK signalling drives proliferation in the model system."
+    }
+   ],
+   "cite_slides": [
+    "s-result"
+   ],
+   "backup_slide": "b-mechanism",
+   "confidence": "medium"
+  },
+  {
+   "id": "q04",
+   "category": "controls",
+   "question": "What controls, replicates or comparison groups support this result?",
+   "answer_points": [
+    "We used wild type and knockout cells across four doses, with triplicate measurements."
+   ],
+   "evidence": [
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b11",
+     "quote": "We used wild type and knockout cells across four doses, with triplicate measurements."
+    }
+   ],
+   "cite_slides": [
+    "s-method"
+   ],
+   "backup_slide": "b-controls",
+   "confidence": "high"
+  },
+  {
+   "id": "q05",
+   "category": "methods",
+   "question": "Why were these doses / time points / samples chosen?",
+   "answer_points": [
+    "Tumour volume was measured at day 14 and day 21."
+   ],
+   "evidence": [
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b11",
+     "quote": "Tumour volume was measured at day 14 and day 21."
+    }
+   ],
+   "cite_slides": [
+    "s-method"
+   ],
+   "backup_slide": "b-methods",
+   "confidence": "medium"
+  },
+  {
+   "id": "q06",
+   "category": "limitations",
+   "question": "What are the main limitations of this study?",
+   "answer_points": [
+    "The supplied material does not state an explicit limitation; say so instead of inventing one and point to the evidence scope."
+   ],
+   "evidence": [
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b3",
+     "quote": "However, the upstream node is not established."
+    }
+   ],
+   "cite_slides": [
+    "s-limitations"
+   ],
+   "backup_slide": "b-limitations",
+   "confidence": "low"
+  },
+  {
+   "id": "q07",
+   "category": "novelty",
+   "question": "What is new here compared with prior work?",
+   "answer_points": [
+    "However, the upstream node is not established.",
+    "Prior work proposed a branched model, but direct dose-response evidence is missing."
+   ],
+   "evidence": [
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b3",
+     "quote": "However, the upstream node is not established."
+    },
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b9",
+     "quote": "Prior work proposed a branched model, but direct dose-response evidence is missing."
+    }
+   ],
+   "cite_slides": [
+    "s-question"
+   ],
+   "backup_slide": "b-novelty",
+   "confidence": "medium"
+  },
+  {
+   "id": "q08",
+   "category": "novelty",
+   "question": "What is genuinely new here?",
+   "answer_points": [
+    "Answer from the cited evidence; if the material is silent, say so explicitly."
+   ],
+   "evidence": [
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b3",
+     "quote": "We measured the response across four doses and found that inhibition of RTK reduced the signal by 80 percent at day 21 (p < 0.01)."
+    }
+   ],
+   "cite_slides": [
+    "s-result"
+   ],
+   "backup_slide": "b-novelty",
+   "confidence": "medium"
+  },
+  {
+   "id": "q09",
+   "category": "controls",
+   "question": "Which controls rule out the alternative explanation?",
+   "answer_points": [
+    "Answer from the cited evidence; if the material is silent, say so explicitly."
+   ],
+   "evidence": [
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b3",
+     "quote": "We measured the response across four doses and found that inhibition of RTK reduced the signal by 80 percent at day 21 (p < 0.01)."
+    }
+   ],
+   "cite_slides": [
+    "s-result"
+   ],
+   "backup_slide": "b-controls",
+   "confidence": "medium"
+  },
+  {
+   "id": "q10",
+   "category": "limitations",
+   "question": "How far can the result be generalised?",
+   "answer_points": [
+    "Answer from the cited evidence; if the material is silent, say so explicitly."
+   ],
+   "evidence": [
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b3",
+     "quote": "We measured the response across four doses and found that inhibition of RTK reduced the signal by 80 percent at day 21 (p < 0.01)."
+    }
+   ],
+   "cite_slides": [
+    "s-result"
+   ],
+   "backup_slide": "b-limitations",
+   "confidence": "medium"
+  },
+  {
+   "id": "q11",
+   "category": "controls",
+   "question": "What is the statistical basis for the main claim?",
+   "answer_points": [
+    "Answer from the cited evidence; if the material is silent, say so explicitly."
+   ],
+   "evidence": [
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b3",
+     "quote": "We measured the response across four doses and found that inhibition of RTK reduced the signal by 80 percent at day 21 (p < 0.01)."
+    }
+   ],
+   "cite_slides": [
+    "s-result"
+   ],
+   "backup_slide": "b-controls",
+   "confidence": "medium"
+  },
+  {
+   "id": "q12",
+   "category": "audience",
+   "question": "What would you do differently?",
+   "answer_points": [
+    "Answer from the cited evidence; if the material is silent, say so explicitly."
+   ],
+   "evidence": [
+    {
+     "doc": "paper.pdf",
+     "page": 1,
+     "block": "d1-p1-b3",
+     "quote": "We measured the response across four doses and found that inhibition of RTK reduced the signal by 80 percent at day 21 (p < 0.01)."
+    }
+   ],
+   "cite_slides": [
+    "s-result"
+   ],
+   "backup_slide": "b-audience",
+   "confidence": "medium"
+  }
+ ]
+}

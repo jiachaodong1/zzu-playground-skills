@@ -1,0 +1,42 @@
+{
+ "schema_version": "1.0",
+ "target_slides": 10,
+ "stage_slides": 10,
+ "candidates_total": 10,
+ "stage_claims": 11,
+ "cut_claims": 2,
+ "candidates_by_kind": {
+  "background": 2,
+  "gap": 2,
+  "result": 2,
+  "conclusion": 1,
+  "method": 2,
+  "figure": 1
+ },
+ "stage_claims_by_kind": {
+  "gap": 2,
+  "background": 2,
+  "method": 2,
+  "result": 2,
+  "conclusion": 2,
+  "limitation": 1
+ },
+ "rule": "Results are limited to one claim per slide; method detail moves to notes or backup; context is kept only when the audience model requires it.",
+ "cut": [
+  {
+   "claim_id": "c009",
+   "text": "Figure 1. Tumour volume at day 21 across treatment groups.",
+   "kind": "figure",
+   "score": 3.0,
+   "reason": "lower relevance to the stated goal or weaker evidence"
+  },
+  {
+   "claim_id": "c010",
+   "text": "Response by dose: 100 at dose 0, 80 at dose 1, 55 at dose 4 (tabulated values)",
+   "kind": "result",
+   "score": 4.0,
+   "reason": "strong candidate held back by the slide/time budget"
+  }
+ ],
+ "note": "SYNTHETIC EXAMPLE ONLY"
+}
