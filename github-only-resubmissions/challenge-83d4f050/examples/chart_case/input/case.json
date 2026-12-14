@@ -1,0 +1,15 @@
+{
+ "case_id": "SYN-CHAR-01",
+ "title": "EXAMPLE (synthetic, not an official case): COL1A1 promoter activity (synthetic test)",
+ "task": "Plot the source data as a grouped bar chart with SD error bars and n.",
+ "materials": [
+  "materials/data.csv",
+  "materials/source.txt"
+ ],
+ "output_contract": {
+  "editable_source": "figure.svg",
+  "export_artifact": "figure.pdf",
+  "content_map": "content_map.json"
+ },
+ "example_only": true
+}

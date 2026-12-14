@@ -1,0 +1,129 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Graphical abstract result.json",
+  "type": "object",
+  "required": [
+    "case_id",
+    "status",
+    "artifacts",
+    "evidence",
+    "uncertainty",
+    "changes",
+    "checks"
+  ],
+  "properties": {
+    "case_id": {
+      "type": [
+        "string",
+        "number"
+      ]
+    },
+    "task_id": {
+      "type": [
+        "string",
+        "number",
+        "null"
+      ]
+    },
+    "figure_id": {
+      "type": [
+        "string",
+        "number",
+        "null"
+      ]
+    },
+    "status": {
+      "enum": [
+        "success",
+        "partial",
+        "unable",
+        "failed"
+      ]
+    },
+    "summary": {
+      "type": "string"
+    },
+    "reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "editable_source": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "export_artifact": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "content_map": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "compliance_checks": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "exceptions": {
+      "type": "array"
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "role",
+          "path"
+        ]
+      }
+    },
+    "evidence": {
+      "type": "array"
+    },
+    "uncertainty": {
+      "type": "array"
+    },
+    "changes": {
+      "type": "array"
+    },
+    "checks": {
+      "type": "object"
+    },
+    "content_map_data": {
+      "type": "object"
+    },
+    "contract_fields": {
+      "type": "object"
+    },
+    "contract_unresolved": {
+      "type": "array"
+    },
+    "output_contract": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "data_mapping": {
+      "type": "array"
+    },
+    "export_checks": {
+      "type": "object"
+    },
+    "rubric_map": {
+      "type": "object"
+    },
+    "edit_report": {
+      "type": "object"
+    }
+  }
+}

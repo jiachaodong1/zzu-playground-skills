@@ -1,0 +1,84 @@
+{
+  "created_at": "2026-12-11T14:03:36+00:00",
+  "spec": "/tmp/playground-run-772-cVG7C8/t/exedit/out/figure_spec.resolved.json",
+  "case_id": "SYN-EDIT-01",
+  "counts": {
+    "pass": 10,
+    "warn": 0,
+    "fail": 0
+  },
+  "status": "pass",
+  "checks": [
+    {
+      "id": "STRUCT-EDIT",
+      "check": "Source-preserving edit applied",
+      "status": "pass",
+      "detail": "2 operation(s)",
+      "evidence": {}
+    },
+    {
+      "id": "SRC-ANCHOR",
+      "check": "Every element cites a source",
+      "status": "pass",
+      "detail": "0 nodes / 0 edges anchored",
+      "evidence": {}
+    },
+    {
+      "id": "SRC-QUOTE",
+      "check": "Quoted evidence is present in the sources",
+      "status": "pass",
+      "detail": "",
+      "evidence": {}
+    },
+    {
+      "id": "SRC-NO-INVENTED",
+      "check": "No invented entity labels",
+      "status": "pass",
+      "detail": "0 labels checked",
+      "evidence": {}
+    },
+    {
+      "id": "REL-DIRECTION",
+      "check": "Arrow direction agrees with the source sentence",
+      "status": "pass",
+      "detail": "",
+      "evidence": {}
+    },
+    {
+      "id": "GLYPH-ATTR",
+      "check": "Relation glyphs carry semantic attributes",
+      "status": "pass",
+      "detail": "0 kinds",
+      "evidence": {}
+    },
+    {
+      "id": "GLYPH-BIND",
+      "check": "Binding/association uses a plain line (no arrowhead)",
+      "status": "pass",
+      "detail": "not used",
+      "evidence": {}
+    },
+    {
+      "id": "EXP-SVG",
+      "check": "SVG is editable (real text, no raster)",
+      "status": "pass",
+      "detail": "3 <text>, 0 <image>",
+      "evidence": {}
+    },
+    {
+      "id": "EXP-PNG",
+      "check": "PNG preview exists at >=300 DPI",
+      "status": "pass",
+      "detail": "2700x1200px, 300.0 dpi",
+      "evidence": {}
+    },
+    {
+      "id": "EXP-PDF",
+      "check": "PDF is vector with extractable text",
+      "status": "pass",
+      "detail": "41 chars, fonts ['VUGEUF+DejaVuSans']",
+      "evidence": {}
+    }
+  ],
+  "critical_failures": []
+}

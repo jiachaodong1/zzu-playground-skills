@@ -1,0 +1,1 @@
+Synthetic data for a grouped bar chart. Values are mean COL1A1 promoter activity (arbitrary units). Error bars are SD; n = 6 per group.

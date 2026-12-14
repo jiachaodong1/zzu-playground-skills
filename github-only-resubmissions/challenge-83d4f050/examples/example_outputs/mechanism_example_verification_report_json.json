@@ -1,0 +1,182 @@
+{
+  "created_at": "2026-12-11T14:03:35+00:00",
+  "spec": "/tmp/playground-run-772-cVG7C8/t/exmech/out/figure_spec.resolved.json",
+  "case_id": "SYN-MECH-01",
+  "counts": {
+    "pass": 20,
+    "warn": 1,
+    "fail": 0
+  },
+  "status": "pass",
+  "checks": [
+    {
+      "id": "STRUCT-DUP",
+      "check": "Unique element ids",
+      "status": "pass",
+      "detail": "10 nodes",
+      "evidence": {}
+    },
+    {
+      "id": "STRUCT-EDGE",
+      "check": "Edges reference existing nodes",
+      "status": "pass",
+      "detail": "12 edges",
+      "evidence": {}
+    },
+    {
+      "id": "STRUCT-LABEL",
+      "check": "Every node has a label",
+      "status": "pass",
+      "detail": "10 labels",
+      "evidence": {}
+    },
+    {
+      "id": "STRUCT-KIND",
+      "check": "Relation kinds are from the topic vocabulary",
+      "status": "pass",
+      "detail": "7 kinds",
+      "evidence": {}
+    },
+    {
+      "id": "STRUCT-ROLE",
+      "check": "Entity roles are from the topic vocabulary",
+      "status": "pass",
+      "detail": "3 roles",
+      "evidence": {}
+    },
+    {
+      "id": "SRC-ANCHOR",
+      "check": "Every element cites a source",
+      "status": "pass",
+      "detail": "10 nodes / 12 edges anchored",
+      "evidence": {}
+    },
+    {
+      "id": "SRC-QUOTE",
+      "check": "Quoted evidence is present in the sources",
+      "status": "pass",
+      "detail": "",
+      "evidence": {}
+    },
+    {
+      "id": "SRC-NO-INVENTED",
+      "check": "No invented entity labels",
+      "status": "pass",
+      "detail": "10 labels checked",
+      "evidence": {}
+    },
+    {
+      "id": "REL-DIRECTION",
+      "check": "Arrow direction agrees with the source sentence",
+      "status": "warn",
+      "detail": "3 edges need a direction check",
+      "evidence": {
+        "items": [
+          {
+            "edge": "R3",
+            "quote": "Activated SMAD3 is phosphorylated by TGFBR2 and forms a complex with SMAD4.",
+            "kind": "phosphorylation",
+            "issue": "endpoints appear reversed in quote"
+          },
+          {
+            "edge": "R5",
+            "quote": "The SMAD3-SMAD4 complex translocates to the nucleus, where it promotes COL1A1 transcription and increases ACTA2 expression.",
+            "kind": "transcription",
+            "found": "promotes"
+          },
+          {
+            "edge": "R10",
+            "quote": "TGF-beta also induces fibronectin (FN1) secretion into the extracellular matrix.",
+            "kind": "secretion",
+            "found": "induces"
+          }
+        ]
+      }
+    },
+    {
+      "id": "GLYPH-ATTR",
+      "check": "Relation glyphs carry semantic attributes",
+      "status": "pass",
+      "detail": "7 kinds",
+      "evidence": {}
+    },
+    {
+      "id": "GLYPH-INHIB",
+      "check": "Inhibition uses a T-bar, not an arrow",
+      "status": "pass",
+      "detail": "",
+      "evidence": {}
+    },
+    {
+      "id": "GLYPH-BIND",
+      "check": "Binding/association uses a plain line (no arrowhead)",
+      "status": "pass",
+      "detail": "binding",
+      "evidence": {}
+    },
+    {
+      "id": "CMP-MISSING",
+      "check": "Every entity has a compartment",
+      "status": "pass",
+      "detail": "10 nodes",
+      "evidence": {}
+    },
+    {
+      "id": "CMP-ASSUMED",
+      "check": "Compartment assignments are source-supported",
+      "status": "pass",
+      "detail": "",
+      "evidence": {}
+    },
+    {
+      "id": "LEG-PRESENT",
+      "check": "A legend is present",
+      "status": "pass",
+      "detail": "",
+      "evidence": {}
+    },
+    {
+      "id": "LEG-BIJECTION",
+      "check": "Every used role and relation kind has a legend entry",
+      "status": "pass",
+      "detail": "3 roles / 7 kinds",
+      "evidence": {}
+    },
+    {
+      "id": "LAY-NODE-OVERLAP",
+      "check": "Node boxes do not overlap",
+      "status": "pass",
+      "detail": "10 nodes",
+      "evidence": {}
+    },
+    {
+      "id": "LAY-CANVAS",
+      "check": "Nodes stay inside the canvas",
+      "status": "pass",
+      "detail": "",
+      "evidence": {}
+    },
+    {
+      "id": "EXP-SVG",
+      "check": "SVG is editable (real text, no raster)",
+      "status": "pass",
+      "detail": "43 <text>, 0 <image>",
+      "evidence": {}
+    },
+    {
+      "id": "EXP-PNG",
+      "check": "PNG preview exists at >=300 DPI",
+      "status": "pass",
+      "detail": "4500x2850px, 300.0 dpi",
+      "evidence": {}
+    },
+    {
+      "id": "EXP-PDF",
+      "check": "PDF is vector with extractable text",
+      "status": "pass",
+      "detail": "537 chars, fonts ['DGVCHD+DejaVuSans', 'VZTJYR+DejaVuSans-Bold']",
+      "evidence": {}
+    }
+  ],
+  "critical_failures": []
+}

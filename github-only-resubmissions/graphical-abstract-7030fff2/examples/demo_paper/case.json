@@ -1,0 +1,14 @@
+{
+  "case_id": "synthetic-paper-demo",
+  "task": "Build an editable graphical abstract stating the question, method, key result and conclusion, including the dose-response data as a chart.",
+  "figure_id": "figure03",
+  "materials": ["materials/paper.md", "materials/data.csv"],
+  "output_contract": {
+    "editable_source": "figure.svg",
+    "preview_png": "figure.png",
+    "vector_export": "figure.pdf",
+    "provenance": "provenance.json",
+    "checks": "checks.json",
+    "result": "result.json"
+  }
+}

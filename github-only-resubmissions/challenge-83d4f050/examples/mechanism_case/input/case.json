@@ -1,0 +1,21 @@
+{
+ "case_id": "SYN-MECH-01",
+ "title": "EXAMPLE (synthetic, not an official case): TGF-beta/SMAD mechanism (synthetic test)",
+ "task": "Redraw Figure 3 as a source-traceable editable pathway schematic.",
+ "materials": [
+  {
+   "path": "materials/source.txt",
+   "role": "primary source (synthetic example)"
+  }
+ ],
+ "output_contract": [
+  "case_id",
+  "status",
+  "editable_source",
+  "export_artifact",
+  "content_map",
+  "compliance_checks",
+  "exceptions"
+ ],
+ "example_only": true
+}

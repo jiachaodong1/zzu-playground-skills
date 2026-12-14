@@ -1,0 +1,20 @@
+{
+  "case_id": "SYN-EXAMPLE-001",
+  "title": "EXAMPLE (synthetic, not an official case): dose-response graphical abstract",
+  "task": "Build a one-page graphical abstract from the synthetic paper excerpt and dose table: state the problem, the method, the key result with its source values, and the conclusion. Keep every entity and number traceable.",
+  "task_file": "demo_paper/task.md",
+  "materials": [
+    "demo_paper/materials/paper.md",
+    "demo_paper/materials/data.csv"
+  ],
+  "output_contract": [
+    "case_id",
+    "status",
+    "editable_source",
+    "export_artifact",
+    "content_map",
+    "compliance_checks",
+    "exceptions"
+  ],
+  "example_only": true
+}

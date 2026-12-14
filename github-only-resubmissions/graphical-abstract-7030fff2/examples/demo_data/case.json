@@ -1,0 +1,13 @@
+{
+  "case_id": "synthetic-data-demo",
+  "task": "Build an editable graphical abstract from the tumor-volume data and the study description.",
+  "materials": ["materials/tumor_volume.csv"],
+  "output_contract": {
+    "editable_source": "figure.svg",
+    "preview_png": "figure.png",
+    "vector_export": "figure.pdf",
+    "provenance": "provenance.json",
+    "checks": "checks.json",
+    "result": "result.json"
+  }
+}

@@ -1,0 +1,11 @@
+EXAMPLE MATERIAL — synthetic, for interface demonstration only (not a real biological claim).
+
+TGF-beta/SMAD signalling drives myofibroblast activation in lung fibrosis
+
+Abstract. Lung fibrosis is characterised by excessive extracellular matrix deposition.
+
+Results
+
+TGF-beta binds TGFBR2 at the plasma membrane and activates SMAD3. Activated SMAD3 is phosphorylated by TGFBR2 and forms a complex with SMAD4. The SMAD3-SMAD4 complex translocates to the nucleus, where it promotes COL1A1 transcription and increases ACTA2 expression. IL-6 inhibits SMAD3 activation in the cytoplasm. SMURF2 ubiquitinates TGFBR2 and promotes its degradation. Loss of SMAD3 reduces COL1A1 expression. TGF-beta also induces fibronectin (FN1) secretion into the extracellular matrix.
+
+Figure 3. TGF-beta/SMAD3 signalling in lung fibroblasts. TGF-beta binds the extracellular domain of TGFBR2 at the plasma membrane and activates SMAD3. SMAD3 is phosphorylated and forms a complex with SMAD4. The complex translocates to the nucleus and promotes COL1A1 and ACTA2 transcription. IL-6 inhibits SMAD3 activation. SMURF2 ubiquitinates TGFBR2.
